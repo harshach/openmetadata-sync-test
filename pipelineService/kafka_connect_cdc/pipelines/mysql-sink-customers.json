@@ -1,0 +1,78 @@
+{
+  "id" : "97260916-3aa8-46f9-9f67-7a3e68bc7334",
+  "name" : "mysql-sink-customers",
+  "fullyQualifiedName" : "kafka_connect_cdc.mysql-sink-customers",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759887371114,
+  "updatedBy" : "ingestion-bot",
+  "sourceUrl" : "http://localhost:8083",
+  "tasks" : [ {
+    "name" : "0",
+    "fullyQualifiedName" : "kafka_connect_cdc.mysql-sink-customers.0",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759895171546,
+    "executionStatus" : "Successful",
+    "taskStatus" : [ {
+      "name" : "0",
+      "executionStatus" : "Failed",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3922e650-0359-42a0-96df-69f4a0d2057d",
+    "type" : "pipelineService",
+    "name" : "kafka_connect_cdc",
+    "fullyQualifiedName" : "kafka_connect_cdc",
+    "displayName" : "kafka_connect_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "KafkaConnect",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-07"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "2fedfddbddfb99823eb12f3de073e570",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681701",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "940a7f50",
+    "nameHash" : "d851b626",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

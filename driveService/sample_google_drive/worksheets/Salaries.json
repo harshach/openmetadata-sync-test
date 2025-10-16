@@ -1,0 +1,130 @@
+{
+  "id" : "a779bd63-929b-4399-857e-fe11f67a2de0",
+  "name" : "Salaries",
+  "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries",
+  "displayName" : "Employee Salaries",
+  "description" : "Salary information by employee",
+  "spreadsheet" : {
+    "id" : "9b077be2-fbcf-4bff-aee5-7f4f16132263",
+    "type" : "spreadsheet",
+    "name" : "employee_compensation_q4",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4",
+    "description" : "Q4 compensation tracking including bonuses and adjustments",
+    "displayName" : "Employee Compensation Q4",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "employee_id",
+    "displayName" : "Employee ID",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Unique employee identifier",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries.employee_id",
+    "tags" : [ {
+      "tagFQN" : "PII.Sensitive",
+      "name" : "Sensitive",
+      "description" : "PII which if lost, compromised, or disclosed without authorization, could result in substantial harm, embarrassment, inconvenience, or unfairness to an individual.",
+      "source" : "Classification",
+      "labelType" : "Manual",
+      "state" : "Confirmed"
+    } ],
+    "children" : [ ]
+  }, {
+    "name" : "employee_name",
+    "displayName" : "Employee Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Full name of the employee",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries.employee_name",
+    "tags" : [ {
+      "tagFQN" : "PII.Sensitive",
+      "name" : "Sensitive",
+      "description" : "PII which if lost, compromised, or disclosed without authorization, could result in substantial harm, embarrassment, inconvenience, or unfairness to an individual.",
+      "source" : "Classification",
+      "labelType" : "Manual",
+      "state" : "Confirmed"
+    } ],
+    "children" : [ ]
+  }, {
+    "name" : "department",
+    "displayName" : "Department",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Employee department",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries.department",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "base_salary",
+    "displayName" : "Base Salary",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "description" : "Annual base salary",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries.base_salary",
+    "tags" : [ {
+      "tagFQN" : "PersonalData.SpecialCategory",
+      "name" : "SpecialCategory",
+      "description" : "GDPR special category data is personal information of data subjects that is especially sensitive, the exposure of which could significantly impact the rights and freedoms of data subjects and potentially be used against them for unlawful discrimination.",
+      "source" : "Classification",
+      "labelType" : "Manual",
+      "state" : "Confirmed"
+    } ],
+    "children" : [ ]
+  }, {
+    "name" : "q4_bonus",
+    "displayName" : "Q4 Bonus",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "description" : "Q4 performance bonus",
+    "fullyQualifiedName" : "sample_google_drive.employee_compensation_q4.Salaries.q4_bonus",
+    "tags" : [ {
+      "tagFQN" : "PersonalData.SpecialCategory",
+      "name" : "SpecialCategory",
+      "description" : "GDPR special category data is personal information of data subjects that is especially sensitive, the exposure of which could significantly impact the rights and freedoms of data subjects and potentially be used against them for unlawful discrimination.",
+      "source" : "Classification",
+      "labelType" : "Manual",
+      "state" : "Confirmed"
+    } ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721647,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f94e0e55",
+    "nameHash" : "7715b408",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

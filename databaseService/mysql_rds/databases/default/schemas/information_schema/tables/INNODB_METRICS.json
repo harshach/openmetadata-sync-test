@@ -1,0 +1,259 @@
+{
+  "id" : "7884a7c1-a9df-4d3e-8259-171d071006c1",
+  "name" : "INNODB_METRICS",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS",
+  "version" : 0.1,
+  "updatedAt" : 1759925332630,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 193,
+    "dataTypeDisplay" : "varchar(193)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.NAME",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SUBSYSTEM",
+    "dataType" : "VARCHAR",
+    "dataLength" : 193,
+    "dataTypeDisplay" : "varchar(193)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.SUBSYSTEM",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COUNT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.COUNT",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MAX_COUNT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.MAX_COUNT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MIN_COUNT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.MIN_COUNT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AVG_COUNT",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.AVG_COUNT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COUNT_RESET",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.COUNT_RESET",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MAX_COUNT_RESET",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.MAX_COUNT_RESET",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MIN_COUNT_RESET",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.MIN_COUNT_RESET",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AVG_COUNT_RESET",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.AVG_COUNT_RESET",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIME_ENABLED",
+    "dataType" : "DATETIME",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "datetime",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.TIME_ENABLED",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIME_DISABLED",
+    "dataType" : "DATETIME",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "datetime",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.TIME_DISABLED",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIME_ELAPSED",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.TIME_ELAPSED",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIME_RESET",
+    "dataType" : "DATETIME",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "datetime",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.TIME_RESET",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "STATUS",
+    "dataType" : "VARCHAR",
+    "dataLength" : 193,
+    "dataTypeDisplay" : "varchar(193)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.STATUS",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 193,
+    "dataTypeDisplay" : "varchar(193)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.TYPE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMMENT",
+    "dataType" : "VARCHAR",
+    "dataLength" : 193,
+    "dataTypeDisplay" : "varchar(193)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS.COMMENT",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE TEMPORARY TABLE `INNODB_METRICS` (\n  `NAME` varchar(193) NOT NULL DEFAULT '',\n  `SUBSYSTEM` varchar(193) NOT NULL DEFAULT '',\n  `COUNT` bigint NOT NULL DEFAULT '0',\n  `MAX_COUNT` bigint DEFAULT NULL,\n  `MIN_COUNT` bigint DEFAULT NULL,\n  `AVG_COUNT` double DEFAULT NULL,\n  `COUNT_RESET` bigint NOT NULL DEFAULT '0',\n  `MAX_COUNT_RESET` bigint DEFAULT NULL,\n  `MIN_COUNT_RESET` bigint DEFAULT NULL,\n  `AVG_COUNT_RESET` double DEFAULT NULL,\n  `TIME_ENABLED` datetime DEFAULT NULL,\n  `TIME_DISABLED` datetime DEFAULT NULL,\n  `TIME_ELAPSED` bigint DEFAULT NULL,\n  `TIME_RESET` datetime DEFAULT NULL,\n  `STATUS` varchar(193) NOT NULL DEFAULT '',\n  `TYPE` varchar(193) NOT NULL DEFAULT '',\n  `COMMENT` varchar(193) NOT NULL DEFAULT ''\n) ENGINE=MEMORY DEFAULT CHARSET=utf8mb3",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "695ad01d95573d7a8089728a34b71f81",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675099",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3b6ff613",
+    "nameHash" : "6c58a408",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

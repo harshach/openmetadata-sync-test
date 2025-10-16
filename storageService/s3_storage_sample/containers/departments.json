@@ -1,0 +1,75 @@
+{
+  "id" : "c1883ee1-df0f-4349-9cb3-8be010f2be37",
+  "name" : "departments",
+  "fullyQualifiedName" : "s3_storage_sample.departments",
+  "displayName" : "Company departments",
+  "description" : "Bucket containing company department information",
+  "version" : 0.1,
+  "updatedAt" : 1758913735052,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "5083e378-7554-49dd-a7e3-d728957952ca",
+    "type" : "container",
+    "name" : "engineering",
+    "fullyQualifiedName" : "s3_storage_sample.departments.engineering",
+    "description" : "Bucket containing engineering department information",
+    "displayName" : "Engineering department",
+    "deleted" : false
+  }, {
+    "id" : "9805b17a-8594-4ff9-8878-0140f17f32e7",
+    "type" : "container",
+    "name" : "media",
+    "fullyQualifiedName" : "s3_storage_sample.departments.media",
+    "description" : "Bucket containing media department information",
+    "displayName" : "Media department",
+    "deleted" : false
+  }, {
+    "id" : "f58f43d7-676c-46e5-b7c9-21ac75c79357",
+    "type" : "container",
+    "name" : "finance",
+    "fullyQualifiedName" : "s3_storage_sample.departments.finance",
+    "description" : "Bucket containing finance department information",
+    "displayName" : "Finance department",
+    "deleted" : false
+  } ],
+  "prefix" : "/departments/",
+  "numberOfObjects" : 2.0,
+  "size" : 2048.0,
+  "fileFormats" : [ "csv" ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "abd6ff02",
+    "nameHash" : "1f3a2761",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

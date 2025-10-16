@@ -1,0 +1,66 @@
+{
+  "id" : "720d5873-6771-44be-9e44-fde1041f58a2",
+  "name" : "remove_all_policies",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_experimental.remove_all_policies",
+  "storedProcedureCode" : {
+    "code" : "ts_policies_remove_all"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283854576,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "16fc42b8-1519-418d-a7ad-728cf3dab08a",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_experimental",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_experimental",
+    "displayName" : "timescaledb_experimental",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "c23eaaa7848c1771810936e414fc5c29",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680078",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d8f852",
+    "nameHash" : "44085609",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

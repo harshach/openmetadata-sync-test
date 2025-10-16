@@ -1,0 +1,329 @@
+{
+  "id" : "13d1c615-5671-4b8a-811b-03fa687b45f6",
+  "name" : "events_transactions_history",
+  "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history",
+  "version" : 0.1,
+  "updatedAt" : 1759925355231,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "THREAD_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.THREAD_ID",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.EVENT_ID",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "END_EVENT_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.END_EVENT_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 128,
+    "dataTypeDisplay" : "varchar(128)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.EVENT_NAME",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "STATE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(11)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.STATE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TRX_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.TRX_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "GTID",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.GTID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "XID_FORMAT_ID",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.XID_FORMAT_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "XID_GTRID",
+    "dataType" : "VARCHAR",
+    "dataLength" : 130,
+    "dataTypeDisplay" : "varchar(130)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.XID_GTRID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "XID_BQUAL",
+    "dataType" : "VARCHAR",
+    "dataLength" : 130,
+    "dataTypeDisplay" : "varchar(130)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.XID_BQUAL",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "XA_STATE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.XA_STATE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.SOURCE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIMER_START",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.TIMER_START",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIMER_END",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.TIMER_END",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIMER_WAIT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.TIMER_WAIT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ACCESS_MODE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(10)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.ACCESS_MODE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ISOLATION_LEVEL",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.ISOLATION_LEVEL",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AUTOCOMMIT",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(3)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.AUTOCOMMIT",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NUMBER_OF_SAVEPOINTS",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.NUMBER_OF_SAVEPOINTS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NUMBER_OF_ROLLBACK_TO_SAVEPOINT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.NUMBER_OF_ROLLBACK_TO_SAVEPOINT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NUMBER_OF_RELEASE_SAVEPOINT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.NUMBER_OF_RELEASE_SAVEPOINT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "OBJECT_INSTANCE_BEGIN",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.OBJECT_INSTANCE_BEGIN",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NESTING_EVENT_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.NESTING_EVENT_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NESTING_EVENT_TYPE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(11)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.events_transactions_history.NESTING_EVENT_TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "THREAD_ID", "EVENT_ID" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "be72198b-dffd-41b4-b9e3-387b5f67c128",
+    "type" : "databaseSchema",
+    "name" : "performance_schema",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema",
+    "displayName" : "performance_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "95eb46de8af1a370e3468105d0fccff8",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671982",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "46ece077",
+    "nameHash" : "299a0310",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

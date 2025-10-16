@@ -1,0 +1,110 @@
+{
+  "id" : "737f0af2-6522-4373-a396-778079458bb1",
+  "name" : "marketing",
+  "fullyQualifiedName" : "Glue.default.information_schema.marketing",
+  "description" : "Marketing data",
+  "version" : 0.1,
+  "updatedAt" : 1758913727888,
+  "updatedBy" : "admin",
+  "tableType" : "Iceberg",
+  "columns" : [ {
+    "name" : "ad_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "bigint",
+    "description" : "Ad ID",
+    "fullyQualifiedName" : "Glue.default.information_schema.marketing.ad_id",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "campaign_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "bigint",
+    "description" : "campaign ID",
+    "fullyQualifiedName" : "Glue.default.information_schema.marketing.campaign_id",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "e6deb520-a7c2-4d19-872b-da965298a2f3",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "Glue.default.information_schema",
+    "description" : "This **mock** database contains tables related to the Glue service",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "f6852b10-c39f-429f-82e1-34707af2ad3b",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "Glue.default",
+    "description" : "This **mock** database contains tables related to the Glue service",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "e63fea56-5caa-49d1-bbea-bcc0dcb1a057",
+    "type" : "databaseService",
+    "name" : "Glue",
+    "fullyQualifiedName" : "Glue",
+    "displayName" : "Glue",
+    "deleted" : false
+  },
+  "serviceType" : "Glue",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "https://www.glue.com/marketing",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675096",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "4ec512ec",
+    "nameHash" : "c857ca26",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

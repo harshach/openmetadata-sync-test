@@ -1,0 +1,123 @@
+{
+  "id" : "99329669-962d-450e-9598-f92148e6bb68",
+  "name" : "x$user_summary_by_file_io",
+  "fullyQualifiedName" : "mysql_rds.default.sys.x$user_summary_by_file_io",
+  "version" : 0.1,
+  "updatedAt" : 1759925391127,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "user",
+    "dataType" : "VARCHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "varchar(32)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$user_summary_by_file_io.user",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ios",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$user_summary_by_file_io.ios",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "io_latency",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$user_summary_by_file_io.io_latency",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "cf1ed0fe-6fd6-47b0-a581-8e32718f034f",
+    "type" : "databaseSchema",
+    "name" : "sys",
+    "fullyQualifiedName" : "mysql_rds.default.sys",
+    "displayName" : "sys",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=TEMPTABLE DEFINER=`mysql.sys`@`localhost` SQL SECURITY INVOKER VIEW `sys`.`x$user_summary_by_file_io` (`user`,`ios`,`io_latency`) AS select if((`performance_schema`.`events_waits_summary_by_user_by_event_name`.`USER` is null),'background',`performance_schema`.`events_waits_summary_by_user_by_event_name`.`USER`) AS `user`,sum(`performance_schema`.`events_waits_summary_by_user_by_event_name`.`COUNT_STAR`) AS `ios`,sum(`performance_schema`.`events_waits_summary_by_user_by_event_name`.`SUM_TIMER_WAIT`) AS `io_latency` from `performance_schema`.`events_waits_summary_by_user_by_event_name` where (`performance_schema`.`events_waits_summary_by_user_by_event_name`.`EVENT_NAME` like 'wait/io/file/%') group by if((`performance_schema`.`events_waits_summary_by_user_by_event_name`.`USER` is null),'background',`performance_schema`.`events_waits_summary_by_user_by_event_name`.`USER`) order by sum(`performance_schema`.`events_waits_summary_by_user_by_event_name`.`SUM_TIMER_WAIT`) desc",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "d99ce83a09681bfec94293883d1bd9dc",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595676100",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b30a459d",
+    "nameHash" : "483859e2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

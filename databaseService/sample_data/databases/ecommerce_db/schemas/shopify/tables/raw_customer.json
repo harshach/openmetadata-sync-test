@@ -1,0 +1,256 @@
+{
+  "id" : "4f0c72f0-4cf4-4b0b-8d56-214549d88a79",
+  "name" : "raw_customer",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer",
+  "description" : "This is a raw customers table as represented in our online DB. This contains personal, shipping and billing addresses and details of the customer store and customer profile. This table is used to build our dimensional and fact tables",
+  "version" : 0.1,
+  "updatedAt" : 1758913726617,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "comments",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.comments",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "creditcard",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.creditcard",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "membership",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.membership",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "orders",
+    "dataType" : "ARRAY",
+    "arrayDataType" : "STRUCT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "array<struct<product_id:character varying(24),price:int,onsale:boolean,tax:int,weight:int,others:int,vendor:character varying(64)>>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.orders",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "platform",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.platform",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "preference",
+    "dataType" : "MAP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "map<character varying(32),boolean>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.preference",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 7,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shipping_address",
+    "dataType" : "ARRAY",
+    "arrayDataType" : "STRUCT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "array<struct<name:character varying(32),street_address:character varying(128),city:character varying(32),postcode:character varying(8)>>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.shipping_address",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 8,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shipping_date",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.shipping_date",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 9,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "transaction_date",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.transaction_date",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 10,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "customer",
+    "dataType" : "STRUCT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "struct<username:character varying(32),name:character varying(32),sex:char(1),address:character varying(128),mail:character varying(64),birthdate:character varying(16)>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 3,
+    "children" : [ {
+      "name" : "username",
+      "dataType" : "VARCHAR",
+      "dataLength" : 32,
+      "dataTypeDisplay" : "character varying(32)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.username",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    }, {
+      "name" : "name",
+      "dataType" : "VARCHAR",
+      "dataLength" : 32,
+      "dataTypeDisplay" : "character varying(32)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.name",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    }, {
+      "name" : "sex",
+      "dataType" : "CHAR",
+      "dataLength" : 1,
+      "dataTypeDisplay" : "char(1)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.sex",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    }, {
+      "name" : "address",
+      "dataType" : "VARCHAR",
+      "dataLength" : 128,
+      "dataTypeDisplay" : "character varying(128)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.address",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    }, {
+      "name" : "mail",
+      "dataType" : "VARCHAR",
+      "dataLength" : 64,
+      "dataTypeDisplay" : "character varying(64)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.mail",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    }, {
+      "name" : "birthdate",
+      "dataType" : "VARCHAR",
+      "dataLength" : 16,
+      "dataTypeDisplay" : "character varying(16)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.customer.birthdate",
+      "tags" : [ ],
+      "constraint" : "NULL",
+      "children" : [ ]
+    } ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/raw_customer",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595674073",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "df5b7551",
+    "nameHash" : "8f6da615",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

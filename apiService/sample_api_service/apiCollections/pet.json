@@ -1,0 +1,44 @@
+{
+  "id" : "8112854e-f1df-42b1-8eba-2ba070fe8e92",
+  "name" : "pet",
+  "fullyQualifiedName" : "sample_api_service.pet",
+  "version" : 0.1,
+  "updatedAt" : 1758913748331,
+  "updatedBy" : "admin",
+  "endpointURL" : "https://petstore3.swagger.io/#/pet",
+  "owners" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bff4e97e-5430-4c96-af93-519ca19d973e",
+    "type" : "apiService",
+    "name" : "sample_api_service",
+    "fullyQualifiedName" : "sample_api_service",
+    "displayName" : "sample_api_service",
+    "deleted" : false
+  },
+  "serviceType" : "Rest",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681899",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c787eb1c",
+    "nameHash" : "1b11f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

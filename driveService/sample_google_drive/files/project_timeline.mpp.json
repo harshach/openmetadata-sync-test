@@ -1,0 +1,57 @@
+{
+  "id" : "1de273c8-ff02-4bf5-bc00-7b6664f9999b",
+  "name" : "project_timeline.mpp",
+  "fullyQualifiedName" : "sample_google_drive.\"project_timeline.mpp\"",
+  "displayName" : "Master Project Timeline",
+  "description" : "Microsoft Project file with all active projects",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Document",
+  "mimeType" : "application/vnd.ms-project",
+  "fileExtension" : "mpp",
+  "path" : "/PMO/project_timeline.mpp",
+  "size" : 8388608,
+  "checksum" : "37693cfc748049e45d87b8c7d8b9aacd",
+  "webViewLink" : "https://drive.google.com/file/d/1PRJ678901234/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1PRJ678901234",
+  "isShared" : false,
+  "fileVersion" : "14",
+  "sourceUrl" : "https://drive.google.com/file/d/1PRJ678901234/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720809,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681956",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "96d54c94",
+    "nameHash" : "7f230b66",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

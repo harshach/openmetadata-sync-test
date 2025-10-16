@@ -1,0 +1,134 @@
+{
+  "id" : "0ed14cec-f670-4221-afa0-75dab13f8321",
+  "name" : "replication_asynchronous_connection_failover_managed",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed",
+  "description" : "The managed source configuration details",
+  "version" : 0.1,
+  "updatedAt" : 1759925347178,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "Channel_name",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "The replication channel name that connects source and replica.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed.Channel_name",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Managed_name",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "The name of the source which needs to be managed.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed.Managed_name",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Managed_type",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "Determines the managed type.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed.Managed_type",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Configuration",
+    "dataType" : "JSON",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "json",
+    "description" : "The data to help manage group. For Managed_type = GroupReplication, Configuration value should contain {\"Primary_weight\": 80, \"Secondary_weight\": 60}, so that it assigns weight=80 to PRIMARY of the group, and weight=60 for rest of the members in mysql.replication_asynchronous_connection_failover table.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed.Configuration",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "Channel_name", "Managed_name" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "8f38aa578932da91df72571470aeea67",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671976",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a5769f8f",
+    "nameHash" : "cdd8bc2f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

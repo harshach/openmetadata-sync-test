@@ -1,0 +1,5 @@
+{
+  "contents" : [ "financial_statements_q4.json", "inventory_management.json", "hr_headcount_tracker.json", "vendor_contracts_tracker.json", "sales_forecast_2024.json", "customer_analytics_dashboard.json", "project_portfolio_tracker.json", "employee_compensation_q4.json", "annual_budget_2024.json", "kpi_dashboard_2024.json", "campaign_performance_tracker.json", "product_roadmap_2024.json", "social_media_calendar_2024.json" ],
+  "count" : 13,
+  "directory" : "spreadsheets"
+}

@@ -1,0 +1,78 @@
+{
+  "id" : "54ec248c-0819-4afc-8078-1ee415484b61",
+  "name" : "sample_data",
+  "fullyQualifiedName" : "confluent_cloud_test.sample_data",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759887184226,
+  "updatedBy" : "ingestion-bot",
+  "sourceUrl" : "https://api.confluent.cloud/connect/v1/environments/env-m5jmg7/clusters/lkc-r37pyp",
+  "tasks" : [ {
+    "name" : "0",
+    "fullyQualifiedName" : "confluent_cloud_test.sample_data.0",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759895094159,
+    "executionStatus" : "Successful",
+    "taskStatus" : [ {
+      "name" : "0",
+      "executionStatus" : "Successful",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "0bd2b83f-1afd-4dae-a176-e497ae6f34ad",
+    "type" : "pipelineService",
+    "name" : "confluent_cloud_test",
+    "fullyQualifiedName" : "confluent_cloud_test",
+    "displayName" : "confluent_cloud_test",
+    "deleted" : false
+  },
+  "serviceType" : "KafkaConnect",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-07"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "e1bce2b97df015f3817336bd161eb960",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681559",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e50b19ed",
+    "nameHash" : "91b2d1f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

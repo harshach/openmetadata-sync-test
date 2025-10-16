@@ -1,0 +1,189 @@
+{
+  "id" : "5428fe45-2a4b-40fb-8bf9-2580164dab07",
+  "name" : "VIEWS",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS",
+  "version" : 0.1,
+  "updatedAt" : 1759925342144,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "TABLE_CATALOG",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.TABLE_CATALOG",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_SCHEMA",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.TABLE_SCHEMA",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.TABLE_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "VIEW_DEFINITION",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "longtext",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.VIEW_DEFINITION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CHECK_OPTION",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(8)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.CHECK_OPTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "IS_UPDATABLE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(3)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.IS_UPDATABLE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DEFINER",
+    "dataType" : "VARCHAR",
+    "dataLength" : 288,
+    "dataTypeDisplay" : "varchar(288)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.DEFINER",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SECURITY_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 7,
+    "dataTypeDisplay" : "varchar(7)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.SECURITY_TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CHARACTER_SET_CLIENT",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.CHARACTER_SET_CLIENT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COLLATION_CONNECTION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS.COLLATION_CONNECTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=UNDEFINED DEFINER=`mysql.infoschema`@`localhost` SQL SECURITY DEFINER VIEW `information_schema`.`VIEWS` AS select `cat`.`name` AS `TABLE_CATALOG`,`sch`.`name` AS `TABLE_SCHEMA`,`vw`.`name` AS `TABLE_NAME`,if((can_access_view(`sch`.`name`,`vw`.`name`,`vw`.`view_definer`,`vw`.`options`) = true),`vw`.`view_definition_utf8`,'') AS `VIEW_DEFINITION`,`vw`.`view_check_option` AS `CHECK_OPTION`,`vw`.`view_is_updatable` AS `IS_UPDATABLE`,`vw`.`view_definer` AS `DEFINER`,if((`vw`.`view_security_type` = 'DEFAULT'),'DEFINER',`vw`.`view_security_type`) AS `SECURITY_TYPE`,`cs`.`name` AS `CHARACTER_SET_CLIENT`,`conn_coll`.`name` AS `COLLATION_CONNECTION` from (((((`mysql`.`tables` `vw` join `mysql`.`schemata` `sch` on((`vw`.`schema_id` = `sch`.`id`))) join `mysql`.`catalogs` `cat` on((`cat`.`id` = `sch`.`catalog_id`))) join `mysql`.`collations` `conn_coll` on((`conn_coll`.`id` = `vw`.`view_connection_collation_id`))) join `mysql`.`collations` `client_coll` on((`client_coll`.`id` = `vw`.`view_client_collation_id`))) join `mysql`.`character_sets` `cs` on((`cs`.`id` = `client_coll`.`character_set_id`))) where ((0 <> can_access_table(`sch`.`name`,`vw`.`name`)) and (`vw`.`type` = 'VIEW'))",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "fb9b417ca008442f71307dda0435e121",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595674077",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e97836",
+    "nameHash" : "4de224e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

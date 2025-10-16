@@ -1,0 +1,125 @@
+{
+  "id" : "4569c295-e27a-4244-be3a-5ded2194e3ff",
+  "name" : "eta_predictions",
+  "fullyQualifiedName" : "mlflow_svc.eta_predictions",
+  "displayName" : "ETA Predictions",
+  "description" : "ETA Predictions Model",
+  "algorithm" : "Neural Network",
+  "mlFeatures" : [ {
+    "name" : "sales",
+    "dataType" : "numerical",
+    "description" : "Sales amount",
+    "fullyQualifiedName" : "mlflow_svc.eta_predictions.sales",
+    "featureSources" : [ {
+      "name" : "gross_sales",
+      "dataType" : "integer",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_sale.gross_sales",
+      "dataSource" : {
+        "id" : "a724d662-f5b5-4c37-807a-c3d7d5dc7c68",
+        "type" : "table",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_sale",
+        "description" : "The fact table captures the value of products sold or returned, as well as the values of other charges such as taxes and shipping costs. The sales table contains one row per order line item, one row per returned line item, and one row per shipping charge. Use this table when you need financial metrics.",
+        "href" : "http://localhost:8585/v1/tables/a724d662-f5b5-4c37-807a-c3d7d5dc7c68"
+      },
+      "tags" : [ ]
+    } ]
+  }, {
+    "name" : "persona",
+    "dataType" : "categorical",
+    "description" : "type of buyer",
+    "fullyQualifiedName" : "mlflow_svc.eta_predictions.persona",
+    "featureSources" : [ {
+      "name" : "membership",
+      "dataType" : "string",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.membership",
+      "dataSource" : {
+        "id" : "4f0c72f0-4cf4-4b0b-8d56-214549d88a79",
+        "type" : "table",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer",
+        "description" : "This is a raw customers table as represented in our online DB. This contains personal, shipping and billing addresses and details of the customer store and customer profile. This table is used to build our dimensional and fact tables",
+        "href" : "http://localhost:8585/v1/tables/4f0c72f0-4cf4-4b0b-8d56-214549d88a79"
+      },
+      "tags" : [ ]
+    }, {
+      "name" : "platform",
+      "dataType" : "string",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer.platform",
+      "dataSource" : {
+        "id" : "4f0c72f0-4cf4-4b0b-8d56-214549d88a79",
+        "type" : "table",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_customer",
+        "description" : "This is a raw customers table as represented in our online DB. This contains personal, shipping and billing addresses and details of the customer store and customer profile. This table is used to build our dimensional and fact tables",
+        "href" : "http://localhost:8585/v1/tables/4f0c72f0-4cf4-4b0b-8d56-214549d88a79"
+      },
+      "tags" : [ ]
+    } ],
+    "featureAlgorithm" : "PCA"
+  } ],
+  "mlHyperParameters" : [ {
+    "name" : "regularisation",
+    "value" : "0.5"
+  }, {
+    "name" : "random",
+    "value" : "hello"
+  } ],
+  "target" : "ETA_time",
+  "mlStore" : {
+    "storage" : "s3://path-to-pickle",
+    "imageRepository" : "https://docker.hub.com/image"
+  },
+  "server" : "http://my-server.ai/",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "version" : 0.1,
+  "updatedAt" : 1758913734906,
+  "updatedBy" : "admin",
+  "service" : {
+    "id" : "81a0b67d-dec6-437c-9826-1536260adb98",
+    "type" : "mlmodelService",
+    "name" : "mlflow_svc",
+    "fullyQualifiedName" : "mlflow_svc",
+    "displayName" : "mlflow_svc",
+    "deleted" : false
+  },
+  "serviceType" : "Mlflow",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681854",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "2c98ca20",
+    "nameHash" : "684c2697",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

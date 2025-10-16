@@ -1,0 +1,78 @@
+{
+  "id" : "b596214b-63af-4150-8f00-e05060228605",
+  "name" : "MySqlCdcSourceConnector_0",
+  "fullyQualifiedName" : "confluent_cloud_new_test.MySqlCdcSourceConnector_0",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759925618973,
+  "updatedBy" : "ingestion-bot",
+  "sourceUrl" : "https://api.confluent.cloud/connect/v1/environments/env-1dgx06/clusters/lkc-ypomjk",
+  "tasks" : [ {
+    "name" : "0",
+    "fullyQualifiedName" : "confluent_cloud_new_test.MySqlCdcSourceConnector_0.0",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759933138031,
+    "executionStatus" : "Failed",
+    "taskStatus" : [ {
+      "name" : "0",
+      "executionStatus" : "Pending",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "fb935a80-43e8-4fb1-a31d-ef886719a9fc",
+    "type" : "pipelineService",
+    "name" : "confluent_cloud_new_test",
+    "fullyQualifiedName" : "confluent_cloud_new_test",
+    "displayName" : "confluent_cloud_new_test",
+    "deleted" : false
+  },
+  "serviceType" : "KafkaConnect",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-08"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "c6dfbcab065e3d90db85baf822c0621c",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681770",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "459322a6",
+    "nameHash" : "44922123",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

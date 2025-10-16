@@ -1,0 +1,73 @@
+{
+  "id" : "69346bce-d95a-4323-91a3-70608a420560",
+  "name" : "45",
+  "displayName" : "USA Births Names",
+  "fullyQualifiedName" : "sample_superset.45",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731993,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/births/",
+  "charts" : [ {
+    "id" : "60fe3541-c461-4c6c-9c2e-99319875198e",
+    "type" : "chart",
+    "name" : "180",
+    "fullyQualifiedName" : "sample_superset.180",
+    "description" : "",
+    "displayName" : "Boy Name Cloud",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681412",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d9e16d29",
+    "nameHash" : "681",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

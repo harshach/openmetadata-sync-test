@@ -1,0 +1,42 @@
+{
+  "id" : "fb935a80-43e8-4fb1-a31d-ef886719a9fc",
+  "name" : "confluent_cloud_new_test",
+  "fullyQualifiedName" : "confluent_cloud_new_test",
+  "serviceType" : "KafkaConnect",
+  "version" : 0.1,
+  "updatedAt" : 1759925616767,
+  "updatedBy" : "ingestion-bot",
+  "tags" : [ ],
+  "connection" : {
+    "config" : {
+      "type" : "KafkaConnect",
+      "hostPort" : "https://api.confluent.cloud/connect/v1/environments/env-1dgx06/clusters/lkc-ypomjk",
+      "verifySSL" : true,
+      "KafkaConnectConfig" : {
+        "password" : "fernet:gAAAAABo8E9zR-oc9AT040x6Cr3_ZYfFqceoF9C7amgZcbFjTk8V38bL8SEKbI7J2WcNItrHjCaMjol4QqycAa6eguZo1jqMWsSY-VYIeL-pCF9YngFhOewDDpWn8m4L8jJwrL8pJK7Wz-5AodvejD92JFjFO1Jx0lFt2HIrEM33CQ5FVeQVh6k=",
+        "username" : "7K24XB444ZITDHMA"
+      },
+      "messagingServiceName" : "confluent_cloud_kafka",
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "followers" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681472",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "928f47fc",
+    "nameHash" : "d7f3adc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

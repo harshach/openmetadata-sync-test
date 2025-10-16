@@ -1,0 +1,179 @@
+{
+  "id" : "ee3b4c66-13f4-4046-b644-d822959837bf",
+  "name" : "TABLESPACES",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES",
+  "version" : 0.1,
+  "updatedAt" : 1759925339942,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "TABLESPACE_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.TABLESPACE_NAME",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ENGINE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.ENGINE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLESPACE_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.TABLESPACE_TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LOGFILE_GROUP_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.LOGFILE_GROUP_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EXTENT_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.EXTENT_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AUTOEXTEND_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.AUTOEXTEND_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MAXIMUM_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.MAXIMUM_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NODEGROUP_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.NODEGROUP_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLESPACE_COMMENT",
+    "dataType" : "VARCHAR",
+    "dataLength" : 2048,
+    "dataTypeDisplay" : "varchar(2048)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES.TABLESPACE_COMMENT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE TEMPORARY TABLE `TABLESPACES` (\n  `TABLESPACE_NAME` varchar(64) NOT NULL DEFAULT '',\n  `ENGINE` varchar(64) NOT NULL DEFAULT '',\n  `TABLESPACE_TYPE` varchar(64) DEFAULT NULL,\n  `LOGFILE_GROUP_NAME` varchar(64) DEFAULT NULL,\n  `EXTENT_SIZE` bigint unsigned DEFAULT NULL,\n  `AUTOEXTEND_SIZE` bigint unsigned DEFAULT NULL,\n  `MAXIMUM_SIZE` bigint unsigned DEFAULT NULL,\n  `NODEGROUP_ID` bigint unsigned DEFAULT NULL,\n  `TABLESPACE_COMMENT` varchar(2048) DEFAULT NULL\n) ENGINE=MEMORY DEFAULT CHARSET=utf8mb3",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "fc0d3a70c34a0a76a116332b85aeee61",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678969",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "9bc91587",
+    "nameHash" : "c6646d5b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

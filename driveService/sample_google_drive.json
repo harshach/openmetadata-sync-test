@@ -1,0 +1,52 @@
+{
+  "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+  "name" : "sample_google_drive",
+  "fullyQualifiedName" : "sample_google_drive",
+  "serviceType" : "GoogleDrive",
+  "connection" : {
+    "config" : {
+      "type" : "GoogleDrive",
+      "driveId" : "0APBVnJtQ-NLCUk9PVA",
+      "credentials" : {
+        "gcpConfig" : {
+          "type" : "service_account",
+          "authUri" : "https://accounts.google.com/o/oauth2/auth",
+          "clientId" : "123456789",
+          "tokenUri" : "https://oauth2.googleapis.com/token",
+          "projectId" : "sample-project-id",
+          "privateKey" : "fernet:gAAAAABo8E9zYegxnh_aODUpb_UXnxlXvdZivG2FTHDyyyr2LpMh89JeNBUB5yG8spWBQQVKUpSOyxi6r965g-34iAE_CBt6eA==",
+          "clientEmail" : "sample-sa@sample-project.iam.gserviceaccount.com",
+          "privateKeyId" : "sample-private-key-id",
+          "clientX509CertUrl" : "https://www.googleapis.com/robot/v1/metadata/x509/sample-sa%40sample-project.iam.gserviceaccount.com",
+          "authProviderX509CertUrl" : "https://www.googleapis.com/oauth2/v1/certs"
+        }
+      },
+      "includeTeamDrives" : true,
+      "includeGoogleSheets" : true,
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913711632,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "followers" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681922",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "98c353c9",
+    "nameHash" : "3510479",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

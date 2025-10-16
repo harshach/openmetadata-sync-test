@@ -1,0 +1,157 @@
+{
+  "id" : "ef29a6ce-7f67-4657-9371-df2fdf171b30",
+  "name" : "x$memory_by_host_by_current_bytes",
+  "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes",
+  "version" : 0.1,
+  "updatedAt" : 1759925385174,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "host",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.host",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "current_count_used",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 41,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(41,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.current_count_used",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "current_allocated",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 41,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(41,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.current_allocated",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "current_avg_alloc",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 45,
+    "scale" : 4,
+    "dataTypeDisplay" : "decimal(45,4)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.current_avg_alloc",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "current_max_alloc",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.current_max_alloc",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "total_allocated",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$memory_by_host_by_current_bytes.total_allocated",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "cf1ed0fe-6fd6-47b0-a581-8e32718f034f",
+    "type" : "databaseSchema",
+    "name" : "sys",
+    "fullyQualifiedName" : "mysql_rds.default.sys",
+    "displayName" : "sys",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=TEMPTABLE DEFINER=`mysql.sys`@`localhost` SQL SECURITY INVOKER VIEW `sys`.`x$memory_by_host_by_current_bytes` (`host`,`current_count_used`,`current_allocated`,`current_avg_alloc`,`current_max_alloc`,`total_allocated`) AS select if((`performance_schema`.`memory_summary_by_host_by_event_name`.`HOST` is null),'background',`performance_schema`.`memory_summary_by_host_by_event_name`.`HOST`) AS `host`,sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_COUNT_USED`) AS `current_count_used`,sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_NUMBER_OF_BYTES_USED`) AS `current_allocated`,ifnull((sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_NUMBER_OF_BYTES_USED`) / nullif(sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_COUNT_USED`),0)),0) AS `current_avg_alloc`,max(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_NUMBER_OF_BYTES_USED`) AS `current_max_alloc`,sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`SUM_NUMBER_OF_BYTES_ALLOC`) AS `total_allocated` from `performance_schema`.`memory_summary_by_host_by_event_name` group by if((`performance_schema`.`memory_summary_by_host_by_event_name`.`HOST` is null),'background',`performance_schema`.`memory_summary_by_host_by_event_name`.`HOST`) order by sum(`performance_schema`.`memory_summary_by_host_by_event_name`.`CURRENT_NUMBER_OF_BYTES_USED`) desc",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "39db5be7c17125a8990084355a9794f0",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678970",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "16ac2ba9",
+    "nameHash" : "6942d55e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

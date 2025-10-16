@@ -1,0 +1,5 @@
+{
+  "contents" : [ "cache_inval_bgw_job.json", "cache_inval_hypertable.json", "cache_inval_extension.json" ],
+  "count" : 3,
+  "directory" : "tables"
+}

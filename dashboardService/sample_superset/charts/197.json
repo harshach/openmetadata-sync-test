@@ -1,0 +1,81 @@
+{
+  "id" : "a74b46af-13e6-4b9a-86c5-a28041dac6ab",
+  "name" : "197",
+  "displayName" : "Arcs",
+  "fullyQualifiedName" : "sample_superset.197",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730848,
+  "updatedBy" : "admin",
+  "chartType" : "Other",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20197%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "06fe35e9-1bf0-4f60-ae98-f26061265ef4",
+    "type" : "dashboard",
+    "name" : "12",
+    "fullyQualifiedName" : "sample_superset.12",
+    "description" : "",
+    "displayName" : "Misc Charts",
+    "deleted" : false
+  }, {
+    "id" : "1df24046-ce3b-45ca-b59d-98a1006d8686",
+    "type" : "dashboard",
+    "name" : "8",
+    "fullyQualifiedName" : "sample_superset.8",
+    "description" : "",
+    "displayName" : "Orders dashboard",
+    "deleted" : false
+  }, {
+    "id" : "27dd55de-95fe-4f28-bcef-df8d6982f3cb",
+    "type" : "dashboard",
+    "name" : "9",
+    "fullyQualifiedName" : "sample_superset.9",
+    "description" : "",
+    "displayName" : "COVID Vaccine Dashboard",
+    "deleted" : false
+  }, {
+    "id" : "a498bfc3-175c-4e28-afe3-96b79c6d6189",
+    "type" : "dashboard",
+    "name" : "11",
+    "fullyQualifiedName" : "sample_superset.11",
+    "description" : "",
+    "displayName" : "FCC New Coder Survey 2018",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681467",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "159fc052",
+    "nameHash" : "bf0f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

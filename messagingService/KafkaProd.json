@@ -1,0 +1,46 @@
+{
+  "id" : "1e40099f-9a07-438e-ab0b-0becbb71bbfd",
+  "name" : "KafkaProd",
+  "fullyQualifiedName" : "KafkaProd",
+  "serviceType" : "Kafka",
+  "connection" : {
+    "config" : {
+      "type" : "Kafka",
+      "saslPassword" : "fernet:gAAAAABo8E9zGNkzoO5k3KJQICiCXIqcJIW63PfFVc-Actansj9kf4a58Gs80c0mWrTC97zxbGgY3FmCcExS0uc2GBGRFL5GgFt6UMzpCiDuUo6wyPMT2XXSkKXiMJqyn_8xoanfJrJuqpQ3KeoWslTqtsM5WN8gWlZoOkI76u5nmioPa63hmVw=",
+      "saslUsername" : "HHYDLKIC6GHFFH4B",
+      "saslMechanism" : "PLAIN",
+      "consumerConfig" : { },
+      "bootstrapServers" : "pkc-921jm.us-east-2.aws.confluent.cloud:9092",
+      "securityProtocol" : "SASL_SSL",
+      "schemaRegistryURL" : "https://psrc-kk5gg.us-east-2.aws.confluent.cloud/",
+      "schemaRegistryConfig" : {
+        "basic.auth.user.info" : "2KJZZ3GWUD3HWM6Z:cfltLDbEGAn4MrOR6JK8VVp7AOLNnk+k2hR1AePFjDimZdZV38sn1rJZZ16WXsyg"
+      },
+      "supportsMetadataExtraction" : true,
+      "schemaRegistryTopicSuffixName" : "-value"
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759933401269,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "followers" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681788",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "2b662f27",
+    "nameHash" : "9c2dab7d",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

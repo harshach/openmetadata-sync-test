@@ -1,0 +1,5 @@
+{
+  "contents" : [ "ssot_utilization_detail.json", "icemarketdata_global.json", "dim_shop_.json", "customer_metrics_daily.json", "dim.shop.json", "fact_order.json", "dim_customer.json", "dim.product.json", "ice_global.json", "global.json", "marketing.json", "raw_customer.json", "global_market.json", "dim.product.variant.json", "dim_address_clean.json", "mortgage.json", "big_data_table_with_nested_columns.json", "dim___reserved__colon____reserved__arrow__address.json", "fact_sale.json", "dim_address.json", "agent_performance_summary.json", "test_long_description_table.json", "_______.json", "dim_location.json", "itm_utilization_detail_login_events.json", "performance_test_table.json", "raw_order.json", "fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididu_fb5fc085.json", "fact_session.json", "sales.json", "funds_closingprocessdocumentsrelationship.json", "dim.api_client.json", "dim_staff.json", "raw_product_catalog.json" ],
+  "count" : 34,
+  "directory" : "tables"
+}

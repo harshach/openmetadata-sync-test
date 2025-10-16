@@ -1,0 +1,57 @@
+{
+  "id" : "e3796319-1859-428a-96f3-b40d55ac76b6",
+  "name" : "board_presentation_q4.pptx",
+  "fullyQualifiedName" : "sample_google_drive.\"board_presentation_q4.pptx\"",
+  "displayName" : "Board Presentation Q4 2024",
+  "description" : "Quarterly board presentation with financial results",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Presentation",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  "fileExtension" : "pptx",
+  "path" : "/Executive/board_presentation_q4.pptx",
+  "size" : 8388608,
+  "checksum" : "7d793037a0760186574b0282f2f435e7",
+  "webViewLink" : "https://docs.google.com/presentation/d/1XYZ123456789/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1XYZ123456789",
+  "isShared" : false,
+  "fileVersion" : "8",
+  "sourceUrl" : "https://docs.google.com/presentation/d/1XYZ123456789/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720453,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681958",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1e219e5c",
+    "nameHash" : "40888143",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

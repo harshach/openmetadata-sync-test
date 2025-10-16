@@ -1,0 +1,139 @@
+{
+  "id" : "89ec11df-e4b1-4da3-a47d-4178d3683834",
+  "name" : "INNODB_TABLESPACES_BRIEF",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF",
+  "version" : 0.1,
+  "updatedAt" : 1759925333507,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "SPACE",
+    "dataType" : "VARBINARY",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varbinary(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF.SPACE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 268,
+    "dataTypeDisplay" : "varchar(268)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF.NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PATH",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF.PATH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FLAG",
+    "dataType" : "VARBINARY",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varbinary(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF.FLAG",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SPACE_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 7,
+    "dataTypeDisplay" : "varchar(7)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF.SPACE_TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=UNDEFINED DEFINER=`mysql.infoschema`@`localhost` SQL SECURITY DEFINER VIEW `information_schema`.`INNODB_TABLESPACES_BRIEF` AS select get_dd_tablespace_private_data(`ts`.`se_private_data`,'id') AS `SPACE`,`ts`.`name` AS `NAME`,`ts_files`.`file_name` AS `PATH`,get_dd_tablespace_private_data(`ts`.`se_private_data`,'flags') AS `FLAG`,if((get_dd_tablespace_private_data(`ts`.`se_private_data`,'id') = 0),'System',if((((get_dd_tablespace_private_data(`ts`.`se_private_data`,'flags') & 2048) >> 11) <> 0),'General','Single')) AS `SPACE_TYPE` from (`mysql`.`tablespace_files` `ts_files` join `mysql`.`tablespaces` `ts` on((`ts`.`id` = `ts_files`.`tablespace_id`))) where ((`ts`.`se_private_data` is not null) and (`ts`.`engine` = 'InnoDB') and (`ts`.`name` <> 'mysql') and (`ts`.`name` <> 'innodb_temporary'))",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "f7e88d6e2c9646026a35a5b08a8b3ea7",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595676093",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "22580574",
+    "nameHash" : "bce8ad9b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id" : "4d9fd75e-0f20-4ed6-aace-6a018a26367b",
+  "name" : "referential_constraints",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints",
+  "version" : 0.1,
+  "updatedAt" : 1759283766912,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "constraint_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.constraint_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "constraint_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.constraint_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "constraint_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.constraint_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "unique_constraint_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.unique_constraint_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "unique_constraint_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.unique_constraint_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "unique_constraint_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.unique_constraint_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "match_option",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.match_option",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "update_rule",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.update_rule",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "delete_rule",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.referential_constraints.delete_rule",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d6ab5da8-2973-420e-ba44-753b69750d16",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "648ae6aeb526238d26682a463d6fc005",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595674072",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "fb29147d",
+    "nameHash" : "119ead00",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

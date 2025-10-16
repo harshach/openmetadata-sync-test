@@ -1,0 +1,101 @@
+{
+  "id" : "e0138406-2c9b-474a-9408-14ec4384df1a",
+  "name" : "expenditures",
+  "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures",
+  "displayName" : "Expenditures for the current year",
+  "description" : "Bucket containing finance expenditures information",
+  "version" : 0.1,
+  "updatedAt" : 1758913735292,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "f58f43d7-676c-46e5-b7c9-21ac75c79357",
+    "type" : "container",
+    "name" : "finance",
+    "fullyQualifiedName" : "s3_storage_sample.departments.finance",
+    "description" : "Bucket containing finance department information",
+    "displayName" : "Finance department",
+    "deleted" : false
+  },
+  "children" : [ ],
+  "dataModel" : {
+    "isPartitioned" : false,
+    "columns" : [ {
+      "name" : "department_id",
+      "dataType" : "NUMERIC",
+      "dataTypeDisplay" : "numeric",
+      "description" : "The ID of the department. This column is the primary key for this table.",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures.department_id",
+      "tags" : [ ],
+      "constraint" : "PRIMARY_KEY",
+      "ordinalPosition" : 1,
+      "children" : [ ]
+    }, {
+      "name" : "approved",
+      "dataType" : "BOOLEAN",
+      "dataTypeDisplay" : "boolean",
+      "description" : "Whether this was already approved by upper management",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures.approved",
+      "tags" : [ ],
+      "ordinalPosition" : 2,
+      "children" : [ ]
+    }, {
+      "name" : "fraudulent_claims",
+      "dataType" : "BOOLEAN",
+      "dataTypeDisplay" : "boolean",
+      "description" : "Whether any claims were made for the expenditure at any point",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures.fraudulent_claims",
+      "tags" : [ ],
+      "ordinalPosition" : 3,
+      "children" : [ ]
+    }, {
+      "name" : "total_value_for_current_month",
+      "dataType" : "NUMERIC",
+      "dataTypeDisplay" : "numeric",
+      "description" : "The current total value spent for the expenditure as of beginning of the current month",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures.total_value_for_current_month",
+      "tags" : [ ],
+      "ordinalPosition" : 4,
+      "children" : [ ]
+    } ]
+  },
+  "prefix" : "/departments/finance/expenditures-2023",
+  "numberOfObjects" : 10.0,
+  "size" : 65536.0,
+  "fileFormats" : [ "zstd", "tsv" ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "27966621",
+    "nameHash" : "39e226d4",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

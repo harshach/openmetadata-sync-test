@@ -1,0 +1,97 @@
+{
+  "id" : "c4d845bf-dfb4-4a1f-889f-584a755e9ca5",
+  "name" : "Revenue_KPIs",
+  "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs",
+  "displayName" : "Revenue KPIs",
+  "description" : "Key revenue metrics",
+  "spreadsheet" : {
+    "id" : "b064248f-d43c-468c-bcbe-33cdb0ec3450",
+    "type" : "spreadsheet",
+    "name" : "kpi_dashboard_2024",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024",
+    "description" : "Company-wide key performance indicators tracking",
+    "displayName" : "KPI Dashboard 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "metric_name",
+    "displayName" : "Metric Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs.metric_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "target_value",
+    "displayName" : "Target Value",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs.target_value",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "actual_value",
+    "displayName" : "Actual Value",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs.actual_value",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "variance_percentage",
+    "displayName" : "Variance %",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs.variance_percentage",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "status",
+    "displayName" : "Status",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Revenue_KPIs.status",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913722140,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681999",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8eb7ff94",
+    "nameHash" : "cfad47d2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "d578f95c-e354-43cc-8ad7-58e0a76e289e",
+  "name" : "meeting_recording_2024Q4.mp4",
+  "fullyQualifiedName" : "sample_google_drive.\"meeting_recording_2024Q4.mp4\"",
+  "displayName" : "Q4 All Hands Meeting",
+  "description" : "Recording of quarterly all-hands meeting",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Video",
+  "mimeType" : "video/mp4",
+  "fileExtension" : "mp4",
+  "path" : "/Executive/meeting_recording_2024Q4.mp4",
+  "size" : 1073741824,
+  "checksum" : "02e74f10e0327ad868d138f2b4fdd6f0",
+  "webViewLink" : "https://drive.google.com/file/d/1MTG123456789/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1MTG123456789",
+  "isShared" : false,
+  "fileVersion" : "1",
+  "sourceUrl" : "https://drive.google.com/file/d/1MTG123456789/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721078,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681958",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f814979",
+    "nameHash" : "38db1018",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

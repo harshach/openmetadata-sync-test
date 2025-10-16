@@ -1,0 +1,57 @@
+{
+  "id" : "b0be4ebc-65bd-4126-b860-69f10e2e7008",
+  "name" : "211",
+  "displayName" : "Sales Predictions Accuracy",
+  "fullyQualifiedName" : "sample_superset.211",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731029,
+  "updatedBy" : "admin",
+  "chartType" : "Line",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20180%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "c0ee71f1-86db-4553-b876-73dba1c750fb",
+    "type" : "dashboard",
+    "name" : "forecast_sales_performance",
+    "fullyQualifiedName" : "sample_superset.forecast_sales_performance",
+    "description" : "",
+    "displayName" : "ETA Predictions Performance",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681467",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3f320e16",
+    "nameHash" : "c1d2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

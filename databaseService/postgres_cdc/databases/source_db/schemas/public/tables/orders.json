@@ -1,0 +1,161 @@
+{
+  "id" : "05b4417f-492e-4dfc-a390-5df72403107e",
+  "name" : "orders",
+  "fullyQualifiedName" : "postgres_cdc.source_db.public.orders",
+  "version" : 0.1,
+  "updatedAt" : 1759881308312,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "customer_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.customer_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "order_date",
+    "dataType" : "DATE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.order_date",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "total_amount",
+    "dataType" : "NUMERIC",
+    "dataLength" : 1,
+    "precision" : 10,
+    "scale" : 2,
+    "dataTypeDisplay" : "numeric(10,2)",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.total_amount",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "status",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "character varying(50)",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.status",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "created_at",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp without time zone",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.created_at",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "updated_at",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp without time zone",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders.updated_at",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "e743e5fc-4b91-446e-bf6f-87590926efaf",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9f01e5d1-2836-47b7-84be-4b72b23cd0c4",
+    "type" : "database",
+    "name" : "source_db",
+    "fullyQualifiedName" : "postgres_cdc.source_db",
+    "displayName" : "source_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "679771d8-7a7f-4d96-bae4-0a86c747e0d5",
+    "type" : "databaseService",
+    "name" : "postgres_cdc",
+    "fullyQualifiedName" : "postgres_cdc",
+    "displayName" : "postgres_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "Postgres",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "c149db97e703a828decbdb779e6b0344",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671963",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1dabc85a",
+    "nameHash" : "c3df62e5",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

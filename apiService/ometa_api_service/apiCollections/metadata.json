@@ -1,0 +1,5 @@
+{
+  "contents" : [ "users.json", "tables.json" ],
+  "count" : 2,
+  "directory" : "apiCollections"
+}

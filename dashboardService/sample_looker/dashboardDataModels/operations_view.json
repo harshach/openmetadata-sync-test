@@ -1,0 +1,77 @@
+{
+  "id" : "fa522009-30ca-4deb-9946-a60280af1c33",
+  "name" : "operations_view",
+  "displayName" : "Operations View",
+  "fullyQualifiedName" : "sample_looker.model.operations_view",
+  "description" : "Operations View from Sample Data",
+  "version" : 0.1,
+  "updatedAt" : 1758913732127,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "dataProducts" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "followers" : [ ],
+  "service" : {
+    "id" : "1f101632-260e-44de-83fb-691ecf97b651",
+    "type" : "dashboardService",
+    "name" : "sample_looker",
+    "fullyQualifiedName" : "sample_looker",
+    "displayName" : "sample_looker",
+    "deleted" : false
+  },
+  "serviceType" : "Looker",
+  "dataModelType" : "LookMlView",
+  "sql" : "view: operations {\n  sql_table_name: customers ;;\n\n  dimension: \"country_name\" {\n    type: string\n    sql: ${TABLE}.country ;;\n  }\n\n  dimension: \"count\" {\n    type: int\n    sql: ${TABLE}.amount ;;\n  }\n}",
+  "columns" : [ {
+    "name" : "country_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the country.",
+    "fullyQualifiedName" : "sample_looker.model.operations_view.country_name",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ]
+  }, {
+    "name" : "count",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Total number of vaccine candidates per country.",
+    "fullyQualifiedName" : "sample_looker.model.operations_view.count",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ]
+  }, {
+    "name" : "COUNT(Country_Name)",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Total number of vaccine candidates.",
+    "fullyQualifiedName" : "sample_looker.model.operations_view.COUNT(Country_Name)",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ]
+  } ],
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681454",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e064c3c4",
+    "nameHash" : "c9382f18",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

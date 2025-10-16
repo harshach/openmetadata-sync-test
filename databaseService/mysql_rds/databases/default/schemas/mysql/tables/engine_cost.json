@@ -1,0 +1,158 @@
+{
+  "id" : "13b69c7b-53be-4f32-b6ac-e4c333a8138f",
+  "name" : "engine_cost",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost",
+  "version" : 0.1,
+  "updatedAt" : 1759925343503,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "engine_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.engine_name",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "device_type",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.device_type",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "cost_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.cost_name",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "cost_value",
+    "dataType" : "FLOAT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "float",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.cost_value",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_update",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.last_update",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "comment",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1024,
+    "dataTypeDisplay" : "varchar(1024)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.comment",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "default_value",
+    "dataType" : "FLOAT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "float",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost.default_value",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "cost_name", "engine_name", "device_type" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "0200e859749c10d5d4da65866ae670d6",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671982",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "db709e14",
+    "nameHash" : "655d87aa",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

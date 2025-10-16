@@ -1,0 +1,83 @@
+{
+  "id" : "5d5e41cb-eb97-4948-bd0b-75f20fd29bf1",
+  "name" : "120357430190556",
+  "displayName" : "kafka_topic_ingestion",
+  "fullyQualifiedName" : "DatabricksPipeline.120357430190556",
+  "description" : "DLT Pipeline - IDLE",
+  "dataProducts" : [ ],
+  "version" : 0.2,
+  "updatedAt" : 1759992308408,
+  "updatedBy" : "admin",
+  "tasks" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "c935b098-2e7c-4f51-81cb-51e4a375a73b",
+    "type" : "pipelineService",
+    "name" : "DatabricksPipeline",
+    "fullyQualifiedName" : "DatabricksPipeline",
+    "displayName" : "DatabricksPipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "deleted",
+      "oldValue" : false,
+      "newValue" : true
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "deleted",
+      "oldValue" : false,
+      "newValue" : true
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1
+  },
+  "deleted" : true,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "16b9a212d9bd4361b0eb3bb7c772a285",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681695",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "ccf5610e",
+    "nameHash" : "f22b1b99",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id" : "8530664c-0140-47c4-bfe1-38ed4c791e9f",
+  "name" : "min_val",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.min_val",
+  "storedProcedureCode" : {
+    "code" : "tdigest_min_wrapper"
+  },
+  "version" : 0.2,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283841523,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "accessor_min_val_wrapper"
+      },
+      "newValue" : {
+        "code" : "tdigest_min_wrapper"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "04e65c67cceea1a01046d75964dbdcbc",
+      "newValue" : "594d23063f8fff2f16e710533a7e1928"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "accessor_min_val_wrapper"
+      },
+      "newValue" : {
+        "code" : "tdigest_min_wrapper"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "04e65c67cceea1a01046d75964dbdcbc",
+      "newValue" : "594d23063f8fff2f16e710533a7e1928"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "594d23063f8fff2f16e710533a7e1928",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680283",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "ab6f8160",
+    "nameHash" : "3f6f23b4",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

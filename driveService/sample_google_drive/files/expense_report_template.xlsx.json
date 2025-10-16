@@ -1,0 +1,66 @@
+{
+  "id" : "7a87ea02-6df6-4863-9d74-f2c70ccffd4c",
+  "name" : "expense_report_template.xlsx",
+  "fullyQualifiedName" : "sample_google_drive.Finance.\"expense_report_template.xlsx\"",
+  "displayName" : "Expense Report Template",
+  "description" : "Standard template for employee expense reports",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "directory" : {
+    "id" : "5dd002fb-1335-4b0f-a3c1-d23843bf6621",
+    "type" : "directory",
+    "name" : "Finance",
+    "fullyQualifiedName" : "sample_google_drive.Finance",
+    "description" : "Financial documents and reports",
+    "displayName" : "Finance Department",
+    "deleted" : false
+  },
+  "fileType" : "Spreadsheet",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "fileExtension" : "xlsx",
+  "path" : "/Finance/expense_report_template.xlsx",
+  "size" : 524288,
+  "checksum" : "8e296a067a37563370ded05f5a3bf3ec",
+  "webViewLink" : "https://docs.google.com/spreadsheets/d/1EXP901234567/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1EXP901234567",
+  "isShared" : true,
+  "fileVersion" : "20",
+  "sourceUrl" : "https://docs.google.com/spreadsheets/d/1EXP901234567/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720928,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "31e70439",
+    "nameHash" : "651acf09",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

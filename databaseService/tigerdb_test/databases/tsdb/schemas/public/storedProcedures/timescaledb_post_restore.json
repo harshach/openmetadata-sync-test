@@ -1,0 +1,67 @@
+{
+  "id" : "a253cc1d-3f24-4ac1-b726-fbb2231ba5fd",
+  "name" : "timescaledb_post_restore",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.timescaledb_post_restore",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    db text;\n    catalog_version text;\nBEGIN\n    SELECT m.value INTO catalog_version FROM pg_extension x\n    JOIN _timescaledb_catalog.metadata m ON m.key='timescaledb_version'\n    WHERE x.extname='timescaledb' AND x.extversion <> m.value;\n\n    -- check that a loaded dump is compatible with the currently running code\n    IF FOUND THEN\n        RAISE EXCEPTION 'catalog version mismatch, expected \"%\" seen \"%\"', '2.21.4', catalog_version;\n    END IF;\n\n    SELECT current_database() INTO db;\n    EXECUTE format($$ALTER DATABASE %I RESET timescaledb.restoring $$, db);\n    -- we cannot use reset here because the reset_val might not be off\n    SET timescaledb.restoring TO off;\n    PERFORM _timescaledb_functions.restart_background_workers();\n\n    RETURN true;\nEND\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283804685,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "ba408b4f2be57821e7e526282244eeb9",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680692",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1b7613eb",
+    "nameHash" : "b0826fd3",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

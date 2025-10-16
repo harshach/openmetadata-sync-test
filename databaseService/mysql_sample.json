@@ -1,0 +1,53 @@
+{
+  "id" : "f54dac32-c2d6-45a0-a131-4c97939f88c6",
+  "name" : "mysql_sample",
+  "fullyQualifiedName" : "mysql_sample",
+  "serviceType" : "Mysql",
+  "connection" : {
+    "config" : {
+      "type" : "Mysql",
+      "scheme" : "mysql+pymysql",
+      "authType" : {
+        "password" : "fernet:gAAAAABo8E9zJ9KLnJ3ZRNSE1c4JBBR7pV3QG_XzlIbWOxLFSxR4tpBfKpYrWJ1yqyAGli85TSat6H22u5DoLcfqJ3G45aIhMcg9zCHyzSJJQTRlDVxXksk="
+      },
+      "hostPort" : "localhost:3306",
+      "username" : "openmetadata_user",
+      "useSlowLogs" : false,
+      "databaseSchema" : "posts_db",
+      "supportsDataDiff" : true,
+      "supportsProfiler" : true,
+      "schemaFilterPattern" : {
+        "excludes" : [ "^information_schema$", "^performance_schema$" ],
+        "includes" : [ ]
+      },
+      "supportsQueryComment" : true,
+      "supportsDBTExtraction" : true,
+      "supportsUsageExtraction" : true,
+      "supportsLineageExtraction" : true,
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913710638,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "followers" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670502",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f48f8b5e",
+    "nameHash" : "142517e7",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id" : "edb1bc84-e941-4eb4-a0d8-3859819db07b",
+  "name" : "proxies_priv",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv",
+  "description" : "User proxy privileges",
+  "version" : 0.1,
+  "updatedAt" : 1759925345762,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "Host",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.Host",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "User",
+    "dataType" : "CHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "char(32)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.User",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Proxied_host",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.Proxied_host",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Proxied_user",
+    "dataType" : "CHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "char(32)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.Proxied_user",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "With_grant",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.With_grant",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Grantor",
+    "dataType" : "VARCHAR",
+    "dataLength" : 288,
+    "dataTypeDisplay" : "varchar(288)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.Grantor",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Timestamp",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv.Timestamp",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "Host", "User", "Proxied_host", "Proxied_user" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "48b7e1b75b97f912f9683e30654e6896",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678969",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f6aa0830",
+    "nameHash" : "5b597b82",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

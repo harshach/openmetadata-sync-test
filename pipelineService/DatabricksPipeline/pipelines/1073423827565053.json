@@ -1,0 +1,113 @@
+{
+  "id" : "f965c1b2-4a29-44b3-82e1-53da5765c461",
+  "name" : "1073423827565053",
+  "displayName" : "New Job Oct 07, 2025, 12:55 PM",
+  "fullyQualifiedName" : "DatabricksPipeline.1073423827565053",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759990713282,
+  "updatedBy" : "admin",
+  "tasks" : [ {
+    "name" : "MyTask",
+    "fullyQualifiedName" : "DatabricksPipeline.1073423827565053.MyTask",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/674173457665319",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "MyTask",
+    "fullyQualifiedName" : "DatabricksPipeline.1073423827565053.MyTask",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/674173457665319",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "MyTask",
+    "fullyQualifiedName" : "DatabricksPipeline.1073423827565053.MyTask",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/1121340185504610",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "MyTask",
+    "fullyQualifiedName" : "DatabricksPipeline.1073423827565053.MyTask",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/1121340185504610",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759822136262,
+    "executionStatus" : "Failed",
+    "taskStatus" : [ {
+      "name" : "MyTask",
+      "executionStatus" : "Failed",
+      "startTime" : 1759822136262,
+      "endTime" : 1759822269348,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/674173457665319",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    }, {
+      "name" : "MyTask",
+      "executionStatus" : "Failed",
+      "startTime" : 1759822136262,
+      "endTime" : 1759822269348,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/1073423827565053/run/674173457665319",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "c935b098-2e7c-4f51-81cb-51e4a375a73b",
+    "type" : "pipelineService",
+    "name" : "DatabricksPipeline",
+    "fullyQualifiedName" : "DatabricksPipeline",
+    "displayName" : "DatabricksPipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-09"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "5168ec7a7bb3cb787082faf41c3943dd",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681779",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3f028651",
+    "nameHash" : "d41e723d",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

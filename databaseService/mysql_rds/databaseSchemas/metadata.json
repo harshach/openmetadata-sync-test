@@ -1,0 +1,5 @@
+{
+  "contents" : [ "information_schema.json", "ecommerce.json", "performance_schema.json", "sys.json", "mysql.json" ],
+  "count" : 5,
+  "directory" : "databaseSchemas"
+}

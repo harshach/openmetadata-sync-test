@@ -1,0 +1,5 @@
+{
+  "contents" : [ "_pg_truetypid.json", "_pg_numeric_scale.json", "_pg_char_octet_length.json", "_pg_index_position.json", "_pg_datetime_precision.json", "_pg_numeric_precision_radix.json", "_pg_numeric_precision.json", "_pg_truetypmod.json", "_pg_expandarray.json", "_pg_char_max_length.json", "_pg_interval_type.json" ],
+  "count" : 11,
+  "directory" : "storedProcedures"
+}

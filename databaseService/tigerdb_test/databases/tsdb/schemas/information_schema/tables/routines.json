@@ -1,0 +1,909 @@
+{
+  "id" : "19541fa7-0c8c-4668-8b5c-65fafcdf1ccc",
+  "name" : "routines",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines",
+  "version" : 0.1,
+  "updatedAt" : 1759283764898,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "specific_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.specific_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "specific_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.specific_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "specific_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.specific_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "module_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.module_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "module_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.module_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "module_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.module_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "udt_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.udt_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "udt_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.udt_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "udt_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.udt_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "data_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.data_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_maximum_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.character_maximum_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_octet_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.character_octet_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.character_set_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.character_set_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.character_set_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.collation_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.collation_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.collation_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.numeric_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_precision_radix",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.numeric_precision_radix",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_scale",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.numeric_scale",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "datetime_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.datetime_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "interval_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.interval_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "interval_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.interval_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "type_udt_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.type_udt_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "type_udt_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.type_udt_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "type_udt_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.type_udt_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "scope_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.scope_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "scope_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.scope_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "scope_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.scope_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "maximum_cardinality",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.maximum_cardinality",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "dtd_identifier",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.dtd_identifier",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_body",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_body",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "routine_definition",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.routine_definition",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "external_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.external_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "external_language",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.external_language",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "parameter_style",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.parameter_style",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_deterministic",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.is_deterministic",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sql_data_access",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.sql_data_access",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_null_call",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.is_null_call",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sql_path",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.sql_path",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "schema_level_routine",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.schema_level_routine",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "max_dynamic_result_sets",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.max_dynamic_result_sets",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_user_defined_cast",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.is_user_defined_cast",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_implicitly_invocable",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.is_implicitly_invocable",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "security_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.security_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "to_sql_specific_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.to_sql_specific_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "to_sql_specific_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.to_sql_specific_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "to_sql_specific_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.to_sql_specific_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "as_locator",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.as_locator",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "created",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.time_stamp",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.created",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_altered",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.time_stamp",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.last_altered",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "new_savepoint_level",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.new_savepoint_level",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_udt_dependent",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.is_udt_dependent",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_from_data_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_from_data_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_as_locator",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_as_locator",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_char_max_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_char_max_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_char_octet_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_char_octet_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_char_set_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_char_set_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_char_set_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_char_set_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_char_set_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_char_set_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_collation_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_collation_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_collation_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_collation_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_collation_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_collation_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_numeric_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_numeric_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_numeric_precision_radix",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_numeric_precision_radix",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_numeric_scale",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_numeric_scale",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_datetime_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_datetime_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_interval_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_interval_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_interval_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_interval_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_type_udt_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_type_udt_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_type_udt_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_type_udt_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_type_udt_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_type_udt_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_scope_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_scope_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_scope_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_scope_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_scope_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_scope_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_maximum_cardinality",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_maximum_cardinality",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "result_cast_dtd_identifier",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.routines.result_cast_dtd_identifier",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d6ab5da8-2973-420e-ba44-753b69750d16",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "fded8fac3d71faa44efa65b426da2699",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671985",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "268aba3",
+    "nameHash" : "54b82f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

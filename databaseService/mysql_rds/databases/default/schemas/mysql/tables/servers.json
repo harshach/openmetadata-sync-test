@@ -1,0 +1,179 @@
+{
+  "id" : "006d18cd-bd30-46fe-b2ae-be3eab11b048",
+  "name" : "servers",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.servers",
+  "description" : "MySQL Foreign Servers table",
+  "version" : 0.1,
+  "updatedAt" : 1759925348016,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "Server_name",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Server_name",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Host",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Host",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Db",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Db",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Username",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Username",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Password",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Password",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Port",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Port",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Socket",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Socket",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Wrapper",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Wrapper",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Owner",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers.Owner",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "3cff000dc4115a81be88c873de8de2e3",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671951",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "5640b1bf",
+    "nameHash" : "7643b990",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

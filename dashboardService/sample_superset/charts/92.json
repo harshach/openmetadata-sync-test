@@ -1,0 +1,65 @@
+{
+  "id" : "62cd77ec-a398-46c6-9f97-083cb1032b9d",
+  "name" : "92",
+  "displayName" : "✈️ Relocation ability",
+  "fullyQualifiedName" : "sample_superset.92",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730808,
+  "updatedBy" : "admin",
+  "chartType" : "Other",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%2092%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "2b954815-b7fd-417b-bd64-bf32c280e833",
+    "type" : "dashboard",
+    "name" : "31",
+    "fullyQualifiedName" : "sample_superset.31",
+    "description" : "",
+    "displayName" : "Sales Dashboard",
+    "deleted" : false
+  }, {
+    "id" : "84be7b7e-cdf6-4d4f-9f34-90a97878b8b5",
+    "type" : "dashboard",
+    "name" : "33",
+    "fullyQualifiedName" : "sample_superset.33",
+    "description" : "",
+    "displayName" : "Slack Dashboard",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681466",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3c506971",
+    "nameHash" : "719",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

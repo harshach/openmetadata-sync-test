@@ -1,0 +1,126 @@
+{
+  "id" : "ff5139c4-0d7b-42be-9b0b-81f743554a90",
+  "name" : "createTable",
+  "displayName" : "Create a table",
+  "fullyQualifiedName" : "ometa_api_service.tables.createTable",
+  "description" : "Create a new table under an existing database",
+  "version" : 0.1,
+  "updatedAt" : 1758913748678,
+  "updatedBy" : "admin",
+  "endpointURL" : "https://docs.open-metadata.org/api/v1/tables",
+  "requestMethod" : "POST",
+  "requestSchema" : {
+    "schemaType" : "JSON",
+    "schemaFields" : [ {
+      "name" : "databaseSchema",
+      "dataType" : "STRING",
+      "description" : "db schema of new table",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.requestSchema.databaseSchema",
+      "tags" : [ ]
+    }, {
+      "name" : "name",
+      "dataType" : "STRING",
+      "description" : "name of table",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.requestSchema.name",
+      "tags" : [ ]
+    }, {
+      "name" : "columns",
+      "dataType" : "RECORD",
+      "description" : "list of columns",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.requestSchema.columns",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "name",
+        "dataType" : "STRING",
+        "description" : "name of column",
+        "fullyQualifiedName" : "ometa_api_service.tables.createTable.requestSchema.columns.name",
+        "tags" : [ ]
+      }, {
+        "name" : "datatype",
+        "dataType" : "STRING",
+        "description" : "datatype of column",
+        "fullyQualifiedName" : "ometa_api_service.tables.createTable.requestSchema.columns.datatype",
+        "tags" : [ ]
+      } ]
+    } ]
+  },
+  "responseSchema" : {
+    "schemaType" : "JSON",
+    "schemaFields" : [ {
+      "name" : "id",
+      "dataType" : "STRING",
+      "description" : "id of created table",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.responseSchema.id",
+      "tags" : [ ]
+    }, {
+      "name" : "name",
+      "dataType" : "STRING",
+      "description" : "name of created table",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.responseSchema.name",
+      "tags" : [ ]
+    }, {
+      "name" : "columns",
+      "dataType" : "RECORD",
+      "description" : "list of columns",
+      "fullyQualifiedName" : "ometa_api_service.tables.createTable.responseSchema.columns",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "name",
+        "dataType" : "STRING",
+        "description" : "name of column",
+        "fullyQualifiedName" : "ometa_api_service.tables.createTable.responseSchema.columns.name",
+        "tags" : [ ]
+      }, {
+        "name" : "datatype",
+        "dataType" : "STRING",
+        "description" : "datatype of column",
+        "fullyQualifiedName" : "ometa_api_service.tables.createTable.responseSchema.columns.datatype",
+        "tags" : [ ]
+      } ]
+    } ]
+  },
+  "apiCollection" : {
+    "id" : "c4d14eda-30c6-490e-a525-a22ac0c50ce5",
+    "type" : "apiCollection",
+    "name" : "tables",
+    "fullyQualifiedName" : "ometa_api_service.tables",
+    "displayName" : "tables",
+    "deleted" : false
+  },
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "1d1b56e2-f079-4d1f-bcea-25496fd6d8ea",
+    "type" : "apiService",
+    "name" : "ometa_api_service",
+    "fullyQualifiedName" : "ometa_api_service",
+    "displayName" : "ometa_api_service",
+    "deleted" : false
+  },
+  "serviceType" : "Rest",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681919",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c63185c2",
+    "nameHash" : "e1f0e832",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

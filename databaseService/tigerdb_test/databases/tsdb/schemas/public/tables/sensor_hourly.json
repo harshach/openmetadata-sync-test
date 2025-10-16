@@ -1,0 +1,170 @@
+{
+  "id" : "e9469bfd-754a-43ad-9c72-56d2856a8bbe",
+  "name" : "sensor_hourly",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly",
+  "version" : 0.1,
+  "updatedAt" : 1759283794322,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hour",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.hour",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "device_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.device_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "location",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.location",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "avg_temp",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.avg_temp",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "max_temp",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.max_temp",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "min_temp",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.min_temp",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "avg_humidity",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.avg_humidity",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "reading_count",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly.reading_count",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view public.sensor_hourly as  SELECT hour,\n    device_id,\n    location,\n    avg_temp,\n    max_temp,\n    min_temp,\n    avg_humidity,\n    reading_count\n   FROM _timescaledb_internal._materialized_hypertable_4;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "454f9b5276bba89b2b0b4a3cadde92d7",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678965",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e898726",
+    "nameHash" : "ca61fe96",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

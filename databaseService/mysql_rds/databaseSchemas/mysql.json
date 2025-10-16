@@ -1,0 +1,416 @@
+{
+  "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+  "name" : "mysql",
+  "fullyQualifiedName" : "mysql_rds.default.mysql",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759925342746,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "006d18cd-bd30-46fe-b2ae-be3eab11b048",
+    "type" : "table",
+    "name" : "servers",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.servers",
+    "description" : "MySQL Foreign Servers table",
+    "displayName" : "servers",
+    "deleted" : false
+  }, {
+    "id" : "041d09e3-8fe0-4d97-aad8-74f3bbeecf28",
+    "type" : "table",
+    "name" : "slow_log",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slow_log",
+    "description" : "Slow log",
+    "displayName" : "slow_log",
+    "deleted" : false
+  }, {
+    "id" : "081d7705-b1fe-4514-82ec-258cb2a00fda",
+    "type" : "table",
+    "name" : "rds_history",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history",
+    "displayName" : "rds_history",
+    "deleted" : false
+  }, {
+    "id" : "0ed14cec-f670-4221-afa0-75dab13f8321",
+    "type" : "table",
+    "name" : "replication_asynchronous_connection_failover_managed",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover_managed",
+    "description" : "The managed source configuration details",
+    "displayName" : "replication_asynchronous_connection_failover_managed",
+    "deleted" : false
+  }, {
+    "id" : "13b69c7b-53be-4f32-b6ac-e4c333a8138f",
+    "type" : "table",
+    "name" : "engine_cost",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.engine_cost",
+    "displayName" : "engine_cost",
+    "deleted" : false
+  }, {
+    "id" : "15c27eca-80ac-474e-9a61-054e6705eae1",
+    "type" : "table",
+    "name" : "columns_priv",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.columns_priv",
+    "description" : "Column privileges",
+    "displayName" : "columns_priv",
+    "deleted" : false
+  }, {
+    "id" : "1dc95457-b80a-43a5-b3d1-6a84e5fbf134",
+    "type" : "table",
+    "name" : "tables_priv",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.tables_priv",
+    "description" : "Table privileges",
+    "displayName" : "tables_priv",
+    "deleted" : false
+  }, {
+    "id" : "1f7d4f34-f2f7-4786-b792-6e99b2e1650a",
+    "type" : "table",
+    "name" : "innodb_table_stats",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.innodb_table_stats",
+    "displayName" : "innodb_table_stats",
+    "deleted" : false
+  }, {
+    "id" : "35372383-892d-452c-8acf-ceb3eb15711b",
+    "type" : "table",
+    "name" : "time_zone_transition",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.time_zone_transition",
+    "description" : "Time zone transitions",
+    "displayName" : "time_zone_transition",
+    "deleted" : false
+  }, {
+    "id" : "3b3d5e57-7424-4f26-b1b9-22c3127bf955",
+    "type" : "table",
+    "name" : "rds_global_status_history",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_global_status_history",
+    "displayName" : "rds_global_status_history",
+    "deleted" : false
+  }, {
+    "id" : "3c676d26-3066-4135-8587-6794d6bbeaa2",
+    "type" : "table",
+    "name" : "slave_relay_log_info",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_relay_log_info",
+    "description" : "Relay Log Information",
+    "displayName" : "slave_relay_log_info",
+    "deleted" : false
+  }, {
+    "id" : "436b1a61-56f2-496c-ab12-17c7f8cfa510",
+    "type" : "table",
+    "name" : "rds_configuration",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_configuration",
+    "displayName" : "rds_configuration",
+    "deleted" : false
+  }, {
+    "id" : "4d8709c1-5be8-4e07-ba93-7adff0b777de",
+    "type" : "table",
+    "name" : "replication_group_member_actions",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions",
+    "description" : "The member actions configuration.",
+    "displayName" : "replication_group_member_actions",
+    "deleted" : false
+  }, {
+    "id" : "506bc36c-103c-4bb6-a836-a62ef30b3712",
+    "type" : "table",
+    "name" : "time_zone_name",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.time_zone_name",
+    "description" : "Time zone names",
+    "displayName" : "time_zone_name",
+    "deleted" : false
+  }, {
+    "id" : "56f78924-c5df-4116-aa1b-eeec405c25c2",
+    "type" : "table",
+    "name" : "replication_asynchronous_connection_failover",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_asynchronous_connection_failover",
+    "description" : "The source configuration details",
+    "displayName" : "replication_asynchronous_connection_failover",
+    "deleted" : false
+  }, {
+    "id" : "58b07ab2-9318-4979-bed2-998d742aa1ed",
+    "type" : "table",
+    "name" : "component",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.component",
+    "description" : "Components",
+    "displayName" : "component",
+    "deleted" : false
+  }, {
+    "id" : "592b0c3e-90a5-441e-b86f-79f56fe8e60d",
+    "type" : "table",
+    "name" : "plugin",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.plugin",
+    "description" : "MySQL plugins",
+    "displayName" : "plugin",
+    "deleted" : false
+  }, {
+    "id" : "5d2bc537-9185-459f-a123-145180053c1e",
+    "type" : "table",
+    "name" : "help_category",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.help_category",
+    "description" : "help categories",
+    "displayName" : "help_category",
+    "deleted" : false
+  }, {
+    "id" : "626b871b-cf55-4ed2-b053-c271ff32240f",
+    "type" : "table",
+    "name" : "innodb_index_stats",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.innodb_index_stats",
+    "displayName" : "innodb_index_stats",
+    "deleted" : false
+  }, {
+    "id" : "67f7f4d9-61eb-4a15-a155-70344f7f8938",
+    "type" : "table",
+    "name" : "func",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.func",
+    "description" : "User defined functions",
+    "displayName" : "func",
+    "deleted" : false
+  }, {
+    "id" : "6dd44b9d-ee55-4a0e-ad54-67096053e4e2",
+    "type" : "table",
+    "name" : "slave_master_info",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info",
+    "description" : "Master Information",
+    "displayName" : "slave_master_info",
+    "deleted" : false
+  }, {
+    "id" : "6ef2faf5-d062-4016-a923-6a3047b2414e",
+    "type" : "table",
+    "name" : "gtid_executed",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.gtid_executed",
+    "displayName" : "gtid_executed",
+    "deleted" : false
+  }, {
+    "id" : "7b311876-a197-401d-8cbb-c566c193dba4",
+    "type" : "table",
+    "name" : "rds_sysinfo",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_sysinfo",
+    "displayName" : "rds_sysinfo",
+    "deleted" : false
+  }, {
+    "id" : "89e37b75-3d4b-492f-9e7c-241a29783c43",
+    "type" : "table",
+    "name" : "rds_reserved_users",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_reserved_users",
+    "displayName" : "rds_reserved_users",
+    "deleted" : false
+  }, {
+    "id" : "8e1b8aa2-b179-4442-b17a-4c3e3052add5",
+    "type" : "table",
+    "name" : "server_cost",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.server_cost",
+    "displayName" : "server_cost",
+    "deleted" : false
+  }, {
+    "id" : "90b3a872-4693-4aa6-a2e1-4450a1e9414c",
+    "type" : "table",
+    "name" : "default_roles",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.default_roles",
+    "description" : "Default roles",
+    "displayName" : "default_roles",
+    "deleted" : false
+  }, {
+    "id" : "91cf9806-2423-4940-9c52-9f35c0fac79e",
+    "type" : "table",
+    "name" : "password_history",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.password_history",
+    "description" : "Password history for user accounts",
+    "displayName" : "password_history",
+    "deleted" : false
+  }, {
+    "id" : "9e2cf1a5-6c3b-43ad-be18-82598a1b3993",
+    "type" : "table",
+    "name" : "general_log",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.general_log",
+    "description" : "General log",
+    "displayName" : "general_log",
+    "deleted" : false
+  }, {
+    "id" : "a7d24979-3b1c-4321-80e2-6e4d32a953d3",
+    "type" : "table",
+    "name" : "global_grants",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.global_grants",
+    "description" : "Extended global grants",
+    "displayName" : "global_grants",
+    "deleted" : false
+  }, {
+    "id" : "ba8469c9-caf3-4164-86f3-21f3a5f7d56c",
+    "type" : "table",
+    "name" : "help_topic",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.help_topic",
+    "description" : "help topics",
+    "displayName" : "help_topic",
+    "deleted" : false
+  }, {
+    "id" : "c162fb49-9c34-4cdb-b79a-0d54cec87066",
+    "type" : "table",
+    "name" : "rds_replication_status",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_replication_status",
+    "displayName" : "rds_replication_status",
+    "deleted" : false
+  }, {
+    "id" : "c18f0e18-4301-4343-aabc-00479767966f",
+    "type" : "table",
+    "name" : "procs_priv",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.procs_priv",
+    "description" : "Procedure privileges",
+    "displayName" : "procs_priv",
+    "deleted" : false
+  }, {
+    "id" : "c64ef7b7-89fa-478f-b4c5-f9c8af473868",
+    "type" : "table",
+    "name" : "rds_global_status_history_old",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_global_status_history_old",
+    "displayName" : "rds_global_status_history_old",
+    "deleted" : false
+  }, {
+    "id" : "ca8774da-c67c-44bd-bc1a-e0b00fb95d93",
+    "type" : "table",
+    "name" : "help_relation",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.help_relation",
+    "description" : "keyword-topic relation",
+    "displayName" : "help_relation",
+    "deleted" : false
+  }, {
+    "id" : "ce1c404e-32e7-4d01-a8ff-ec61f67ea8a8",
+    "type" : "table",
+    "name" : "slave_worker_info",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_worker_info",
+    "description" : "Worker Information",
+    "displayName" : "slave_worker_info",
+    "deleted" : false
+  }, {
+    "id" : "d140aa4b-074b-4a04-be2e-9db1d001393b",
+    "type" : "table",
+    "name" : "help_keyword",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.help_keyword",
+    "description" : "help keywords",
+    "displayName" : "help_keyword",
+    "deleted" : false
+  }, {
+    "id" : "d7ffbe47-16ca-4845-b586-46fb03289acb",
+    "type" : "table",
+    "name" : "user",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.user",
+    "description" : "Users and global privileges",
+    "displayName" : "user",
+    "deleted" : false
+  }, {
+    "id" : "e25e2d50-16e3-47bb-a81d-e8367a7bb778",
+    "type" : "table",
+    "name" : "time_zone_transition_type",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.time_zone_transition_type",
+    "description" : "Time zone transition types",
+    "displayName" : "time_zone_transition_type",
+    "deleted" : false
+  }, {
+    "id" : "e4f8f6fd-400e-4edb-b810-bc9f5d6d978a",
+    "type" : "table",
+    "name" : "time_zone_leap_second",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.time_zone_leap_second",
+    "description" : "Leap seconds information for time zones",
+    "displayName" : "time_zone_leap_second",
+    "deleted" : false
+  }, {
+    "id" : "e62b53b0-03fb-4f0d-b8b4-a6a2ba7a5deb",
+    "type" : "table",
+    "name" : "role_edges",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.role_edges",
+    "description" : "Role hierarchy and role grants",
+    "displayName" : "role_edges",
+    "deleted" : false
+  }, {
+    "id" : "e7dc9ba8-c4bd-4736-bd39-95aa4a523b79",
+    "type" : "table",
+    "name" : "rds_heartbeat2",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_heartbeat2",
+    "displayName" : "rds_heartbeat2",
+    "deleted" : false
+  }, {
+    "id" : "eacd8c93-ce34-4bb5-b553-71ab6c771553",
+    "type" : "table",
+    "name" : "time_zone",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.time_zone",
+    "description" : "Time zones",
+    "displayName" : "time_zone",
+    "deleted" : false
+  }, {
+    "id" : "edb1bc84-e941-4eb4-a0d8-3859819db07b",
+    "type" : "table",
+    "name" : "proxies_priv",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.proxies_priv",
+    "description" : "User proxy privileges",
+    "displayName" : "proxies_priv",
+    "deleted" : false
+  }, {
+    "id" : "f579cf18-9014-4a3b-b060-67bcda022654",
+    "type" : "table",
+    "name" : "replication_group_configuration_version",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_configuration_version",
+    "description" : "The group configuration version.",
+    "displayName" : "replication_group_configuration_version",
+    "deleted" : false
+  }, {
+    "id" : "f8df2090-e2a0-4750-999e-f037772af1fe",
+    "type" : "table",
+    "name" : "db",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.db",
+    "description" : "Database privileges",
+    "displayName" : "db",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "ab5030ae90f6378ff4e9608ca7161ed8",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670755",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "64332b90",
+    "nameHash" : "638c0a2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

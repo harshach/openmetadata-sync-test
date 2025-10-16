@@ -1,0 +1,57 @@
+{
+  "id" : "fb92520c-1bf9-4491-b9a0-3df47b01165c",
+  "name" : "employee_handbook_2024.docx",
+  "fullyQualifiedName" : "sample_google_drive.\"employee_handbook_2024.docx\"",
+  "displayName" : "Employee Handbook 2024",
+  "description" : "Updated employee handbook with company policies",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Document",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "fileExtension" : "docx",
+  "path" : "/HR/employee_handbook_2024.docx",
+  "size" : 3145728,
+  "checksum" : "5d41402abc4b2a76b9719d911017c592",
+  "webViewLink" : "https://docs.google.com/document/d/1ABC987654321/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1ABC987654321",
+  "isShared" : true,
+  "fileVersion" : "23",
+  "sourceUrl" : "https://docs.google.com/document/d/1ABC987654321/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720479,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681958",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "5f0a452d",
+    "nameHash" : "a70b93f8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

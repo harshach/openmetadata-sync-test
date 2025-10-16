@@ -1,0 +1,42 @@
+{
+  "id" : "b7befedd-45ad-4387-be0f-a9609ef110c1",
+  "name" : "kafka_cdc",
+  "fullyQualifiedName" : "kafka_cdc",
+  "serviceType" : "Kafka",
+  "connection" : {
+    "config" : {
+      "type" : "Kafka",
+      "saslMechanism" : "PLAIN",
+      "consumerConfig" : { },
+      "bootstrapServers" : "localhost:9092",
+      "securityProtocol" : "PLAINTEXT",
+      "schemaRegistryURL" : "http://localhost:8081/",
+      "schemaRegistryConfig" : { },
+      "supportsMetadataExtraction" : true,
+      "schemaRegistryTopicSuffixName" : "-value"
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759881337525,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "followers" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681788",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "5cdb9f2f",
+    "nameHash" : "24c22389",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

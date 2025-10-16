@@ -1,0 +1,129 @@
+{
+  "id" : "15b47c53-c9ef-4625-9e11-9c05c4a893c6",
+  "name" : "chunk_compression_settings",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings",
+  "version" : 0.1,
+  "updatedAt" : 1759283862202,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable",
+    "dataType" : "UNKNOWN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regclass",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings.hypertable",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "chunk",
+    "dataType" : "UNKNOWN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regclass",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings.chunk",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "segmentby",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings.segmentby",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "orderby",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings.orderby",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.chunk_compression_settings as  SELECT format('%I.%I'::text, ht.schema_name, ht.table_name)::regclass AS hypertable,\n    format('%I.%I'::text, ch.schema_name, ch.table_name)::regclass AS chunk,\n    array_to_string(s.segmentby, ','::text) AS segmentby,\n    un.orderby\n   FROM _timescaledb_catalog.hypertable ht\n     JOIN _timescaledb_catalog.chunk ch ON ch.hypertable_id = ht.id\n     JOIN _timescaledb_catalog.compression_settings s ON format('%I.%I'::text, ch.schema_name, ch.table_name)::regclass::oid = s.relid::oid\n     LEFT JOIN LATERAL ( SELECT string_agg(format('%I%s%s'::text, un_1.orderby,\n                CASE\n                    WHEN un_1.\"desc\" THEN ' DESC'::text\n                    ELSE ''::text\n                END,\n                CASE\n                    WHEN un_1.nullsfirst AND NOT un_1.\"desc\" THEN ' NULLS FIRST'::text\n                    WHEN NOT un_1.nullsfirst AND un_1.\"desc\" THEN ' NULLS LAST'::text\n                    ELSE ''::text\n                END), ','::text) AS orderby\n           FROM UNNEST(s.orderby, s.orderby_desc, s.orderby_nullsfirst) un_1(orderby, \"desc\", nullsfirst)) un ON true;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "0632bf778964d3229918b3a9736a9d00",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671983",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f564347c",
+    "nameHash" : "a7bd756e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

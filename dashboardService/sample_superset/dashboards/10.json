@@ -1,0 +1,89 @@
+{
+  "id" : "bb0db617-00e2-438f-8186-68d22f40c65d",
+  "name" : "10",
+  "displayName" : "deck.gl Demo",
+  "fullyQualifiedName" : "sample_superset.10",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731746,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/deck/",
+  "charts" : [ {
+    "id" : "5319cbe0-400e-42a0-8171-6002741052db",
+    "type" : "chart",
+    "name" : "127",
+    "fullyQualifiedName" : "sample_superset.127",
+    "description" : "",
+    "displayName" : "Are you an ethnic minority in your city?",
+    "deleted" : false
+  }, {
+    "id" : "80645232-f2be-4fc5-b4b5-0d01cd22219d",
+    "type" : "chart",
+    "name" : "114",
+    "fullyQualifiedName" : "sample_superset.114",
+    "description" : "",
+    "displayName" : "# of Games That Hit 100k in Sales By Release Year",
+    "deleted" : false
+  }, {
+    "id" : "ba70a9d0-9a6b-4aeb-b26c-07ebb24aea24",
+    "type" : "chart",
+    "name" : "166",
+    "fullyQualifiedName" : "sample_superset.166",
+    "description" : "",
+    "displayName" : "% Rural",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681412",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8ce5ab0c",
+    "nameHash" : "61f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

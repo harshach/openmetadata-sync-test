@@ -1,0 +1,62 @@
+{
+  "id" : "af3a80f2-2186-47ad-b273-6838a5e73a57",
+  "name" : "249916757892054",
+  "displayName" : "demo_85",
+  "fullyQualifiedName" : "databricks_pipeline.249916757892054",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759993798638,
+  "updatedBy" : "ingestion-bot",
+  "tasks" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "7609f351-9fdd-4f76-bdd0-dfa9df0123df",
+    "type" : "pipelineService",
+    "name" : "databricks_pipeline",
+    "fullyQualifiedName" : "databricks_pipeline",
+    "displayName" : "databricks_pipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "c7a789decaef93715d577fa238d2b259",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681769",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "504f9290",
+    "nameHash" : "6378ff90",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

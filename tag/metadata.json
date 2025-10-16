@@ -1,0 +1,5 @@
+{
+  "contents" : [ "Tier3.json", "URL.json", "DriverLicense.json", "Passport.json", "Person.json", "IBANCode.json", "Password.json", "Email.json", "Tier5.json", "Address.json", "Gender.json", "Location.json", "PhoneNumber.json", "Crypto.json", "Tier2.json", "MedicalLicense.json", "Tier4.json", "Article.json", "Tier1.json", "NRP.json", "Sensitive.json", "VATCode.json", "Bronze.json", "Silver.json", "None.json", "SpecialCategory.json", "QuickLink.json", "BankNumber.json", "BirthDate.json", "IPAddress.json", "CreditCardNumber.json", "Personal.json", "NonSensitive.json", "Gold.json", "DateTime.json", "HowToGuide.json", "NationalID.json" ],
+  "count" : 37,
+  "directory" : "tag"
+}

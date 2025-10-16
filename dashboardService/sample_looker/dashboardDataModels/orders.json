@@ -1,0 +1,103 @@
+{
+  "id" : "1e38d868-2312-46ab-b446-ee2f1cc28327",
+  "name" : "orders",
+  "displayName" : "Orders",
+  "fullyQualifiedName" : "sample_looker.model.orders",
+  "description" : "Orders explore from Sample Data",
+  "version" : 0.1,
+  "updatedAt" : 1758913732081,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "dataProducts" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "followers" : [ ],
+  "service" : {
+    "id" : "1f101632-260e-44de-83fb-691ecf97b651",
+    "type" : "dashboardService",
+    "name" : "sample_looker",
+    "fullyQualifiedName" : "sample_looker",
+    "displayName" : "sample_looker",
+    "deleted" : false
+  },
+  "serviceType" : "Looker",
+  "dataModelType" : "LookMlExplore",
+  "sql" : "view: orders {\n  sql_table_name: orders ;;\n\n  dimension: \"1. Phase I\" {\n    type: string\n    sql: ${TABLE}.status ;;\n  }\n\n  dimension: \"4. Authorized\" {\n    type: int\n    sql: ${TABLE}.amount ;;\n  }\n}",
+  "columns" : [ {
+    "name" : "0. Pre-clinical",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Pre-clinical'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"0. Pre-clinical\"",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ]
+  }, {
+    "name" : "2. Phase II or Combined I/II",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Phase II or Combined I/II'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"2. Phase II or Combined I/II\"",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ]
+  }, {
+    "name" : "1. Phase I",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Phase I'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"1. Phase I\"",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ]
+  }, {
+    "name" : "3. Phase III",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Phase III'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"3. Phase III\"",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ]
+  }, {
+    "name" : "4. Authorized",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Authorize'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"4. Authorized\"",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ]
+  }, {
+    "name" : "5. __reserved__quote__Delivery__reserved__quote__",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Vaccine Candidates in phase: 'Delivery'",
+    "fullyQualifiedName" : "sample_looker.model.orders.\"5. __reserved__quote__Delivery__reserved__quote__\"",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ]
+  } ],
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681445",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "77a45508",
+    "nameHash" : "c3df62e5",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

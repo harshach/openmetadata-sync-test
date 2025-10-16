@@ -1,0 +1,122 @@
+{
+  "id" : "174810ab-1dca-4daa-a9ec-9de4f1888177",
+  "name" : "avro_record",
+  "fullyQualifiedName" : "sample_kafka.avro_record",
+  "description" : "All Avro record related events gets captured in this topic",
+  "version" : 0.1,
+  "updatedAt" : 1758913730605,
+  "updatedBy" : "admin",
+  "service" : {
+    "id" : "5f8cebb2-5034-46ee-ae68-bdf05ed5b3c4",
+    "type" : "messagingService",
+    "name" : "sample_kafka",
+    "fullyQualifiedName" : "sample_kafka",
+    "displayName" : "sample_kafka",
+    "deleted" : false
+  },
+  "serviceType" : "Kafka",
+  "messageSchema" : {
+    "schemaText" : "{\n    \"namespace\": \"openmetadata.kafka\",\n    \"name\": \"level\",\n    \"type\": \"record\",\n    \"doc\": \"This is a first level record\",\n    \"fields\": [\n        {\n            \"name\": \"uid\",\n            \"type\": \"int\",\n            \"doc\": \"The field represents unique id\"\n        },\n        {\n            \"name\": \"somefield\",\n            \"type\": \"string\"\n        },\n        {\n            \"name\": \"options\",\n            \"doc\": \"The field represents options array\",\n            \"type\": {\n                \"type\": \"array\",\n                \"items\": {\n                    \"type\": \"record\",\n                    \"name\": \"lvl2_record\",\n                    \"doc\": \"The field represents a level 2 record\",\n                    \"fields\": [\n                        {\n                            \"name\": \"item1_lvl2\",\n                            \"type\": \"string\"\n                        },\n                        {\n                            \"name\": \"item2_lvl2\",\n                            \"type\": {\n                                \"type\": \"array\",\n                                \"items\": {\n                                    \"type\": \"record\",\n                                    \"name\": \"lvl3_record\",\n                                    \"fields\": [\n                                        {\n                                            \"name\": \"item1_lvl3\",\n                                            \"type\": \"string\",\n                                            \"doc\": \"The field represents level3 item\"\n                                        },\n                                        {\n                                            \"name\": \"item2_lvl3\",\n                                            \"type\": \"string\"\n                                        }\n                                    ]\n                                }\n                            }\n                        }\n                    ]\n                }\n            }\n        }\n    ]\n}",
+    "schemaType" : "Avro",
+    "schemaFields" : [ {
+      "name" : "level",
+      "dataType" : "RECORD",
+      "description" : "This is a first level record",
+      "fullyQualifiedName" : "sample_kafka.avro_record.level",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "uid",
+        "dataType" : "INT",
+        "dataTypeDisplay" : "int",
+        "description" : "The field represents unique id",
+        "fullyQualifiedName" : "sample_kafka.avro_record.level.uid",
+        "tags" : [ ]
+      }, {
+        "name" : "somefield",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.avro_record.level.somefield",
+        "tags" : [ ]
+      }, {
+        "name" : "options",
+        "dataType" : "ARRAY",
+        "dataTypeDisplay" : "ARRAY<record>",
+        "description" : "The field represents options array",
+        "fullyQualifiedName" : "sample_kafka.avro_record.level.options",
+        "tags" : [ ],
+        "children" : [ {
+          "name" : "lvl2_record",
+          "dataType" : "RECORD",
+          "description" : "The field represents a level 2 record",
+          "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record",
+          "tags" : [ ],
+          "children" : [ {
+            "name" : "item1_lvl2",
+            "dataType" : "STRING",
+            "dataTypeDisplay" : "string",
+            "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record.item1_lvl2",
+            "tags" : [ ]
+          }, {
+            "name" : "item2_lvl2",
+            "dataType" : "ARRAY",
+            "dataTypeDisplay" : "ARRAY<record>",
+            "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record.item2_lvl2",
+            "tags" : [ ],
+            "children" : [ {
+              "name" : "lvl3_record",
+              "dataType" : "RECORD",
+              "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record.item2_lvl2.lvl3_record",
+              "tags" : [ ],
+              "children" : [ {
+                "name" : "item1_lvl3",
+                "dataType" : "STRING",
+                "dataTypeDisplay" : "string",
+                "description" : "The field represents level3 item",
+                "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record.item2_lvl2.lvl3_record.item1_lvl3",
+                "tags" : [ ]
+              }, {
+                "name" : "item2_lvl3",
+                "dataType" : "STRING",
+                "dataTypeDisplay" : "string",
+                "fullyQualifiedName" : "sample_kafka.avro_record.level.options.lvl2_record.item2_lvl2.lvl3_record.item2_lvl3",
+                "tags" : [ ]
+              } ]
+            } ]
+          } ]
+        } ]
+      } ]
+    } ]
+  },
+  "partitions" : 128,
+  "cleanupPolicies" : [ "compact", "delete" ],
+  "replicationFactor" : 4,
+  "maximumMessageSize" : 249,
+  "retentionSize" : 1.931232624E9,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681832",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "95bdb110",
+    "nameHash" : "7f542bfe",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

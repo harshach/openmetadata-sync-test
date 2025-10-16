@@ -1,0 +1,81 @@
+{
+  "id" : "5319cbe0-400e-42a0-8171-6002741052db",
+  "name" : "127",
+  "displayName" : "Are you an ethnic minority in your city?",
+  "fullyQualifiedName" : "sample_superset.127",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730867,
+  "updatedBy" : "admin",
+  "chartType" : "Other",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20127%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "06fe35e9-1bf0-4f60-ae98-f26061265ef4",
+    "type" : "dashboard",
+    "name" : "12",
+    "fullyQualifiedName" : "sample_superset.12",
+    "description" : "",
+    "displayName" : "Misc Charts",
+    "deleted" : false
+  }, {
+    "id" : "21e50756-ed27-47f3-95a2-c152ef186e8c",
+    "type" : "dashboard",
+    "name" : "51",
+    "fullyQualifiedName" : "sample_superset.51",
+    "description" : "",
+    "displayName" : "Video Game Sales",
+    "deleted" : false
+  }, {
+    "id" : "84be7b7e-cdf6-4d4f-9f34-90a97878b8b5",
+    "type" : "dashboard",
+    "name" : "33",
+    "fullyQualifiedName" : "sample_superset.33",
+    "description" : "",
+    "displayName" : "Slack Dashboard",
+    "deleted" : false
+  }, {
+    "id" : "bb0db617-00e2-438f-8186-68d22f40c65d",
+    "type" : "dashboard",
+    "name" : "10",
+    "fullyQualifiedName" : "sample_superset.10",
+    "description" : "",
+    "displayName" : "deck.gl Demo",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681466",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "928fd922",
+    "nameHash" : "be36",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

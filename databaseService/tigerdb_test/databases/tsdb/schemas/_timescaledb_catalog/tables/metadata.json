@@ -1,0 +1,5 @@
+{
+  "contents" : [ "dimension.json", "continuous_aggs_hypertable_invalidation_log.json", "compression_settings.json", "chunk_constraint.json", "continuous_aggs_materialization_invalidation_log.json", "continuous_agg_migrate_plan.json", "metadata.json", "chunk_column_stats.json", "compression_chunk_size.json", "continuous_aggs_bucket_function.json", "continuous_agg.json", "compression_algorithm.json", "continuous_aggs_watermark.json", "telemetry_event.json", "chunk_index.json", "continuous_aggs_invalidation_threshold.json", "dimension_slice.json", "chunk.json", "hypertable.json", "tablespace.json", "continuous_agg_migrate_plan_step.json" ],
+  "count" : 21,
+  "directory" : "tables"
+}

@@ -1,0 +1,97 @@
+{
+  "id" : "8cabfc43-78cd-4f4f-a2c7-4016f797efd2",
+  "name" : "orders",
+  "displayName" : "Orders Dashboard",
+  "fullyQualifiedName" : "sample_looker.orders",
+  "description" : "This is a sample Dashboard for Looker",
+  "version" : 0.1,
+  "updatedAt" : 1758913732337,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/looker/dashboard/8/",
+  "charts" : [ {
+    "id" : "b6d1f43a-4461-4041-b42f-80387483a83c",
+    "type" : "chart",
+    "name" : "chart_4",
+    "fullyQualifiedName" : "sample_looker.chart_4",
+    "description" : "This is a sample Chart for Looker",
+    "displayName" : "Chart 4",
+    "deleted" : false
+  }, {
+    "id" : "eb7bcab5-7892-4e2d-a6b0-318582ffd268",
+    "type" : "chart",
+    "name" : "chart_3",
+    "fullyQualifiedName" : "sample_looker.chart_3",
+    "description" : "This is a sample Chart for Looker",
+    "displayName" : "✈️ Chart 3",
+    "deleted" : false
+  } ],
+  "dataModels" : [ {
+    "id" : "00d85c10-d127-4463-b14e-694a32c8ddc8",
+    "type" : "dashboardDataModel",
+    "name" : "operations",
+    "fullyQualifiedName" : "sample_looker.model.operations",
+    "description" : "Operations Explore from Sample Data",
+    "displayName" : "Operations",
+    "deleted" : false
+  }, {
+    "id" : "1e38d868-2312-46ab-b446-ee2f1cc28327",
+    "type" : "dashboardDataModel",
+    "name" : "orders",
+    "fullyQualifiedName" : "sample_looker.model.orders",
+    "description" : "Orders explore from Sample Data",
+    "displayName" : "Orders",
+    "deleted" : false
+  } ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "1f101632-260e-44de-83fb-691ecf97b651",
+    "type" : "dashboardService",
+    "name" : "sample_looker",
+    "fullyQualifiedName" : "sample_looker",
+    "displayName" : "sample_looker",
+    "deleted" : false
+  },
+  "serviceType" : "Looker",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681412",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "70da97f8",
+    "nameHash" : "c3df62e5",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

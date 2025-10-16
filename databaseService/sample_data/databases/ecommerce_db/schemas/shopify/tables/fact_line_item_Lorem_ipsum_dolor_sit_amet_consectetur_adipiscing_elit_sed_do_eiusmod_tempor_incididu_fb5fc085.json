@@ -1,0 +1,263 @@
+{
+  "id" : "d3ba971a-459b-4e06-bb46-2dbf5d82e057",
+  "name" : "fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru",
+  "description" : "The fact table contains information about the line items in orders. Each row in the table is a line item in an order. It contains product and product variant details as they were at the time of the order. This table does not include information about returns. Join this table with the TODO fact_sales table to get the details of the product on the day it was sold. This data will match what appears on the order in your Shopify admin as well as the in the Sales reports.",
+  "version" : 0.1,
+  "updatedAt" : 1758913726065,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "line_item_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "ID of the line item. This column is the primary key for the this table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.line_item_id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "billing_address_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.billing_address_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "order_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "ID of the order. This column is a foreign key reference to the orders_id column in the fact_order table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.order_id",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "product_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "ID of the product ordered, unless the line item is for shipping costs (you can add custom items using a draft order). This column is a foreign key reference to the product_id column in the dim.product table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.product_id",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "product_variant_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.product_variant_id",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "ID of the store. This column is a foreign key reference to the shop_id column in the dim_shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the line item. This name combines the product title and the variant title into the following format: product-title - variant-title. If there is no variant title, then the format is product-title. This column is the same as order.line_items.name\"in the Admin API.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.name",
+    "tags" : [ ],
+    "ordinalPosition" : 7,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "product_title",
+    "dataType" : "VARCHAR",
+    "dataLength" : 150,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the product ordered. This column is the same as order.line_items.title in the Admin API.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.product_title",
+    "tags" : [ ],
+    "ordinalPosition" : 8,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "price",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Price of the product variant.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.price",
+    "tags" : [ ],
+    "ordinalPosition" : 9,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "quantity",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Number of product variant items ordered in the line item.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.quantity",
+    "tags" : [ ],
+    "ordinalPosition" : 10,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "requires_shipping",
+    "dataType" : "BOOLEAN",
+    "dataTypeDisplay" : "boolean",
+    "description" : "Whether the product variant requires fulfillment (shipping). For example, online gift cards don't require shipping.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.requires_shipping",
+    "tags" : [ ],
+    "ordinalPosition" : 11,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "taxable",
+    "dataType" : "BOOLEAN",
+    "dataTypeDisplay" : "boolean",
+    "description" : "Whether taxes are charged for the product variant, otherwise contains 0. For example, when the line item is a gift card, taxes are not charged.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.taxable",
+    "tags" : [ ],
+    "ordinalPosition" : 12,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "gift_card",
+    "dataType" : "BOOLEAN",
+    "dataTypeDisplay" : "boolean",
+    "description" : "Whether the product variant is a gift card.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.gift_card",
+    "tags" : [ ],
+    "ordinalPosition" : 13,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "grams",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Weight of a single unit of the product variant. Contains 0 when the product variant is a gift card.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.grams",
+    "tags" : [ ],
+    "ordinalPosition" : 14,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "product_vendor",
+    "dataType" : "VARCHAR",
+    "dataLength" : 200,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the manufacturer, wholesaler, or other vendor of the product.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.product_vendor",
+    "tags" : [ ],
+    "ordinalPosition" : 15,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "fulfillable_quantity",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Number of product variant items in the line item that require fulfillment. Some product variants, such as gift cards and digital products, do not need to be fulfilled.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.fulfillable_quantity",
+    "tags" : [ ],
+    "ordinalPosition" : 16,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "fulfillment_service",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the fulfillment service provider that fulfilled (shipped) the variant ordered. Contains manual when there is no fulfillment service specified for the variant.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru.fulfillment_service",
+    "tags" : [ ],
+    "ordinalPosition" : 17,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/fact_line_item_Lorem_ipsum_dolor_sit_amet_consectetur_adipiscing_elit_sed_do_eiusmod_tempor_incididunt_ut_labore_et_dolore_magna_aliqua_Ut_enim_ad_minim_veniam_quis_nostrud_exercitation_ullamco_laboris_nisi_ut_aliquip_ex_ea_commodo_consequat_Duis_aute_iru",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678174",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "bae4e9fb",
+    "nameHash" : "fb5fc085",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

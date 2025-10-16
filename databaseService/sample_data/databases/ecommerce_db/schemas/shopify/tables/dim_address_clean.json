@@ -1,0 +1,248 @@
+{
+  "id" : "775e37da-ed8c-4c86-9aa6-5c70d7507a2c",
+  "name" : "dim_address_clean",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean",
+  "description" : "Created from dim_address after a small cleanup.",
+  "version" : 0.2,
+  "updatedAt" : 1758913748140,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "address_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Unique identifier for the address.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.address_id",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the store. This column is a foreign key reference to the shop_id column in the dim_shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "first_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "First name of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.first_name",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Last name of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.last_name",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "address",
+    "dataType" : "VARCHAR",
+    "dataLength" : 500,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Clean address",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.address",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "company",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the customer's business, if one exists.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.company",
+    "tags" : [ ],
+    "ordinalPosition" : 7,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "city",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the city. For example, Palo Alto.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.city",
+    "tags" : [ ],
+    "ordinalPosition" : 8,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "region",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the region, such as a province or state, where the customer is located. For example, Ontario or New York. This column is the same as CustomerAddress.province in the Admin API.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.region",
+    "tags" : [ ],
+    "ordinalPosition" : 9,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "zip",
+    "dataType" : "VARCHAR",
+    "dataLength" : 10,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The ZIP or postal code. For example, 90210.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.zip",
+    "tags" : [ ],
+    "ordinalPosition" : 10,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "country",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The full name of the country. For example, Canada.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.country",
+    "tags" : [ ],
+    "ordinalPosition" : 11,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "phone",
+    "dataType" : "VARCHAR",
+    "dataLength" : 15,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The phone number of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_address_clean.phone",
+    "tags" : [ ],
+    "ordinalPosition" : 12,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "address_id", "shop_id" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "schemaDefinition" : "CREATE VIEW dim_address_clean(address_id NUMERIC PRIMARY KEY, shop_id NUMERIC)",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1753704548101,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1754136548101,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1754136548101,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1753704548101,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1754136548101,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1754136548101,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/dim_address_clean",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1753704548101,
+      "accessedByAProcess" : "Alice"
+    },
+    "updated" : {
+      "timestamp" : 1754136548101,
+      "accessedByAProcess" : "Bob"
+    },
+    "accessed" : {
+      "timestamp" : 1754136548101,
+      "accessedByAProcess" : "Charlie"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675099",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "4ac9da4f",
+    "nameHash" : "252b6c7",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id" : "1f1d74b3-3a71-48d1-a2a0-bdc549204a4f",
+  "name" : "snowflake_etl",
+  "displayName" : "Snowflake ETL",
+  "fullyQualifiedName" : "sample_airflow.snowflake_etl",
+  "description" : "Snowflake ETL pipeline",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913732940,
+  "updatedBy" : "admin",
+  "sourceUrl" : "http://localhost:8080/tree?dag_id=snowflake_etl",
+  "tasks" : [ {
+    "name" : "snowflake_task",
+    "displayName" : "Snowflake Task",
+    "fullyQualifiedName" : "sample_airflow.snowflake_etl.snowflake_task",
+    "description" : "Airflow operator to perform ETL on snowflake tables",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ "assert_table_exists" ],
+    "taskType" : "SnowflakeOperator",
+    "tags" : [ ]
+  }, {
+    "name" : "assert_table_exists",
+    "displayName" : "Assert Table Exists",
+    "fullyQualifiedName" : "sample_airflow.snowflake_etl.assert_table_exists",
+    "description" : "Assert if a table exists",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ ],
+    "taskType" : "HiveOperator",
+    "tags" : [ ]
+  } ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3b66df21-f000-4338-a997-d67414670039",
+    "type" : "pipelineService",
+    "name" : "sample_airflow",
+    "fullyQualifiedName" : "sample_airflow",
+    "displayName" : "sample_airflow",
+    "deleted" : false
+  },
+  "serviceType" : "Airflow",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681551",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "52d75cc5",
+    "nameHash" : "3e503730",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

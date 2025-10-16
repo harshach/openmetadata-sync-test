@@ -1,0 +1,289 @@
+{
+  "id" : "ba562d61-3a05-4425-a7e3-1cdd24c9dc56",
+  "name" : "replication_connection_status",
+  "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status",
+  "version" : 0.1,
+  "updatedAt" : 1759925362682,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "CHANNEL_NAME",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.CHANNEL_NAME",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "GROUP_NAME",
+    "dataType" : "CHAR",
+    "dataLength" : 36,
+    "dataTypeDisplay" : "char(36)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.GROUP_NAME",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE_UUID",
+    "dataType" : "CHAR",
+    "dataLength" : 36,
+    "dataTypeDisplay" : "char(36)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.SOURCE_UUID",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "THREAD_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.THREAD_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SERVICE_STATE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(10)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.SERVICE_STATE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COUNT_RECEIVED_HEARTBEATS",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.COUNT_RECEIVED_HEARTBEATS",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_HEARTBEAT_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "description" : "Shows when the most recent heartbeat signal was received.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_HEARTBEAT_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "RECEIVED_TRANSACTION_SET",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "longtext",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.RECEIVED_TRANSACTION_SET",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_ERROR_NUMBER",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_ERROR_NUMBER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_ERROR_MESSAGE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1024,
+    "dataTypeDisplay" : "varchar(1024)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_ERROR_MESSAGE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_ERROR_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_ERROR_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_QUEUED_TRANSACTION",
+    "dataType" : "CHAR",
+    "dataLength" : 57,
+    "dataTypeDisplay" : "char(57)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_QUEUED_TRANSACTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_QUEUED_TRANSACTION_ORIGINAL_COMMIT_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_QUEUED_TRANSACTION_ORIGINAL_COMMIT_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_QUEUED_TRANSACTION_IMMEDIATE_COMMIT_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_QUEUED_TRANSACTION_IMMEDIATE_COMMIT_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_QUEUED_TRANSACTION_START_QUEUE_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_QUEUED_TRANSACTION_START_QUEUE_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_QUEUED_TRANSACTION_END_QUEUE_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.LAST_QUEUED_TRANSACTION_END_QUEUE_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUEUEING_TRANSACTION",
+    "dataType" : "CHAR",
+    "dataLength" : 57,
+    "dataTypeDisplay" : "char(57)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.QUEUEING_TRANSACTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUEUEING_TRANSACTION_ORIGINAL_COMMIT_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.QUEUEING_TRANSACTION_ORIGINAL_COMMIT_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUEUEING_TRANSACTION_IMMEDIATE_COMMIT_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.QUEUEING_TRANSACTION_IMMEDIATE_COMMIT_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUEUEING_TRANSACTION_START_QUEUE_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_status.QUEUEING_TRANSACTION_START_QUEUE_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "be72198b-dffd-41b4-b9e3-387b5f67c128",
+    "type" : "databaseSchema",
+    "name" : "performance_schema",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema",
+    "displayName" : "performance_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "d82a39781595717a0fb30229b10951d3",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595677018",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b15ff0fc",
+    "nameHash" : "ab958ec0",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

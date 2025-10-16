@@ -1,0 +1,64 @@
+{
+  "id" : "a102b96c-2725-414f-ab9a-9456cb9efaba",
+  "name" : "openmetadata-0",
+  "fullyQualifiedName" : "openmetadata-0",
+  "serviceType" : "Snowflake",
+  "connection" : {
+    "config" : {
+      "type" : "Snowflake",
+      "scheme" : "snowflake",
+      "account" : "dummy",
+      "database" : "dummy",
+      "password" : "fernet:gAAAAABo8E9zki4dxsHe5wtZQXKda83d2xhvkqKLyzQZIh-rIQriqSPmx4PGv0V2p9xkw4vnw5HjV_MD8S0rVqQQJQ8MzsPOIQ==",
+      "username" : "dummy",
+      "warehouse" : "dummy",
+      "creditCost" : 3.3,
+      "includeStreams" : false,
+      "supportsDataDiff" : true,
+      "supportsDatabase" : true,
+      "supportsProfiler" : true,
+      "accountUsageSchema" : "SNOWFLAKE.ACCOUNT_USAGE",
+      "schemaFilterPattern" : {
+        "excludes" : [ "^information_schema$" ],
+        "includes" : [ ]
+      },
+      "snowflakeSourceHost" : "app.snowflake.com",
+      "supportsQueryComment" : true,
+      "databaseFilterPattern" : {
+        "excludes" : [ "^snowflake$" ],
+        "includes" : [ ]
+      },
+      "supportsDBTExtraction" : true,
+      "supportsSystemProfile" : false,
+      "clientSessionKeepAlive" : false,
+      "includeTransientTables" : true,
+      "supportsUsageExtraction" : true,
+      "supportsLineageExtraction" : true,
+      "supportsMetadataExtraction" : true,
+      "supportsIncrementalMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913749160,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "followers" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670502",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "22b98c0c",
+    "nameHash" : "9b93c2dc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

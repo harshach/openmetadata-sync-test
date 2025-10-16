@@ -1,0 +1,42 @@
+{
+  "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+  "name" : "sample_superset",
+  "fullyQualifiedName" : "sample_superset",
+  "serviceType" : "Superset",
+  "connection" : {
+    "config" : {
+      "type" : "Superset",
+      "hostPort" : "http://localhost:8088/",
+      "connection" : {
+        "password" : "fernet:gAAAAABo8E9zUwrBkxy5gioO5tfYNyhU9itfNIZ8DIy0F0pyimz6g2DFveG1z3opb3JVvDekxPXwkANJzMjsQ9aUwsFkGW3ddA==",
+        "provider" : "db",
+        "username" : "admin",
+        "verifySSL" : "no-ssl"
+      },
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "owners" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913711079,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "followers" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681383",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e826961f",
+    "nameHash" : "b13a51fc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

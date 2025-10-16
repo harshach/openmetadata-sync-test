@@ -1,0 +1,269 @@
+{
+  "id" : "09db317b-b1eb-4596-b5cc-f8de053425a4",
+  "name" : "RDS_EVENTS_THREADS_WAITS_CURRENT",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT",
+  "version" : 0.1,
+  "updatedAt" : 1759925336119,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "THREAD_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.THREAD_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 128,
+    "dataTypeDisplay" : "varchar(128)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 10,
+    "dataTypeDisplay" : "varchar(10)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PROCESSLIST_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.PROCESSLIST_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "USER",
+    "dataType" : "VARCHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "varchar(32)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.USER",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "HOST",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.HOST",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DB",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.DB",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMMAND",
+    "dataType" : "VARCHAR",
+    "dataLength" : 16,
+    "dataTypeDisplay" : "varchar(16)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.COMMAND",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TIME",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "STATE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.STATE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "INFO",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "longtext",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.INFO",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUERY_DIGEST_TEXT",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "longtext",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.QUERY_DIGEST_TEXT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "QUERY_DIGEST_HASH",
+    "dataType" : "VARCHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "varchar(32)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.QUERY_DIGEST_HASH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PARENT_THREAD_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.PARENT_THREAD_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 128,
+    "dataTypeDisplay" : "varchar(128)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.EVENT_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_TIMER_START",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.EVENT_TIMER_START",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_TIMER_END",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.EVENT_TIMER_END",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EVENT_TIMER_WAIT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT.EVENT_TIMER_WAIT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE TEMPORARY TABLE `RDS_EVENTS_THREADS_WAITS_CURRENT` (\n  `THREAD_ID` bigint unsigned DEFAULT NULL,\n  `NAME` varchar(128) DEFAULT NULL,\n  `TYPE` varchar(10) DEFAULT NULL,\n  `PROCESSLIST_ID` bigint unsigned DEFAULT NULL,\n  `USER` varchar(32) DEFAULT NULL,\n  `HOST` varchar(255) DEFAULT NULL,\n  `DB` varchar(64) DEFAULT NULL,\n  `COMMAND` varchar(16) DEFAULT NULL,\n  `TIME` bigint unsigned DEFAULT NULL,\n  `STATE` varchar(64) DEFAULT NULL,\n  `INFO` longtext,\n  `QUERY_DIGEST_TEXT` longtext,\n  `QUERY_DIGEST_HASH` varchar(32) DEFAULT NULL,\n  `PARENT_THREAD_ID` bigint unsigned DEFAULT NULL,\n  `EVENT_NAME` varchar(128) DEFAULT NULL,\n  `EVENT_TIMER_START` bigint unsigned DEFAULT NULL,\n  `EVENT_TIMER_END` bigint unsigned DEFAULT NULL,\n  `EVENT_TIMER_WAIT` bigint unsigned DEFAULT NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "e6de0d31d6cc165cf830aed8cab3506f",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671969",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a7842a58",
+    "nameHash" : "7d9549da",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

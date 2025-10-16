@@ -1,0 +1,66 @@
+{
+  "id" : "e0cb9009-83f0-4c7b-8f35-3713a013cb55",
+  "name" : "policy_compression_execute",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.policy_compression_execute",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n  htoid       REGCLASS;\n  chunk_rec   RECORD;\n  idx_rec     RECORD;\n  numchunks_compressed   INTEGER := 0;\n  _message     text;\n  _detail      text;\n  _sqlstate    text;\n  -- fully compressed chunk status\n  status_fully_compressed int := 1;\n  -- chunk status bits:\n  bit_compressed int := 1;\n  bit_compressed_unordered int := 2;\n  bit_frozen int := 4;\n  bit_compressed_partial int := 8;\n  creation_lag INTERVAL := NULL;\n  chunks_failure INTEGER := 0;\nBEGIN\n\n  -- procedures with SET clause cannot execute transaction\n  -- control so we adjust search_path in procedure body\n  SET LOCAL search_path TO pg_catalog, pg_temp;\n\n  SELECT format('%I.%I', schema_name, table_name) INTO htoid\n  FROM _timescaledb_catalog.hypertable\n  WHERE id = htid;\n\n  -- for the integer cases, we have to compute the lag w.r.t\n  -- the integer_now function and then pass on to show_chunks\n  IF pg_typeof(lag) IN ('BIGINT'::regtype, 'INTEGER'::regtype, 'SMALLINT'::regtype) THEN\n    -- cannot have use_creation_time set with this\n    IF use_creation_time IS TRUE THEN\n        RAISE EXCEPTION 'job % cannot use creation time with integer_now function', job_id;\n    END IF;\n    lag := _timescaledb_functions.subtract_integer_from_now(htoid, lag::BIGINT);\n  END IF;\n\n  -- if use_creation_time has been specified then the lag needs to be used with the\n  -- \"compress_created_before\" argument. Otherwise the usual \"older_than\" argument\n  -- is good enough\n  IF use_creation_time IS TRUE THEN\n    creation_lag := lag;\n    lag := NULL;\n  END IF;\n\n  FOR chunk_rec IN\n    SELECT\n      show.oid, ch.schema_name, ch.table_name, ch.status\n    FROM\n      public.show_chunks(htoid, older_than => lag, created_before => creation_lag) AS show(oid)\n      INNER JOIN pg_class pgc ON pgc.oid = show.oid\n      INNER JOIN pg_namespace pgns ON pgc.relnamespace = pgns.oid\n      INNER JOIN _timescaledb_catalog.chunk ch ON ch.table_name = pgc.relname AND ch.schema_name = pgns.nspname AND ch.hypertable_id = htid\n    WHERE NOT ch.dropped\n    AND NOT ch.osm_chunk\n    -- Checking for chunks which are not fully compressed and not frozen\n    AND ch.status != status_fully_compressed\n    AND ch.status & bit_frozen = 0\n  LOOP\n    BEGIN\n      IF chunk_rec.status = bit_compressed OR recompress_enabled IS TRUE THEN\n        PERFORM public.compress_chunk(chunk_rec.oid, hypercore_use_access_method => useam);\n        numchunks_compressed := numchunks_compressed + 1;\n      END IF;\n    EXCEPTION WHEN OTHERS THEN\n      GET STACKED DIAGNOSTICS\n          _message = MESSAGE_TEXT,\n          _detail = PG_EXCEPTION_DETAIL,\n          _sqlstate = RETURNED_SQLSTATE;\n      RAISE WARNING 'converting chunk \"%\" to columnstore failed when recompress columnstore policy is executed', chunk_rec.oid::regclass::text\n          USING DETAIL = format('Message: (%s), Detail: (%s).', _message, _detail),\n                ERRCODE = _sqlstate;\n      chunks_failure := chunks_failure + 1;\n    END;\n    COMMIT;\n\n    -- went through recompression successfully now reindex indexes\n    IF (chunk_rec.status & bit_compressed_partial = bit_compressed_partial) AND (reindex_enabled IS TRUE) THEN\n      FOR idx_rec IN\n        SELECT idx.schemaname, idx.indexname\n        FROM pg_indexes idx\n        JOIN _timescaledb_catalog.chunk ch ON ch.schema_name = idx.schemaname AND ch.table_name = idx.tablename\n        WHERE idx.schemaname = chunk_rec.schema_name\n          AND idx.tablename = chunk_rec.table_name\n          AND ch.status = status_fully_compressed\n      LOOP\n        BEGIN\n          EXECUTE format('REINDEX INDEX %I.%I;', idx_rec.schemaname, idx_rec.indexname);\n        EXCEPTION WHEN OTHERS THEN\n          GET STACKED DIAGNOSTICS\n              _message = MESSAGE_TEXT,\n              _detail = PG_EXCEPTION_DETAIL,\n              _sqlstate = RETURNED_SQLSTATE;\n          RAISE WARNING 'reindexing index \"%.%\" for chunk \"%\" to columnstore failed when columnstore policy is executed', idx_rec.schemaname, idx_rec.indexname, chunk_rec.oid::regclass::text\n              USING DETAIL = format('Message: (%s), Detail: (%s).', _message, _detail),\n                    ERRCODE = _sqlstate;\n          chunks_failure := chunks_failure + 1;\n        END;\n        COMMIT;\n      END LOOP;\n    END IF;\n\n    -- SET LOCAL is only active until end of transaction.\n    -- While we could use SET at the start of the function we do not\n    -- want to bleed out search_path to caller, so we do SET LOCAL\n    -- again after COMMIT\n    SET LOCAL search_path TO pg_catalog, pg_temp;\n    IF verbose_log THEN\n       RAISE LOG 'job % completed processing chunk %.%', job_id, chunk_rec.schema_name, chunk_rec.table_name;\n    END IF;\n    IF maxchunks > 0 AND numchunks_compressed >= maxchunks THEN\n         EXIT;\n    END IF;\n  END LOOP;\n\n  IF chunks_failure > 0 THEN\n    RAISE EXCEPTION 'columnstore policy failure'\n      USING\n        DETAIL = format('Failed to convert %L chunks to columnstore. Successfully converted %L chunks.', chunks_failure, numchunks_compressed),\n        ERRCODE = 'data_exception';\n  END IF;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283710664,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "38fc47eadf2f0958da6586331c6b4b3b",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681106",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3557e5be",
+    "nameHash" : "4535d70f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

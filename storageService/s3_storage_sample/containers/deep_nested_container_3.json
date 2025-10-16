@@ -1,0 +1,60 @@
+{
+  "id" : "73d5bcb7-f52c-4c50-bd84-d72d9de898d7",
+  "name" : "deep_nested_container_3",
+  "fullyQualifiedName" : "s3_storage_sample.deep_nested_container_1.deep_nested_container_2.deep_nested_container_3",
+  "version" : 0.1,
+  "updatedAt" : 1758913735449,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "58e8192b-31ca-4132-93a4-ecc346ca1150",
+    "type" : "container",
+    "name" : "deep_nested_container_2",
+    "fullyQualifiedName" : "s3_storage_sample.deep_nested_container_1.deep_nested_container_2",
+    "displayName" : "deep_nested_container_2",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "571ac187-445e-4e3a-9b50-6f5c1b220bd9",
+    "type" : "container",
+    "name" : "deep_nested_container_4",
+    "fullyQualifiedName" : "s3_storage_sample.deep_nested_container_1.deep_nested_container_2.deep_nested_container_3.deep_nested_container_4",
+    "displayName" : "deep_nested_container_4",
+    "deleted" : false
+  } ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3a678c5c",
+    "nameHash" : "3425aae0",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

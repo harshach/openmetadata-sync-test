@@ -1,0 +1,157 @@
+{
+  "id" : "1805c4ac-c0bb-47ff-ae2e-1e8a37a7c85d",
+  "name" : "dim.shop",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.shop\"",
+  "description" : "This dimension table contains online shop information. This table contains one shop per row.",
+  "version" : 0.2,
+  "updatedAt" : 1758913748295,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Unique identifier for the store. This column is the primary key for this table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.shop\".shop_id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of your store.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.shop\".name",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "domain",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1000,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Primary domain specified for your online store. Your primary domain is the one that your customers and search engines see. For example, www.mycompany.com.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.shop\".domain",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1752840548253,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1753618148253,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1753531748253,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1752840548253,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1753618148253,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1753531748253,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/dim.shop",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1752840548253,
+      "accessedByAProcess" : "Alice"
+    },
+    "updated" : {
+      "timestamp" : 1753618148253,
+      "accessedByAProcess" : "Bob"
+    },
+    "accessed" : {
+      "timestamp" : 1753531748253,
+      "accessedByAProcess" : "Charlie"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671985",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "835d6829",
+    "nameHash" : "322249c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

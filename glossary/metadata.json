@@ -1,0 +1,5 @@
+{
+  "contents" : [ "test3.json", "test2.json", "test.json", "test4.json" ],
+  "count" : 4,
+  "directory" : "glossary"
+}

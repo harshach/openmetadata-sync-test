@@ -1,0 +1,149 @@
+{
+  "id" : "fd3bd901-bccd-45ce-97b8-62ad2ba5a08e",
+  "name" : "view_routine_usage",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage",
+  "version" : 0.1,
+  "updatedAt" : 1759283779624,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "table_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.table_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.table_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.table_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "specific_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.specific_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "specific_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.specific_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "specific_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_routine_usage.specific_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d6ab5da8-2973-420e-ba44-753b69750d16",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "505baefe177b7496b6182b3050e759cc",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678975",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "620f7ff4",
+    "nameHash" : "8a5aa64c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

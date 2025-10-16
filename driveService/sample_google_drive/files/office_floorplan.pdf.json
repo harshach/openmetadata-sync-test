@@ -1,0 +1,57 @@
+{
+  "id" : "602ae0bd-d739-4977-b839-9bf6e6b94807",
+  "name" : "office_floorplan.pdf",
+  "fullyQualifiedName" : "sample_google_drive.\"office_floorplan.pdf\"",
+  "displayName" : "Office Floor Plan",
+  "description" : "Current office layout and seating arrangement",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "PDF",
+  "mimeType" : "application/pdf",
+  "fileExtension" : "pdf",
+  "path" : "/Facilities/office_floorplan.pdf",
+  "size" : 2621440,
+  "checksum" : "45c48cce2e2d7fbdea1afc51c7c6ad26",
+  "webViewLink" : "https://drive.google.com/file/d/1FLP234567890/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1FLP234567890",
+  "isShared" : true,
+  "fileVersion" : "4",
+  "sourceUrl" : "https://drive.google.com/file/d/1FLP234567890/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720678,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1bdf1c22",
+    "nameHash" : "81135876",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

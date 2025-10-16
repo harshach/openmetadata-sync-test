@@ -1,0 +1,56 @@
+{
+  "id" : "a6f21d22-8988-4ca8-8e19-11d8f880b823",
+  "name" : "deleteTable",
+  "displayName" : "Delete table by ID",
+  "fullyQualifiedName" : "ometa_api_service.tables.deleteTable",
+  "description" : "Delete table by ID",
+  "version" : 0.1,
+  "updatedAt" : 1758913748709,
+  "updatedBy" : "admin",
+  "endpointURL" : "https://docs.open-metadata.org/api/v1/tables/%7Bid%7D",
+  "requestMethod" : "DELETE",
+  "apiCollection" : {
+    "id" : "c4d14eda-30c6-490e-a525-a22ac0c50ce5",
+    "type" : "apiCollection",
+    "name" : "tables",
+    "fullyQualifiedName" : "ometa_api_service.tables",
+    "displayName" : "tables",
+    "deleted" : false
+  },
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "1d1b56e2-f079-4d1f-bcea-25496fd6d8ea",
+    "type" : "apiService",
+    "name" : "ometa_api_service",
+    "fullyQualifiedName" : "ometa_api_service",
+    "displayName" : "ometa_api_service",
+    "deleted" : false
+  },
+  "serviceType" : "Rest",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681919",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "23c0185d",
+    "nameHash" : "bc7e98e3",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

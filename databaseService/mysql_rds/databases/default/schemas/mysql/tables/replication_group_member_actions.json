@@ -1,0 +1,156 @@
+{
+  "id" : "4d8709c1-5be8-4e07-ba93-7adff0b777de",
+  "name" : "replication_group_member_actions",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions",
+  "description" : "The member actions configuration.",
+  "version" : 0.1,
+  "updatedAt" : 1759925347502,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "name",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "description" : "The action name.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.name",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "event",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "The event that will trigger the action.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.event",
+    "tags" : [ ],
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "enabled",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Whether the action is enabled.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.enabled",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "type",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "The action type.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.type",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "priority",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "The order on which the action will be run, value between 1 and 100, lower values first.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.priority",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "error_handling",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "On errors during the action will be handled: IGNORE, CRITICAL.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.replication_group_member_actions.error_handling",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "name", "event" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "4443c6eea2e2a383d977a8dba2409acc",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595674072",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "708ea55",
+    "nameHash" : "4d7334ab",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id" : "dd9787fb-0f5e-4675-b4f7-99d505fdb89f",
+  "name" : "581249512057134",
+  "displayName" : "demo_sales_location_external_location_table_pipeline_2",
+  "fullyQualifiedName" : "databricks_pipeline.581249512057134",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759993784405,
+  "updatedBy" : "ingestion-bot",
+  "tasks" : [ {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/281561262604734",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/514116923923398",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/514116923923398",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/952592204715877",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/71062053197827",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/71062053197827",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/838051453204829",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/838051453204829",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/753982266483061",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/753982266483061",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/825089012390433",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "demo_sales_location_external_location_table_notebook_task_2",
+    "fullyQualifiedName" : "databricks_pipeline.581249512057134.demo_sales_location_external_location_table_notebook_task_2",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/825089012390433",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759917649731,
+    "executionStatus" : "Successful",
+    "taskStatus" : [ {
+      "name" : "demo_sales_location_external_location_table_notebook_task_2",
+      "executionStatus" : "Successful",
+      "startTime" : 1759917649731,
+      "endTime" : 1759917699987,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/581249512057134/run/281561262604734",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "7609f351-9fdd-4f76-bdd0-dfa9df0123df",
+    "type" : "pipelineService",
+    "name" : "databricks_pipeline",
+    "fullyQualifiedName" : "databricks_pipeline",
+    "displayName" : "databricks_pipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-09"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "9fc9241a1e3b046185cf744ec4498351",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681775",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "561adfba",
+    "nameHash" : "baf836d",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

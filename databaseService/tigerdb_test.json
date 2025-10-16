@@ -1,0 +1,60 @@
+{
+  "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+  "name" : "tigerdb_test",
+  "fullyQualifiedName" : "tigerdb_test",
+  "serviceType" : "Timescale",
+  "connection" : {
+    "config" : {
+      "type" : "Timescale",
+      "scheme" : "postgresql+psycopg2",
+      "sslMode" : "require",
+      "authType" : {
+        "password" : "fernet:gAAAAABo8E9zrOIjBfgwcA1xSBXa1BWs75e925ZOYod1hfOQojk_qkigpxjhfjWUFTvj5cgNW8NEajgyNVA0vEFLuo3KRAx_xkONOtJGVZmdhvZDJqsSnLI="
+      },
+      "database" : "tsdb",
+      "hostPort" : "vx076vydsu.cpyyf6skco.tsdb.cloud.timescale.com:33131",
+      "username" : "tsdbadmin",
+      "supportsDataDiff" : true,
+      "supportsDatabase" : true,
+      "supportsProfiler" : true,
+      "classificationName" : "TimescalePolicyTags",
+      "ingestAllDatabases" : false,
+      "schemaFilterPattern" : {
+        "excludes" : [ "^information_schema$", "^_timescaledb_.*$" ],
+        "includes" : [ ]
+      },
+      "supportsQueryComment" : true,
+      "databaseFilterPattern" : {
+        "excludes" : [ "^template1$", "^template0$" ],
+        "includes" : [ ]
+      },
+      "supportsDBTExtraction" : true,
+      "supportsUsageExtraction" : true,
+      "supportsLineageExtraction" : true,
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759283688777,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "followers" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670502",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "eae9722e",
+    "nameHash" : "efb99a14",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

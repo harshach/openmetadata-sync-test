@@ -1,0 +1,197 @@
+{
+  "id" : "f6938b81-20da-4e67-81a7-ceda723d2c0d",
+  "name" : "raw_product_catalog",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog",
+  "description" : "This is a raw product catalog table contains the product listing, price, seller etc.. represented in our online DB. ",
+  "version" : 0.2,
+  "updatedAt" : 1758913747978,
+  "updatedBy" : "admin",
+  "tableType" : "Partitioned",
+  "columns" : [ {
+    "name" : "comments",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.comments",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "products",
+    "dataType" : "ARRAY",
+    "arrayDataType" : "STRUCT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "array<struct<product_id:character varying(24),price:int,onsale:boolean,tax:int,weight:int,others:int,vendor:character varying(64), stock:int>>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.products",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "platform",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.platform",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "store_address",
+    "dataType" : "ARRAY",
+    "arrayDataType" : "STRUCT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "array<struct<name:character varying(32),street_address:character varying(128),city:character varying(32),postcode:character varying(8)>>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.store_address",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "first_order_date",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "The date (ISO 8601) and time (UTC) when the customer placed their first order. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.first_order_date",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_order_date",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "The date (ISO 8601) and time (UTC) when the customer placed their most recent order. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.raw_product_catalog.last_order_date",
+    "tags" : [ ],
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tablePartition" : {
+    "columns" : [ {
+      "columnName" : "_PARTITIONDATE",
+      "intervalType" : "INGESTION-TIME",
+      "interval" : "DAY"
+    } ]
+  },
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1756296547946,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1756296547946,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1756382947946,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1756296547946,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1756296547946,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1756382947946,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/raw_product_catalog",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1756296547946,
+      "accessedByAProcess" : "Alice"
+    },
+    "updated" : {
+      "timestamp" : 1756296547946,
+      "accessedByAProcess" : "Bob"
+    },
+    "accessed" : {
+      "timestamp" : 1756382947946,
+      "accessedByAProcess" : "Charlie"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678973",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3076df4d",
+    "nameHash" : "f7d232b2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

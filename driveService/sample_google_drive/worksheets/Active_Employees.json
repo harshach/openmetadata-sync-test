@@ -1,0 +1,105 @@
+{
+  "id" : "c12372a2-eab4-48d8-9aed-7caa9f3faf87",
+  "name" : "Active_Employees",
+  "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees",
+  "displayName" : "Active Employees",
+  "description" : "Current employee roster",
+  "spreadsheet" : {
+    "id" : "55c86535-281a-4b82-a2db-b106800bbec1",
+    "type" : "spreadsheet",
+    "name" : "hr_headcount_tracker",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker",
+    "description" : "Real-time employee headcount and organizational structure",
+    "displayName" : "HR Headcount Tracker",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "employee_id",
+    "displayName" : "Employee ID",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.employee_id",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "full_name",
+    "displayName" : "Full Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.full_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "department",
+    "displayName" : "Department",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.department",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "position",
+    "displayName" : "Position",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.position",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "hire_date",
+    "displayName" : "Hire Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.hire_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "location",
+    "displayName" : "Location",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.hr_headcount_tracker.Active_Employees.location",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913722000,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681999",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "4e0c0f90",
+    "nameHash" : "382a3d8c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

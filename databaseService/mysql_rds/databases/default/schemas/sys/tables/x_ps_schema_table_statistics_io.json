@@ -1,0 +1,205 @@
+{
+  "id" : "ac1d2701-c2f6-465a-b569-6915e23ae880",
+  "name" : "x$ps_schema_table_statistics_io",
+  "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io",
+  "version" : 0.1,
+  "updatedAt" : 1759925387207,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "table_schema",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.table_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.table_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "count_read",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.count_read",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sum_number_of_bytes_read",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 41,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(41,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.sum_number_of_bytes_read",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sum_timer_read",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.sum_timer_read",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "count_write",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.count_write",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sum_number_of_bytes_write",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 41,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(41,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.sum_number_of_bytes_write",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sum_timer_write",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.sum_timer_write",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "count_misc",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.count_misc",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sum_timer_misc",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 42,
+    "scale" : 0,
+    "dataTypeDisplay" : "decimal(42,0)",
+    "fullyQualifiedName" : "mysql_rds.default.sys.x$ps_schema_table_statistics_io.sum_timer_misc",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "cf1ed0fe-6fd6-47b0-a581-8e32718f034f",
+    "type" : "databaseSchema",
+    "name" : "sys",
+    "fullyQualifiedName" : "mysql_rds.default.sys",
+    "displayName" : "sys",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=TEMPTABLE DEFINER=`mysql.sys`@`localhost` SQL SECURITY INVOKER VIEW `sys`.`x$ps_schema_table_statistics_io` (`table_schema`,`table_name`,`count_read`,`sum_number_of_bytes_read`,`sum_timer_read`,`count_write`,`sum_number_of_bytes_write`,`sum_timer_write`,`count_misc`,`sum_timer_misc`) AS select `extract_schema_from_file_name`(`performance_schema`.`file_summary_by_instance`.`FILE_NAME`) AS `table_schema`,`extract_table_from_file_name`(`performance_schema`.`file_summary_by_instance`.`FILE_NAME`) AS `table_name`,sum(`performance_schema`.`file_summary_by_instance`.`COUNT_READ`) AS `count_read`,sum(`performance_schema`.`file_summary_by_instance`.`SUM_NUMBER_OF_BYTES_READ`) AS `sum_number_of_bytes_read`,sum(`performance_schema`.`file_summary_by_instance`.`SUM_TIMER_READ`) AS `sum_timer_read`,sum(`performance_schema`.`file_summary_by_instance`.`COUNT_WRITE`) AS `count_write`,sum(`performance_schema`.`file_summary_by_instance`.`SUM_NUMBER_OF_BYTES_WRITE`) AS `sum_number_of_bytes_write`,sum(`performance_schema`.`file_summary_by_instance`.`SUM_TIMER_WRITE`) AS `sum_timer_write`,sum(`performance_schema`.`file_summary_by_instance`.`COUNT_MISC`) AS `count_misc`,sum(`performance_schema`.`file_summary_by_instance`.`SUM_TIMER_MISC`) AS `sum_timer_misc` from `performance_schema`.`file_summary_by_instance` group by `table_schema`,`table_name`",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "9b4a1b90d350afceb6292132d73557d5",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595677006",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "bb205e52",
+    "nameHash" : "eb608003",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

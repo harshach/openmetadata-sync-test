@@ -1,0 +1,81 @@
+{
+  "id" : "21e50756-ed27-47f3-95a2-c152ef186e8c",
+  "name" : "51",
+  "displayName" : "Video Game Sales",
+  "fullyQualifiedName" : "sample_superset.51",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913732015,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/11/",
+  "charts" : [ {
+    "id" : "353813a5-023f-4cf4-a48c-77dd21093a39",
+    "type" : "chart",
+    "name" : "183",
+    "fullyQualifiedName" : "sample_superset.183",
+    "description" : "",
+    "displayName" : "Average and Sum Trends",
+    "deleted" : false
+  }, {
+    "id" : "5319cbe0-400e-42a0-8171-6002741052db",
+    "type" : "chart",
+    "name" : "127",
+    "fullyQualifiedName" : "sample_superset.127",
+    "description" : "",
+    "displayName" : "Are you an ethnic minority in your city?",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681411",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6ef695d9",
+    "nameHash" : "69c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

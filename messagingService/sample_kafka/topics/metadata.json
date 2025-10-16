@@ -1,0 +1,5 @@
+{
+  "contents" : [ "sales.json", "avro_record.json", "json_schema_record.json", "customer_events.json", "orders.json", "shop_products.json", "shop_updates.json", "customer_contacts.json", "address_book.json", "product_events.json" ],
+  "count" : 10,
+  "directory" : "topics"
+}

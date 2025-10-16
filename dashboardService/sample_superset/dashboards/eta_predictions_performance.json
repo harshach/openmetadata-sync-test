@@ -1,0 +1,73 @@
+{
+  "id" : "934e3913-43fd-4dff-b787-120f31084e5b",
+  "name" : "eta_predictions_performance",
+  "displayName" : "ETA Predictions Performance",
+  "fullyQualifiedName" : "sample_superset.eta_predictions_performance",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913732038,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/eta_predictions_performance/",
+  "charts" : [ {
+    "id" : "09a3d1fe-3b86-47c4-be34-77e1bf489811",
+    "type" : "chart",
+    "name" : "210",
+    "fullyQualifiedName" : "sample_superset.210",
+    "description" : "",
+    "displayName" : "ETA Predictions Accuracy",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681412",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b1cb507",
+    "nameHash" : "fb3b6a88",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

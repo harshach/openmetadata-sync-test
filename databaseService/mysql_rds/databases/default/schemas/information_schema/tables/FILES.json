@@ -1,0 +1,469 @@
+{
+  "id" : "b29793af-2c2e-446f-bcd7-3e3a04eb3c43",
+  "name" : "FILES",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES",
+  "version" : 0.1,
+  "updatedAt" : 1759925327982,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "FILE_ID",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.FILE_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FILE_NAME",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.FILE_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FILE_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.FILE_TYPE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLESPACE_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 268,
+    "dataTypeDisplay" : "varchar(268)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TABLESPACE_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_CATALOG",
+    "dataType" : "CHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "char",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TABLE_CATALOG",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_SCHEMA",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TABLE_SCHEMA",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_NAME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TABLE_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LOGFILE_GROUP_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.LOGFILE_GROUP_NAME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LOGFILE_GROUP_NUMBER",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.LOGFILE_GROUP_NUMBER",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ENGINE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.ENGINE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FULLTEXT_KEYS",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.FULLTEXT_KEYS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DELETED_ROWS",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.DELETED_ROWS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "UPDATE_COUNT",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.UPDATE_COUNT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FREE_EXTENTS",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.FREE_EXTENTS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TOTAL_EXTENTS",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TOTAL_EXTENTS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EXTENT_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.EXTENT_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "INITIAL_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.INITIAL_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MAXIMUM_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.MAXIMUM_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AUTOEXTEND_SIZE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.AUTOEXTEND_SIZE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CREATION_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.CREATION_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_UPDATE_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.LAST_UPDATE_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_ACCESS_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.LAST_ACCESS_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "RECOVER_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.RECOVER_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TRANSACTION_COUNTER",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TRANSACTION_COUNTER",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "VERSION",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.VERSION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ROW_FORMAT",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.ROW_FORMAT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TABLE_ROWS",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.TABLE_ROWS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AVG_ROW_LENGTH",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.AVG_ROW_LENGTH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DATA_LENGTH",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.DATA_LENGTH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MAX_DATA_LENGTH",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.MAX_DATA_LENGTH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "INDEX_LENGTH",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.INDEX_LENGTH",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DATA_FREE",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.DATA_FREE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CREATE_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.CREATE_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "UPDATE_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.UPDATE_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CHECK_TIME",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.CHECK_TIME",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CHECKSUM",
+    "dataType" : "BINARY",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "binary",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.CHECKSUM",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "STATUS",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.STATUS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "EXTRA",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar(256)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES.EXTRA",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=UNDEFINED DEFINER=`mysql.infoschema`@`localhost` SQL SECURITY DEFINER VIEW `information_schema`.`FILES` AS select internal_tablespace_id(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `FILE_ID`,replace(if(((locate(left(`tsf`.`file_name`,1),'./') = 0) and (substr(`tsf`.`file_name`,2,1) <> ':')),concat('./',`tsf`.`file_name`),`tsf`.`file_name`),'\\\\','/') AS `FILE_NAME`,internal_tablespace_type(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `FILE_TYPE`,`ts`.`name` AS `TABLESPACE_NAME`,'' AS `TABLE_CATALOG`,NULL AS `TABLE_SCHEMA`,NULL AS `TABLE_NAME`,internal_tablespace_logfile_group_name(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `LOGFILE_GROUP_NAME`,internal_tablespace_logfile_group_number(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `LOGFILE_GROUP_NUMBER`,`ts`.`engine` AS `ENGINE`,NULL AS `FULLTEXT_KEYS`,NULL AS `DELETED_ROWS`,NULL AS `UPDATE_COUNT`,internal_tablespace_free_extents(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `FREE_EXTENTS`,internal_tablespace_total_extents(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `TOTAL_EXTENTS`,internal_tablespace_extent_size(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `EXTENT_SIZE`,internal_tablespace_initial_size(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `INITIAL_SIZE`,internal_tablespace_maximum_size(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `MAXIMUM_SIZE`,internal_tablespace_autoextend_size(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `AUTOEXTEND_SIZE`,NULL AS `CREATION_TIME`,NULL AS `LAST_UPDATE_TIME`,NULL AS `LAST_ACCESS_TIME`,NULL AS `RECOVER_TIME`,NULL AS `TRANSACTION_COUNTER`,internal_tablespace_version(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `VERSION`,internal_tablespace_row_format(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `ROW_FORMAT`,NULL AS `TABLE_ROWS`,NULL AS `AVG_ROW_LENGTH`,NULL AS `DATA_LENGTH`,NULL AS `MAX_DATA_LENGTH`,NULL AS `INDEX_LENGTH`,internal_tablespace_data_free(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `DATA_FREE`,NULL AS `CREATE_TIME`,NULL AS `UPDATE_TIME`,NULL AS `CHECK_TIME`,NULL AS `CHECKSUM`,internal_tablespace_status(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `STATUS`,internal_tablespace_extra(`ts`.`name`,`tsf`.`file_name`,`ts`.`engine`,`ts`.`se_private_data`) AS `EXTRA` from (`mysql`.`tablespaces` `ts` join `mysql`.`tablespace_files` `tsf` on((`ts`.`id` = `tsf`.`tablespace_id`)))",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "680936ff45c104d7a986a8152d9c213e",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595677010",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1f9889e9",
+    "nameHash" : "3fcc257",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

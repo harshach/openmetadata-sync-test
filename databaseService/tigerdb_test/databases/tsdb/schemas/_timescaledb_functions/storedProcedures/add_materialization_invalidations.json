@@ -1,0 +1,104 @@
+{
+  "id" : "05355add-fd41-4406-9a1c-dd870c5b591d",
+  "name" : "add_materialization_invalidations",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.add_materialization_invalidations",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, invalidation);\nBEGIN\n    INSERT INTO _timescaledb_catalog.continuous_aggs_materialization_invalidation_log\n    VALUES (info.materialization_id,\n            _timescaledb_functions.to_unix_microseconds(lower(aligned)),\n            _timescaledb_functions.to_unix_microseconds(upper(aligned)));\nEND\n"
+  },
+  "version" : 0.4,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759285573962,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, invalidation);\nBEGIN\n    INSERT INTO _timescaledb_catalog.continuous_aggs_materialization_invalidation_log\n    VALUES (info.materialization_id,\n            _timescaledb_functions.to_unix_microseconds(lower(aligned)),\n            _timescaledb_functions.to_unix_microseconds(upper(aligned)));\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, invalidation);\nBEGIN\n    INSERT INTO _timescaledb_catalog.continuous_aggs_materialization_invalidation_log\n    VALUES (info.materialization_id,\n            _timescaledb_functions.to_unix_microseconds(lower(aligned)),\n            _timescaledb_functions.to_unix_microseconds(upper(aligned)));\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "bcf3eca7f2dbee84ecd81a7f5a247b01",
+      "newValue" : "76ee61a9d8065e1022766501f80849c4"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, invalidation);\nBEGIN\n    INSERT INTO _timescaledb_catalog.continuous_aggs_materialization_invalidation_log\n    VALUES (info.materialization_id,\n            _timescaledb_functions.to_unix_microseconds(lower(aligned)),\n            _timescaledb_functions.to_unix_microseconds(upper(aligned)));\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, invalidation);\nBEGIN\n    INSERT INTO _timescaledb_catalog.continuous_aggs_materialization_invalidation_log\n    VALUES (info.materialization_id,\n            _timescaledb_functions.to_unix_microseconds(lower(aligned)),\n            _timescaledb_functions.to_unix_microseconds(upper(aligned)));\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "bcf3eca7f2dbee84ecd81a7f5a247b01",
+      "newValue" : "76ee61a9d8065e1022766501f80849c4"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "76ee61a9d8065e1022766501f80849c4",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679184",
+    "lastSyncedVersion" : 0.4,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "124fa09",
+    "nameHash" : "9e41da55",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

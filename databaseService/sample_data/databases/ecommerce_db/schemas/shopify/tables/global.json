@@ -1,0 +1,258 @@
+{
+  "id" : "3d374b45-e248-4776-9417-219b6160864d",
+  "name" : "global",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global",
+  "description" : "This dimension table contains the billing and shipping addresses of customers. You can join this table with the sales table to generate lists of the billing and shipping addresses. Customers can enter their addresses more than once, so the same address can appear in more than one row in this table. This table contains one row per customer address.",
+  "version" : 0.1,
+  "updatedAt" : 1758913723462,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "address___reserved__colon____reserved__arrow__id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Unique identifier for the address.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.address___reserved__colon____reserved__arrow__id",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the store. This column is a foreign key reference to the shop_id column in the dim_shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "first_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "First name of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.first_name",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Last name of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.last_name",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "address1",
+    "dataType" : "VARCHAR",
+    "dataLength" : 500,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The first address line. For example, 150 Elgin St.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.address1",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "address2",
+    "dataType" : "VARCHAR",
+    "dataLength" : 500,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The second address line. For example, Suite 800.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.address2",
+    "tags" : [ ],
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "company",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the customer's business, if one exists.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.company",
+    "tags" : [ ],
+    "ordinalPosition" : 7,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "city",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the city. For example, Palo Alto.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.city",
+    "tags" : [ ],
+    "ordinalPosition" : 8,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "region",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The name of the region, such as a province or state, where the customer is located. For example, Ontario or New York. This column is the same as CustomerAddress.province in the Admin API.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.region",
+    "tags" : [ ],
+    "ordinalPosition" : 9,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "zip",
+    "dataType" : "VARCHAR",
+    "dataLength" : 10,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The ZIP or postal code. For example, 90210.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.zip",
+    "tags" : [ ],
+    "ordinalPosition" : 10,
+    "children" : [ ],
+    "customMetrics" : [ {
+      "id" : "ac6e7d68-9e31-49d6-9a73-2916018594c3",
+      "name" : "CountOfLAZipCode",
+      "columnName" : "zip",
+      "expression" : "SELECT COUNT(zip) FROM dim_address WHERE zip LIKE '900%'",
+      "updatedAt" : 1758913723731,
+      "updatedBy" : "admin"
+    }, {
+      "id" : "b46959ee-a7b0-4078-8928-9668dd390b31",
+      "name" : "CountOfOrangeCountyZipCode",
+      "columnName" : "zip",
+      "expression" : "SELECT COUNT(zip) FROM dim_address WHERE zip LIKE '92%'",
+      "updatedAt" : 1758913723757,
+      "updatedBy" : "admin"
+    } ]
+  }, {
+    "name" : "country",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The full name of the country. For example, Canada.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.country",
+    "tags" : [ ],
+    "ordinalPosition" : 11,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "phone",
+    "dataType" : "VARCHAR",
+    "dataLength" : 15,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The phone number of the customer.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.global.phone",
+    "tags" : [ ],
+    "ordinalPosition" : 12,
+    "children" : [ ],
+    "customMetrics" : [ {
+      "id" : "8f49ade5-3b00-4785-b139-ebc31dd8697f",
+      "name" : "CountOfNonUsPhoneNumbers",
+      "columnName" : "phone",
+      "expression" : "SELECT COUNT(phone) FROM dim_address WHERE phone NOT LIKE '1%'",
+      "updatedAt" : 1758913723784,
+      "updatedBy" : "admin"
+    } ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "PRIMARY_KEY",
+    "columns" : [ "address___reserved__colon____reserved__arrow__id", "shop_id" ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "schemaDefinition" : "CREATE TABLE dim_address(address_id NUMERIC PRIMARY KEY, shop_id NUMERIC)",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ {
+    "id" : "6b9fe535-d186-49a8-ba73-5e5c2e7325e8",
+    "name" : "CountOfFRAddress",
+    "expression" : "SELECT COUNT(address_id) FROM dim_address WHERE country = 'FR'",
+    "updatedAt" : 1758913723701,
+    "updatedBy" : "admin"
+  }, {
+    "id" : "b6c1dcce-edc3-4e49-b775-58f2b546b99c",
+    "name" : "CountOfUSAddress",
+    "expression" : "SELECT COUNT(address_id) FROM dim_address WHERE country = 'US'",
+    "updatedAt" : 1758913723673,
+    "updatedBy" : "admin"
+  } ],
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/global",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673046",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "7386a22b",
+    "nameHash" : "b5e903a3",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

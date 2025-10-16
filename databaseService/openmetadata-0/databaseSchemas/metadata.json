@@ -1,0 +1,5 @@
+{
+  "contents" : [ "openmetadata-schema-0.json", "openmetadata-schema-4.json", "openmetadata-schema-3.json", "openmetadata-schema-0.json", "openmetadata-schema-4.json", "openmetadata-schema-4.json", "openmetadata-schema-0.json", "openmetadata-schema-3.json", "openmetadata-schema-1.json", "openmetadata-schema-1.json", "openmetadata-schema-2.json", "openmetadata-schema-3.json", "openmetadata-schema-1.json", "openmetadata-schema-3.json", "openmetadata-schema-3.json", "openmetadata-schema-2.json", "openmetadata-schema-2.json", "openmetadata-schema-0.json", "openmetadata-schema-2.json", "openmetadata-schema-1.json", "openmetadata-schema-4.json", "openmetadata-schema-1.json", "openmetadata-schema-0.json", "openmetadata-schema-4.json", "openmetadata-schema-2.json" ],
+  "count" : 25,
+  "directory" : "databaseSchemas"
+}

@@ -1,0 +1,81 @@
+{
+  "id" : "a76831c3-c32d-4ec9-b467-7a47e4af46e2",
+  "name" : "dim_location_etl",
+  "displayName" : "dim_location etl",
+  "fullyQualifiedName" : "sample_airflow.dim_location_etl",
+  "description" : "diim_location ETL pipeline",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913732808,
+  "updatedBy" : "admin",
+  "sourceUrl" : "http://localhost:8080/tree?dag_id=dim_address_etl",
+  "tasks" : [ {
+    "name" : "dim_location_task",
+    "displayName" : "dim_location Task",
+    "fullyQualifiedName" : "sample_airflow.dim_location_etl.dim_location_task",
+    "description" : "Airflow operator to perform ETL and generate dim_location table",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=dim_location_task",
+    "downstreamTasks" : [ "assert_table_exists" ],
+    "taskType" : "PrestoOperator",
+    "tags" : [ ]
+  }, {
+    "name" : "assert_table_exists",
+    "displayName" : "Assert Table Exists",
+    "fullyQualifiedName" : "sample_airflow.dim_location_etl.assert_table_exists",
+    "description" : "Assert if a table exists",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ ],
+    "taskType" : "HiveOperator",
+    "tags" : [ ]
+  } ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3b66df21-f000-4338-a997-d67414670039",
+    "type" : "pipelineService",
+    "name" : "sample_airflow",
+    "fullyQualifiedName" : "sample_airflow",
+    "displayName" : "sample_airflow",
+    "deleted" : false
+  },
+  "serviceType" : "Airflow",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681707",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b7f24614",
+    "nameHash" : "a292f86a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

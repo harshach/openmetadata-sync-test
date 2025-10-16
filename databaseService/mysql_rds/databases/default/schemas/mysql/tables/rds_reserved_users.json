@@ -1,0 +1,119 @@
+{
+  "id" : "89e37b75-3d4b-492f-9e7c-241a29783c43",
+  "name" : "rds_reserved_users",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.rds_reserved_users",
+  "version" : 0.1,
+  "updatedAt" : 1759925350137,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "user",
+    "dataType" : "VARCHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "varchar(32)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_reserved_users.user",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "host",
+    "dataType" : "VARCHAR",
+    "dataLength" : 9,
+    "dataTypeDisplay" : "varchar(9)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_reserved_users.host",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "description",
+    "dataType" : "VARCHAR",
+    "dataLength" : 94,
+    "dataTypeDisplay" : "varchar(94)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_reserved_users.description",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE ALGORITHM=UNDEFINED DEFINER=`rdsadmin`@`localhost` SQL SECURITY DEFINER VIEW `mysql`.`rds_reserved_users` AS (select `mysql`.`user`.`User` AS `user`,'localhost' AS `host`,'RDS management user' AS `description` from `mysql`.`user` where ((convert(`mysql`.`user`.`User` using utf8mb4) collate utf8mb4_0900_ai_ci) = (convert('rdsadmin' using utf8mb4) collate utf8mb4_0900_ai_ci)) limit 1) union all (select `mysql`.`user`.`User` AS `user`,'%' AS `host`,'RDS replication user' AS `description` from `mysql`.`user` where ((convert(`mysql`.`user`.`User` using utf8mb4) collate utf8mb4_0900_ai_ci) = (convert('rdsrepladmin' using utf8mb4) collate utf8mb4_0900_ai_ci)) limit 1) union all select 'mysql.session' AS `user`,'localhost' AS `host`,'MySQL reserved system account (https://dev.mysql.com/doc/refman/8.0/en/reserved-accounts.html)' AS `description` union all select 'mysql.sys' AS `user`,'localhost' AS `host`,'MySQL reserved system account (https://dev.mysql.com/doc/refman/8.0/en/reserved-accounts.html)' AS `description` union all select 'mysql.infoschema' AS `user`,'localhost' AS `host`,'MySQL reserved system account (https://dev.mysql.com/doc/refman/8.0/en/reserved-accounts.html)' AS `description` union all select `mysql`.`user`.`User` AS `user`,'%' AS `host`,'RDS multi-AZ topology manager' AS `description` from `mysql`.`user` where (((convert(`mysql`.`user`.`User` using utf8mb4) collate utf8mb4_0900_ai_ci) = (convert('rdstopmgr' using utf8mb4) collate utf8mb4_0900_ai_ci)) and ((convert(`rds_is_semi_sync`() using utf8mb4) collate utf8mb4_0900_ai_ci) <> (convert('NO' using utf8mb4) collate utf8mb4_0900_ai_ci)))",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "d024dee9e8ce94cd366113e090f71e26",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595676093",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "84ac19fe",
+    "nameHash" : "88a01af",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

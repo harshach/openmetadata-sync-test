@@ -1,0 +1,77 @@
+{
+  "id" : "56c97b63-ae7a-4a33-bf71-d9c3297ee890",
+  "name" : "73",
+  "displayName" : "Vaccine Candidates per Country",
+  "fullyQualifiedName" : "sample_superset.model.73",
+  "description" : "Data of Vaccine Candidates per Country",
+  "version" : 0.1,
+  "updatedAt" : 1758913731221,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "dataProducts" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "followers" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "dataModelType" : "SupersetDataModel",
+  "sql" : "SELECT country_name AS country_name,\n       COUNT(*) AS count,\n       count(country_name) AS \"COUNT(Country_Name)\"\nFROM covid_vaccines\nGROUP BY country_name\nLIMIT 10000\nOFFSET 0;",
+  "columns" : [ {
+    "name" : "country_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 256,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the country.",
+    "fullyQualifiedName" : "sample_superset.model.73.country_name",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ]
+  }, {
+    "name" : "count",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Total number of vaccine candidates per country.",
+    "fullyQualifiedName" : "sample_superset.model.73.count",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ]
+  }, {
+    "name" : "COUNT(Country_Name)",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Total number of vaccine candidates.",
+    "fullyQualifiedName" : "sample_superset.model.73.COUNT(Country_Name)",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ]
+  } ],
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681445",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a793d692",
+    "nameHash" : "6dc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

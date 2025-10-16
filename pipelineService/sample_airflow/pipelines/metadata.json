@@ -1,0 +1,5 @@
+{
+  "contents" : [ "snowflake_etl.json", "dim_product_etl.json", "hive_etl.json", "dim_location_etl.json", "dim_user_etl.json", "dim_address_etl.json", "trino_etl.json", "presto_etl.json" ],
+  "count" : 8,
+  "directory" : "pipelines"
+}

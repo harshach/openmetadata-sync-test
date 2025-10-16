@@ -1,0 +1,97 @@
+{
+  "id" : "da488a10-e5c1-4ce8-b3e5-157840af3235",
+  "name" : "Sprint_Planning",
+  "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning",
+  "displayName" : "Sprint Planning",
+  "description" : "Agile sprint planning and tracking",
+  "spreadsheet" : {
+    "id" : "dbc09ee6-1772-4847-a1b2-7d7e98ad50b6",
+    "type" : "spreadsheet",
+    "name" : "product_roadmap_2024",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024",
+    "description" : "Product development timeline and feature planning",
+    "displayName" : "Product Roadmap 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "sprint_number",
+    "displayName" : "Sprint Number",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning.sprint_number",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "start_date",
+    "displayName" : "Start Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning.start_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "end_date",
+    "displayName" : "End Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning.end_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "story_points",
+    "displayName" : "Story Points",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning.story_points",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "velocity",
+    "displayName" : "Velocity",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "fullyQualifiedName" : "sample_google_drive.product_roadmap_2024.Sprint_Planning.velocity",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913722091,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681999",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "73aea1c",
+    "nameHash" : "75996fe2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

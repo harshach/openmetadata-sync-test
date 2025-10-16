@@ -1,0 +1,119 @@
+{
+  "id" : "c268095b-a01f-4965-84d4-39ba6850d8b1",
+  "name" : "posts_db",
+  "fullyQualifiedName" : "mysql_sample.default.posts_db",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913728151,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "f54dac32-c2d6-45a0-a131-4c97939f88c6",
+    "type" : "databaseService",
+    "name" : "mysql_sample",
+    "fullyQualifiedName" : "mysql_sample",
+    "displayName" : "mysql_sample",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "database" : {
+    "id" : "7e9036e0-42f9-4f0c-9294-99adff57e057",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_sample.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "02e50cc6-aa34-4d1e-b492-f589bafe6fa3",
+    "type" : "table",
+    "name" : "Users",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Users",
+    "displayName" : "Users",
+    "deleted" : false
+  }, {
+    "id" : "0809d024-af20-4e8d-8e3b-161e63361f6f",
+    "type" : "table",
+    "name" : "PostTags",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.PostTags",
+    "description" : "testdesc2",
+    "displayName" : "PostTags",
+    "deleted" : false
+  }, {
+    "id" : "226e7b33-d675-4db8-bd56-d7cca3331676",
+    "type" : "table",
+    "name" : "Categories",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Categories",
+    "displayName" : "Categories",
+    "deleted" : false
+  }, {
+    "id" : "32f5836f-9f90-4dcf-80bd-30b7964fbcba",
+    "type" : "table",
+    "name" : "Posts",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Posts",
+    "displayName" : "Posts",
+    "deleted" : false
+  }, {
+    "id" : "62d402f9-b11e-4521-afb4-758f8bd8ce35",
+    "type" : "table",
+    "name" : "Comments",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Comments",
+    "displayName" : "Comments",
+    "deleted" : false
+  }, {
+    "id" : "7ba22083-8a0f-48ba-97dd-889e4cf7ac89",
+    "type" : "table",
+    "name" : "Tags",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Tags",
+    "displayName" : "Tags",
+    "deleted" : false
+  }, {
+    "id" : "e6fc20cb-0ebd-4b85-9d4e-3199a488afa7",
+    "type" : "table",
+    "name" : "Profiles",
+    "fullyQualifiedName" : "mysql_sample.default.posts_db.Profiles",
+    "displayName" : "Profiles",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "https://localhost:3306/posts_db",
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670753",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "7ce2112c",
+    "nameHash" : "2d2d006a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

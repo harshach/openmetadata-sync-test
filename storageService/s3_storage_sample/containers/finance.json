@@ -1,0 +1,110 @@
+{
+  "id" : "f58f43d7-676c-46e5-b7c9-21ac75c79357",
+  "name" : "finance",
+  "fullyQualifiedName" : "s3_storage_sample.departments.finance",
+  "displayName" : "Finance department",
+  "description" : "Bucket containing finance department information",
+  "version" : 0.1,
+  "updatedAt" : 1758913735191,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "c1883ee1-df0f-4349-9cb3-8be010f2be37",
+    "type" : "container",
+    "name" : "departments",
+    "fullyQualifiedName" : "s3_storage_sample.departments",
+    "description" : "Bucket containing company department information",
+    "displayName" : "Company departments",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "e0138406-2c9b-474a-9408-14ec4384df1a",
+    "type" : "container",
+    "name" : "expenditures",
+    "fullyQualifiedName" : "s3_storage_sample.departments.finance.expenditures",
+    "description" : "Bucket containing finance expenditures information",
+    "displayName" : "Expenditures for the current year",
+    "deleted" : false
+  } ],
+  "dataModel" : {
+    "isPartitioned" : false,
+    "columns" : [ {
+      "name" : "department_id",
+      "dataType" : "NUMERIC",
+      "dataTypeDisplay" : "numeric",
+      "description" : "The ID of the department. This column is the primary key for this table.",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.department_id",
+      "tags" : [ ],
+      "constraint" : "PRIMARY_KEY",
+      "ordinalPosition" : 1,
+      "children" : [ ]
+    }, {
+      "name" : "budget_total_value",
+      "dataType" : "NUMERIC",
+      "dataTypeDisplay" : "numeric",
+      "description" : "The department's budget for the current year.",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.budget_total_value",
+      "tags" : [ ],
+      "ordinalPosition" : 2,
+      "children" : [ ]
+    }, {
+      "name" : "notes",
+      "dataType" : "VARCHAR",
+      "dataLength" : 100,
+      "dataTypeDisplay" : "varchar",
+      "description" : "Notes concerning sustainability for the budget.",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.notes",
+      "tags" : [ ],
+      "ordinalPosition" : 3,
+      "children" : [ ]
+    }, {
+      "name" : "budget_executor",
+      "dataType" : "VARCHAR",
+      "dataTypeDisplay" : "varchar",
+      "description" : "The responsible finance lead for the budget execution",
+      "fullyQualifiedName" : "s3_storage_sample.departments.finance.budget_executor",
+      "tags" : [ ],
+      "ordinalPosition" : 4,
+      "children" : [ ]
+    } ]
+  },
+  "prefix" : "/departments/finance/",
+  "numberOfObjects" : 75.0,
+  "size" : 286720.0,
+  "fileFormats" : [ "zip", "csv" ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d9a3ac62",
+    "nameHash" : "cd244fda",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

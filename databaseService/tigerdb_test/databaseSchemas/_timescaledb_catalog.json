@@ -1,0 +1,216 @@
+{
+  "id" : "7f611b11-6627-4479-bd65-49d6de8b367e",
+  "name" : "_timescaledb_catalog",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759283692649,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "0c17ea74-9210-4f25-aa34-ecfd513a9fd5",
+    "type" : "table",
+    "name" : "dimension",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.dimension",
+    "displayName" : "dimension",
+    "deleted" : false
+  }, {
+    "id" : "165e1837-d545-4cb2-b8ac-b23c07fc2e8b",
+    "type" : "table",
+    "name" : "continuous_aggs_hypertable_invalidation_log",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_aggs_hypertable_invalidation_log",
+    "displayName" : "continuous_aggs_hypertable_invalidation_log",
+    "deleted" : false
+  }, {
+    "id" : "17fbbae2-264a-4fa2-a293-7832dd7efc4c",
+    "type" : "table",
+    "name" : "compression_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.compression_settings",
+    "displayName" : "compression_settings",
+    "deleted" : false
+  }, {
+    "id" : "19027b96-f9f9-4300-9bb0-0a42978a6027",
+    "type" : "table",
+    "name" : "chunk_constraint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint",
+    "displayName" : "chunk_constraint",
+    "deleted" : false
+  }, {
+    "id" : "1bf5d32a-2289-4555-83f9-a02bac13edaa",
+    "type" : "table",
+    "name" : "continuous_aggs_materialization_invalidation_log",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_aggs_materialization_invalidation_log",
+    "displayName" : "continuous_aggs_materialization_invalidation_log",
+    "deleted" : false
+  }, {
+    "id" : "37a113fa-dc08-4050-a8e4-ba185e22629b",
+    "type" : "table",
+    "name" : "continuous_agg_migrate_plan",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_agg_migrate_plan",
+    "displayName" : "continuous_agg_migrate_plan",
+    "deleted" : false
+  }, {
+    "id" : "47fea08e-e2e8-4bee-82d6-58c6c7b11f4d",
+    "type" : "table",
+    "name" : "metadata",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.metadata",
+    "displayName" : "metadata",
+    "deleted" : false
+  }, {
+    "id" : "4d4ef7cb-d4f9-41fd-907a-73bdd8262f22",
+    "type" : "table",
+    "name" : "chunk_column_stats",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_column_stats",
+    "displayName" : "chunk_column_stats",
+    "deleted" : false
+  }, {
+    "id" : "4f2ef244-5f07-468b-b9dc-9f7dce7e081d",
+    "type" : "table",
+    "name" : "compression_chunk_size",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.compression_chunk_size",
+    "displayName" : "compression_chunk_size",
+    "deleted" : false
+  }, {
+    "id" : "50f5add4-4781-4235-9edb-2e6015b5ced2",
+    "type" : "table",
+    "name" : "continuous_aggs_bucket_function",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_aggs_bucket_function",
+    "displayName" : "continuous_aggs_bucket_function",
+    "deleted" : false
+  }, {
+    "id" : "6f4d4837-3453-4e44-8f67-7196d8e5e773",
+    "type" : "table",
+    "name" : "continuous_agg",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_agg",
+    "displayName" : "continuous_agg",
+    "deleted" : false
+  }, {
+    "id" : "7ed63952-f90d-45d6-a850-8bdb74a1370a",
+    "type" : "table",
+    "name" : "compression_algorithm",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.compression_algorithm",
+    "displayName" : "compression_algorithm",
+    "deleted" : false
+  }, {
+    "id" : "9a896dd2-882c-4de2-ac9a-b29e11353810",
+    "type" : "table",
+    "name" : "continuous_aggs_watermark",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_aggs_watermark",
+    "displayName" : "continuous_aggs_watermark",
+    "deleted" : false
+  }, {
+    "id" : "b6ccafb7-b1b5-4972-bbc9-d696ff828700",
+    "type" : "table",
+    "name" : "telemetry_event",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.telemetry_event",
+    "displayName" : "telemetry_event",
+    "deleted" : false
+  }, {
+    "id" : "bb5c7e54-484e-4202-8de3-285636db52f0",
+    "type" : "table",
+    "name" : "chunk_index",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_index",
+    "displayName" : "chunk_index",
+    "deleted" : false
+  }, {
+    "id" : "c4aa0c38-fc68-4add-8be1-01bf2635c522",
+    "type" : "table",
+    "name" : "continuous_aggs_invalidation_threshold",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_aggs_invalidation_threshold",
+    "displayName" : "continuous_aggs_invalidation_threshold",
+    "deleted" : false
+  }, {
+    "id" : "c571a065-8db9-4ee6-9b1b-2d036742614e",
+    "type" : "table",
+    "name" : "dimension_slice",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.dimension_slice",
+    "displayName" : "dimension_slice",
+    "deleted" : false
+  }, {
+    "id" : "e5a53f32-531a-4782-8e07-ddfa97165579",
+    "type" : "table",
+    "name" : "chunk",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk",
+    "displayName" : "chunk",
+    "deleted" : false
+  }, {
+    "id" : "ee4b69db-5584-4db0-92c3-691048943e12",
+    "type" : "table",
+    "name" : "hypertable",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.hypertable",
+    "displayName" : "hypertable",
+    "deleted" : false
+  }, {
+    "id" : "f162d88d-966c-45e5-b1b5-193edc8e92ae",
+    "type" : "table",
+    "name" : "tablespace",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.tablespace",
+    "displayName" : "tablespace",
+    "deleted" : false
+  }, {
+    "id" : "f8c687f4-6427-4c70-a056-6ba0539e6df7",
+    "type" : "table",
+    "name" : "continuous_agg_migrate_plan_step",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.continuous_agg_migrate_plan_step",
+    "displayName" : "continuous_agg_migrate_plan_step",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "56efb64ca9782a2b3c43bb19d2ee93be",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670750",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "22b7fcfd",
+    "nameHash" : "cb1d0f6",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

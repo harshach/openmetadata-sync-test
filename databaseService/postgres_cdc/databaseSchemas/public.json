@@ -1,0 +1,84 @@
+{
+  "id" : "e743e5fc-4b91-446e-bf6f-87590926efaf",
+  "name" : "public",
+  "fullyQualifiedName" : "postgres_cdc.source_db.public",
+  "description" : "standard public schema",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759881307879,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "service" : {
+    "id" : "679771d8-7a7f-4d96-bae4-0a86c747e0d5",
+    "type" : "databaseService",
+    "name" : "postgres_cdc",
+    "fullyQualifiedName" : "postgres_cdc",
+    "displayName" : "postgres_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "Postgres",
+  "database" : {
+    "id" : "9f01e5d1-2836-47b7-84be-4b72b23cd0c4",
+    "type" : "database",
+    "name" : "source_db",
+    "fullyQualifiedName" : "postgres_cdc.source_db",
+    "displayName" : "source_db",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "05b4417f-492e-4dfc-a390-5df72403107e",
+    "type" : "table",
+    "name" : "orders",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.orders",
+    "displayName" : "orders",
+    "deleted" : false
+  }, {
+    "id" : "2cf68b1b-901f-44d6-8589-b50608bb121d",
+    "type" : "table",
+    "name" : "customers",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers",
+    "displayName" : "customers",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "45940efa7815afc2309256a4a19c7924",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670756",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6817d80a",
+    "nameHash" : "c5bdb269",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

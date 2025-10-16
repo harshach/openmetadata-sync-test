@@ -1,0 +1,144 @@
+{
+  "id" : "8bc039bc-d240-42eb-9387-f66ee93299c7",
+  "name" : "openmetadata-schema-3",
+  "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913771045,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "a102b96c-2725-414f-ab9a-9456cb9efaba",
+    "type" : "databaseService",
+    "name" : "openmetadata-0",
+    "fullyQualifiedName" : "openmetadata-0",
+    "displayName" : "openmetadata-0",
+    "deleted" : false
+  },
+  "serviceType" : "Snowflake",
+  "database" : {
+    "id" : "f04d1a49-a01d-41f1-806f-5a04430be10a",
+    "type" : "database",
+    "name" : "openmetadata-db-3",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3",
+    "displayName" : "openmetadata-db-3",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "1d0c2561-6e8a-4c46-b1c5-c0b1ef326809",
+    "type" : "table",
+    "name" : "openmetadata-table-1",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-1",
+    "description" : "This is openmetadata-table-1 description.",
+    "displayName" : "openmetadata-table-1",
+    "deleted" : false
+  }, {
+    "id" : "1f36c6fc-2192-44b9-8aab-f4c86abe8080",
+    "type" : "table",
+    "name" : "openmetadata-table-8",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-8",
+    "description" : "This is openmetadata-table-8 description.",
+    "displayName" : "openmetadata-table-8",
+    "deleted" : false
+  }, {
+    "id" : "23415a5f-eebd-4f41-be3b-e70124393023",
+    "type" : "table",
+    "name" : "openmetadata-table-7",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-7",
+    "description" : "This is openmetadata-table-7 description.",
+    "displayName" : "openmetadata-table-7",
+    "deleted" : false
+  }, {
+    "id" : "520ea977-af0a-4280-8ec5-95648fe17274",
+    "type" : "table",
+    "name" : "openmetadata-table-6",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-6",
+    "displayName" : "openmetadata-table-6",
+    "deleted" : false
+  }, {
+    "id" : "6d96c2bf-df22-4ed9-a247-99eadab425b5",
+    "type" : "table",
+    "name" : "openmetadata-table-3",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-3",
+    "description" : "This is openmetadata-table-3 description.",
+    "displayName" : "openmetadata-table-3",
+    "deleted" : false
+  }, {
+    "id" : "6ec51d3c-6413-4c6b-86ee-04f70d929e64",
+    "type" : "table",
+    "name" : "openmetadata-table-9",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-9",
+    "displayName" : "openmetadata-table-9",
+    "deleted" : false
+  }, {
+    "id" : "c179b382-feda-48a4-85bb-d0b9b8c8d388",
+    "type" : "table",
+    "name" : "openmetadata-table-4",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-4",
+    "description" : "This is openmetadata-table-4 description.",
+    "displayName" : "openmetadata-table-4",
+    "deleted" : false
+  }, {
+    "id" : "cf1cf468-9d9b-4b04-b57f-b090671ebbf5",
+    "type" : "table",
+    "name" : "openmetadata-table-0",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-0",
+    "description" : "This is openmetadata-table-0 description.",
+    "displayName" : "openmetadata-table-0",
+    "deleted" : false
+  }, {
+    "id" : "e9f98d1c-94f9-45b1-9460-ea4be370daeb",
+    "type" : "table",
+    "name" : "openmetadata-table-5",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-5",
+    "displayName" : "openmetadata-table-5",
+    "deleted" : false
+  }, {
+    "id" : "ecc430d7-f27f-4126-8eba-422d5a2c2b51",
+    "type" : "table",
+    "name" : "openmetadata-table-2",
+    "fullyQualifiedName" : "openmetadata-0.openmetadata-db-3.openmetadata-schema-3.openmetadata-table-2",
+    "displayName" : "openmetadata-table-2",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670751",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c4a803ef",
+    "nameHash" : "ec27adb",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

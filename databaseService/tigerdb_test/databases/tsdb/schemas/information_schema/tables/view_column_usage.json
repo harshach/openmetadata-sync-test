@@ -1,0 +1,159 @@
+{
+  "id" : "7574af78-1a48-4431-9031-ccd2052bd95c",
+  "name" : "view_column_usage",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage",
+  "version" : 0.1,
+  "updatedAt" : 1759283778920,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "view_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.view_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.view_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.view_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.table_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.table_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "table_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.table_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "column_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.view_column_usage.column_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d6ab5da8-2973-420e-ba44-753b69750d16",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "66ea1716e7a3c287e57760670a461108",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675098",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "425f93be",
+    "nameHash" : "a118bed2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

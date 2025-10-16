@@ -1,0 +1,65 @@
+{
+  "id" : "08d5131d-3695-4276-8d2d-d4233467b9ab",
+  "name" : "117",
+  "displayName" : "Age distribution of respondents",
+  "fullyQualifiedName" : "sample_superset.117",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730825,
+  "updatedBy" : "admin",
+  "chartType" : "Histogram",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20117%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "27dd55de-95fe-4f28-bcef-df8d6982f3cb",
+    "type" : "dashboard",
+    "name" : "9",
+    "fullyQualifiedName" : "sample_superset.9",
+    "description" : "",
+    "displayName" : "COVID Vaccine Dashboard",
+    "deleted" : false
+  }, {
+    "id" : "2b954815-b7fd-417b-bd64-bf32c280e833",
+    "type" : "dashboard",
+    "name" : "31",
+    "fullyQualifiedName" : "sample_superset.31",
+    "description" : "",
+    "displayName" : "Sales Dashboard",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681465",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "141dd1df",
+    "nameHash" : "be17",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

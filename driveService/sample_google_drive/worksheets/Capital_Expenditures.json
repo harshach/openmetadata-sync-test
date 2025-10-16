@@ -1,0 +1,97 @@
+{
+  "id" : "51523956-c4bb-4bc5-9cc6-dd7819dcb0b8",
+  "name" : "Capital_Expenditures",
+  "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures",
+  "displayName" : "Capital Expenditures",
+  "description" : "CapEx planning and tracking",
+  "spreadsheet" : {
+    "id" : "afbbba96-701a-4096-900a-f05d2d0888ed",
+    "type" : "spreadsheet",
+    "name" : "annual_budget_2024",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024",
+    "description" : "Company-wide annual budget spreadsheet with department breakdowns",
+    "displayName" : "Annual Budget 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "project_name",
+    "displayName" : "Project Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures.project_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "department",
+    "displayName" : "Department",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures.department",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "capex_amount",
+    "displayName" : "CapEx Amount",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures.capex_amount",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "approval_status",
+    "displayName" : "Approval Status",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures.approval_status",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "expected_roi_years",
+    "displayName" : "Expected ROI (Years)",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Capital_Expenditures.expected_roi_years",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721860,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "821ebb39",
+    "nameHash" : "f482e08b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

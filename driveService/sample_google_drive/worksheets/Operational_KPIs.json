@@ -1,0 +1,97 @@
+{
+  "id" : "02e4d9a3-5b86-4a49-8491-2f2ee544bb3e",
+  "name" : "Operational_KPIs",
+  "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs",
+  "displayName" : "Operational KPIs",
+  "description" : "Operations performance metrics",
+  "spreadsheet" : {
+    "id" : "b064248f-d43c-468c-bcbe-33cdb0ec3450",
+    "type" : "spreadsheet",
+    "name" : "kpi_dashboard_2024",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024",
+    "description" : "Company-wide key performance indicators tracking",
+    "displayName" : "KPI Dashboard 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "kpi_name",
+    "displayName" : "KPI Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs.kpi_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "unit_of_measure",
+    "displayName" : "Unit of Measure",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs.unit_of_measure",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "baseline",
+    "displayName" : "Baseline",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs.baseline",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "current_value",
+    "displayName" : "Current Value",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs.current_value",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "trend",
+    "displayName" : "Trend",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.kpi_dashboard_2024.Operational_KPIs.trend",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913722165,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "96481fa1",
+    "nameHash" : "883eb9dc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id" : "4155dc1e-0597-4ba3-a57a-e135bc2be425",
+  "name" : "hypertable_local_size",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.hypertable_local_size",
+  "storedProcedureCode" : {
+    "code" : "\n    /* get the main hypertable id and sizes */\n    WITH _hypertable_sizes AS (\n        SELECT\n            id,\n            COALESCE((relsize).total_size, 0) AS total_bytes,\n            COALESCE((relsize).heap_size, 0) AS heap_bytes,\n            COALESCE((relsize).index_size, 0) AS index_bytes,\n            COALESCE((relsize).toast_size, 0) AS toast_bytes,\n            0::BIGINT AS compressed_total_size,\n            0::BIGINT AS compressed_index_size,\n            0::BIGINT AS compressed_toast_size,\n            0::BIGINT AS compressed_heap_size\n        FROM\n            _timescaledb_catalog.hypertable ht\n            JOIN pg_class c ON relname = ht.table_name AND c.relkind = 'r'\n            JOIN pg_namespace n ON n.oid = c.relnamespace\n            AND n.nspname = ht.schema_name\n            JOIN LATERAL _timescaledb_functions.relation_size(c.oid) AS relsize ON TRUE\n        WHERE\n            schema_name = schema_name_in\n            AND table_name = table_name_in\n    ),\n    /* calculate the size of the hypertable chunks */\n    _chunk_sizes AS (\n        SELECT\n            chunk_id,\n            COALESCE(ch.total_bytes, 0) AS total_bytes,\n            COALESCE(ch.heap_bytes, 0) AS heap_bytes,\n            COALESCE(ch.index_bytes, 0) AS index_bytes,\n            COALESCE(ch.toast_bytes, 0) AS toast_bytes,\n            COALESCE(ch.compressed_total_size, 0) AS compressed_total_size,\n            COALESCE(ch.compressed_index_size, 0) AS compressed_index_size,\n            COALESCE(ch.compressed_toast_size, 0) AS compressed_toast_size,\n            COALESCE(ch.compressed_heap_size, 0) AS compressed_heap_size\n        FROM\n            _timescaledb_internal.hypertable_chunk_local_size ch\n            JOIN _hypertable_sizes ht ON ht.id = ch.hypertable_id\n        WHERE hypertable_schema = schema_name_in\n          AND hypertable_name = table_name_in\n    )\n    /* calculate the SUM of the hypertable and chunk sizes */\n\tSELECT\n\t\t(SUM(heap_bytes)  + SUM(compressed_heap_size))::BIGINT AS heap_bytes,\n\t\t(SUM(index_bytes) + SUM(compressed_index_size))::BIGINT AS index_bytes,\n\t\t(SUM(toast_bytes) + SUM(compressed_toast_size))::BIGINT AS toast_bytes,\n\t\t(SUM(total_bytes) + SUM(compressed_total_size))::BIGINT AS total_bytes\n\tFROM\n\t\t(SELECT * FROM _hypertable_sizes\n         UNION ALL\n         SELECT * FROM _chunk_sizes) AS sizes;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283716367,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "235c2d4070f4d08b53bc4df71e88977a",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679640",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "380618b1",
+    "nameHash" : "fd72d7d2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

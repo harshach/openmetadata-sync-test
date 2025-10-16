@@ -1,0 +1,362 @@
+{
+  "id" : "cfa68f0d-f633-49e6-a2d2-16bea239be79",
+  "name" : "replication_connection_configuration",
+  "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration",
+  "version" : 0.1,
+  "updatedAt" : 1759925362531,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "CHANNEL_NAME",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.CHANNEL_NAME",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "HOST",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.HOST",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PORT",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.PORT",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "USER",
+    "dataType" : "CHAR",
+    "dataLength" : 32,
+    "dataTypeDisplay" : "char(32)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.USER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NETWORK_INTERFACE",
+    "dataType" : "CHAR",
+    "dataLength" : 60,
+    "dataTypeDisplay" : "char(60)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.NETWORK_INTERFACE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "AUTO_POSITION",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(1)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.AUTO_POSITION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_ALLOWED",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(7)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_ALLOWED",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CA_FILE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CA_FILE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CA_PATH",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CA_PATH",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CERTIFICATE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CERTIFICATE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CIPHER",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CIPHER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_KEY",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_KEY",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_VERIFY_SERVER_CERTIFICATE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(3)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_VERIFY_SERVER_CERTIFICATE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CRL_FILE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CRL_FILE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SSL_CRL_PATH",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SSL_CRL_PATH",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CONNECTION_RETRY_INTERVAL",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.CONNECTION_RETRY_INTERVAL",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CONNECTION_RETRY_COUNT",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.CONNECTION_RETRY_COUNT",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "HEARTBEAT_INTERVAL",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double(10,3)",
+    "description" : "Number of seconds after which a heartbeat will be sent .",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.HEARTBEAT_INTERVAL",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TLS_VERSION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.TLS_VERSION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PUBLIC_KEY_PATH",
+    "dataType" : "VARCHAR",
+    "dataLength" : 512,
+    "dataTypeDisplay" : "varchar(512)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.PUBLIC_KEY_PATH",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "GET_PUBLIC_KEY",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(3)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.GET_PUBLIC_KEY",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "NETWORK_NAMESPACE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.NETWORK_NAMESPACE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMPRESSION_ALGORITHM",
+    "dataType" : "CHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "char(64)",
+    "description" : "Compression algorithm used for data transfer between master and slave.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.COMPRESSION_ALGORITHM",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ZSTD_COMPRESSION_LEVEL",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "description" : "Compression level associated with zstd compression algorithm.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.ZSTD_COMPRESSION_LEVEL",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TLS_CIPHERSUITES",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.TLS_CIPHERSUITES",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE_CONNECTION_AUTO_FAILOVER",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(1)",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.SOURCE_CONNECTION_AUTO_FAILOVER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "GTID_ONLY",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(1)",
+    "description" : "Indicates if this channel only uses GTIDs and does not persist positions.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.replication_connection_configuration.GTID_ONLY",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "be72198b-dffd-41b4-b9e3-387b5f67c128",
+    "type" : "databaseSchema",
+    "name" : "performance_schema",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema",
+    "displayName" : "performance_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "88f09327f2deedb3e73baea988976746",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678171",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "2edd087a",
+    "nameHash" : "2b0c1268",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

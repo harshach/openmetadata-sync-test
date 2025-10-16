@@ -1,0 +1,46 @@
+{
+  "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+  "name" : "s3_storage_sample",
+  "fullyQualifiedName" : "s3_storage_sample",
+  "serviceType" : "S3",
+  "connection" : {
+    "config" : {
+      "type" : "S3",
+      "awsConfig" : {
+        "awsRegion" : "awsRegion",
+        "endPointURL" : "https://endpoint.com/",
+        "awsAccessKeyId" : "aws_access_key_id",
+        "awsSecretAccessKey" : "fernet:gAAAAABo8E9zZj_G4S61hBLxCrYbLWHoYOlECyBWZMTe9CHBzOIeETDFzB6VLZxqqYeG4WHLgyot_LcbhotGflaKFj4x95AtcMfUFyO51kHJOWxC_ex_DG8=",
+        "assumeRoleSessionName" : "OpenMetadataSession"
+      },
+      "containerFilterPattern" : {
+        "excludes" : [ "_SUCCESS" ],
+        "includes" : [ ]
+      },
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913711302,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "followers" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681858",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e24aa20b",
+    "nameHash" : "5113dbed",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

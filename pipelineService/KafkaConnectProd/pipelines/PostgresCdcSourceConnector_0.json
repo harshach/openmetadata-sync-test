@@ -1,0 +1,78 @@
+{
+  "id" : "b2841ba6-3b61-427c-9e00-4f611e666dd3",
+  "name" : "PostgresCdcSourceConnector_0",
+  "fullyQualifiedName" : "KafkaConnectProd.PostgresCdcSourceConnector_0",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759933609868,
+  "updatedBy" : "ingestion-bot",
+  "sourceUrl" : "https://api.confluent.cloud/connect/v1/environments/env-1dgx06/clusters/lkc-ypomjk",
+  "tasks" : [ {
+    "name" : "0",
+    "fullyQualifiedName" : "KafkaConnectProd.PostgresCdcSourceConnector_0.0",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759943852170,
+    "executionStatus" : "Successful",
+    "taskStatus" : [ {
+      "name" : "0",
+      "executionStatus" : "Successful",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "f24f8d81-15fc-4871-9324-8802d1db7fcf",
+    "type" : "pipelineService",
+    "name" : "KafkaConnectProd",
+    "fullyQualifiedName" : "KafkaConnectProd",
+    "displayName" : "KafkaConnectProd",
+    "deleted" : false
+  },
+  "serviceType" : "KafkaConnect",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-08"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "6fd9c072be42add0836ebe41170192fa",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681770",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8d0c35f6",
+    "nameHash" : "a5d63eda",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

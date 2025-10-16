@@ -1,0 +1,5 @@
+{
+  "contents" : [ "postgreskafkacdcv2.public.orders.json", "MysqlKafkaV2.ecommerce.orders.json", "ecommerce.ecommerce.orders.json", "ecommerce.json", "PostgresKafkaCDC.public.orders.json", "dbhistory.ecommerce.lcc-5p7mgg.json", "dbhistory.MysqlKafkaV2.lcc-ddog67.json" ],
+  "count" : 7,
+  "directory" : "topics"
+}

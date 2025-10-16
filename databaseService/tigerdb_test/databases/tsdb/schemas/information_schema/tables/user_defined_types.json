@@ -1,0 +1,379 @@
+{
+  "id" : "4a384bca-a666-49d2-8415-3d3b65a892c9",
+  "name" : "user_defined_types",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types",
+  "version" : 0.1,
+  "updatedAt" : 1759283778251,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "user_defined_type_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.user_defined_type_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "user_defined_type_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.user_defined_type_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "user_defined_type_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.user_defined_type_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "user_defined_type_category",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.user_defined_type_category",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_instantiable",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.is_instantiable",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_final",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.yes_or_no",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.is_final",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ordering_form",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ordering_form",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ordering_category",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ordering_category",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ordering_routine_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ordering_routine_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ordering_routine_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ordering_routine_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ordering_routine_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ordering_routine_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "reference_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.reference_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "data_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.data_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_maximum_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.character_maximum_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_octet_length",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.character_octet_length",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.character_set_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.character_set_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "character_set_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.character_set_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_catalog",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.collation_catalog",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.collation_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "collation_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.collation_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.numeric_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_precision_radix",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.numeric_precision_radix",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "numeric_scale",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.numeric_scale",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "datetime_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.datetime_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "interval_type",
+    "dataType" : "VARCHAR",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.character_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.interval_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "interval_precision",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.cardinal_number",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.interval_precision",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "source_dtd_identifier",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.source_dtd_identifier",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "ref_dtd_identifier",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "information_schema.sql_identifier",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema.user_defined_types.ref_dtd_identifier",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d6ab5da8-2973-420e-ba44-753b69750d16",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "5b9bad77cf60c30485ab925df25ac635",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595674069",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6505b371",
+    "nameHash" : "a3f36d4f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

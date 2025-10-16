@@ -1,0 +1,110 @@
+{
+  "id" : "812541f5-eba3-458f-9137-268a21ce9a8d",
+  "name" : "sales",
+  "fullyQualifiedName" : "Glue.default.information_schema.sales",
+  "description" : "Sales data",
+  "version" : 0.1,
+  "updatedAt" : 1758913727819,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "SKU",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Article SKU",
+    "fullyQualifiedName" : "Glue.default.information_schema.sales.SKU",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Quantity",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Quantity of SKU",
+    "fullyQualifiedName" : "Glue.default.information_schema.sales.Quantity",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "e6deb520-a7c2-4d19-872b-da965298a2f3",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "Glue.default.information_schema",
+    "description" : "This **mock** database contains tables related to the Glue service",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "f6852b10-c39f-429f-82e1-34707af2ad3b",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "Glue.default",
+    "description" : "This **mock** database contains tables related to the Glue service",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "e63fea56-5caa-49d1-bbea-bcc0dcb1a057",
+    "type" : "databaseService",
+    "name" : "Glue",
+    "fullyQualifiedName" : "Glue",
+    "displayName" : "Glue",
+    "deleted" : false
+  },
+  "serviceType" : "Glue",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "https://www.glue.com/sales",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595676088",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1746878a",
+    "nameHash" : "682490c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

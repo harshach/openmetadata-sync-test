@@ -1,0 +1,64 @@
+{
+  "id" : "8e6de77f-03db-49f9-97a9-8c9434b4a478",
+  "name" : "forecast_sales",
+  "fullyQualifiedName" : "mlflow_svc.forecast_sales",
+  "displayName" : "Sales Forecast Predictions",
+  "description" : "Sales Forecast Predictions Model",
+  "algorithm" : "Time Series",
+  "mlFeatures" : [ ],
+  "mlHyperParameters" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "version" : 0.1,
+  "updatedAt" : 1758913734964,
+  "updatedBy" : "admin",
+  "service" : {
+    "id" : "81a0b67d-dec6-437c-9826-1536260adb98",
+    "type" : "mlmodelService",
+    "name" : "mlflow_svc",
+    "fullyQualifiedName" : "mlflow_svc",
+    "displayName" : "mlflow_svc",
+    "deleted" : false
+  },
+  "serviceType" : "Mlflow",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681854",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "84ba3ca7",
+    "nameHash" : "85f1cdc8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

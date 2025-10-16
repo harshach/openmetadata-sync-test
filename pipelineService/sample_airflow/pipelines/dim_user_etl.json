@@ -1,0 +1,81 @@
+{
+  "id" : "a84c73a5-081e-45b2-80bd-f058ac6f5fa0",
+  "name" : "dim_user_etl",
+  "displayName" : "dim_user etl",
+  "fullyQualifiedName" : "sample_airflow.dim_user_etl",
+  "description" : "dim_user ETL pipeline",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913732780,
+  "updatedBy" : "admin",
+  "sourceUrl" : "http://localhost:8080/tree?dag_id=dim_user_etl",
+  "tasks" : [ {
+    "name" : "dim_user_task",
+    "displayName" : "dim_user Task",
+    "fullyQualifiedName" : "sample_airflow.dim_user_etl.dim_user_task",
+    "description" : "Airflow operator to perform ETL and generate dim_user table",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=dim_user_task",
+    "downstreamTasks" : [ "assert_table_exists" ],
+    "taskType" : "PrestoOperator",
+    "tags" : [ ]
+  }, {
+    "name" : "assert_table_exists",
+    "displayName" : "Assert Table Exists",
+    "fullyQualifiedName" : "sample_airflow.dim_user_etl.assert_table_exists",
+    "description" : "Assert if a table exists",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ ],
+    "taskType" : "HiveOperator",
+    "tags" : [ ]
+  } ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3b66df21-f000-4338-a997-d67414670039",
+    "type" : "pipelineService",
+    "name" : "sample_airflow",
+    "fullyQualifiedName" : "sample_airflow",
+    "displayName" : "sample_airflow",
+    "deleted" : false
+  },
+  "serviceType" : "Airflow",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681707",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "9b3db9d1",
+    "nameHash" : "bff0d00",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

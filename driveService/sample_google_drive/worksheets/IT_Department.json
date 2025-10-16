@@ -1,0 +1,102 @@
+{
+  "id" : "9c3382a7-8cad-4c90-b617-96ae595c3249",
+  "name" : "IT_Department",
+  "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department",
+  "displayName" : "IT Department Budget",
+  "description" : "Detailed IT department budget breakdown",
+  "spreadsheet" : {
+    "id" : "afbbba96-701a-4096-900a-f05d2d0888ed",
+    "type" : "spreadsheet",
+    "name" : "annual_budget_2024",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024",
+    "description" : "Company-wide annual budget spreadsheet with department breakdowns",
+    "displayName" : "Annual Budget 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "category",
+    "displayName" : "Category",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Budget category",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department.category",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "subcategory",
+    "displayName" : "Subcategory",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Budget subcategory",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department.subcategory",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "vendor",
+    "displayName" : "Vendor",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Vendor or service provider",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department.vendor",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "monthly_cost",
+    "displayName" : "Monthly Cost",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "description" : "Monthly recurring cost",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department.monthly_cost",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "annual_cost",
+    "displayName" : "Annual Cost",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "description" : "Total annual cost",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.IT_Department.annual_cost",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721601,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8f1c352",
+    "nameHash" : "73e59306",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

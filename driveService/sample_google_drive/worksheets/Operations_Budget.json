@@ -1,0 +1,89 @@
+{
+  "id" : "26c8c4de-76f2-44fd-9afe-6e012a0661e9",
+  "name" : "Operations_Budget",
+  "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Operations_Budget",
+  "displayName" : "Operations Budget",
+  "description" : "Operations and facilities budget tracking",
+  "spreadsheet" : {
+    "id" : "afbbba96-701a-4096-900a-f05d2d0888ed",
+    "type" : "spreadsheet",
+    "name" : "annual_budget_2024",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024",
+    "description" : "Company-wide annual budget spreadsheet with department breakdowns",
+    "displayName" : "Annual Budget 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "facility",
+    "displayName" : "Facility",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Operations_Budget.facility",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "expense_category",
+    "displayName" : "Expense Category",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Operations_Budget.expense_category",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "monthly_budget",
+    "displayName" : "Monthly Budget",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Operations_Budget.monthly_budget",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "ytd_actual",
+    "displayName" : "YTD Actual",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Operations_Budget.ytd_actual",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721825,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c915606e",
+    "nameHash" : "ee997ef8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

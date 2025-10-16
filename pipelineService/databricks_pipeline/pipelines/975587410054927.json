@@ -1,0 +1,83 @@
+{
+  "id" : "959f931d-a4d3-4b4e-9272-587307adab2a",
+  "name" : "975587410054927",
+  "displayName" : "dlt_pipeline",
+  "fullyQualifiedName" : "databricks_pipeline.975587410054927",
+  "description" : "DLT Pipeline - IDLE",
+  "dataProducts" : [ ],
+  "version" : 0.2,
+  "updatedAt" : 1759994173308,
+  "updatedBy" : "ingestion-bot",
+  "tasks" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "7609f351-9fdd-4f76-bdd0-dfa9df0123df",
+    "type" : "pipelineService",
+    "name" : "databricks_pipeline",
+    "fullyQualifiedName" : "databricks_pipeline",
+    "displayName" : "databricks_pipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "deleted",
+      "oldValue" : false,
+      "newValue" : true
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "deleted",
+      "oldValue" : false,
+      "newValue" : true
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1
+  },
+  "deleted" : true,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "5ed49110d5cc5b02b52ca6b771f72a39",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681701",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d7bfb9cc",
+    "nameHash" : "cf4e3105",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

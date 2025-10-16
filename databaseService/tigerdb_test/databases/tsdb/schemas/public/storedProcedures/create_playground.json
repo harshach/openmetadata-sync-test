@@ -1,0 +1,67 @@
+{
+  "id" : "0686b69c-61f7-43fe-86e9-a9d723972f44",
+  "name" : "create_playground",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.create_playground",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _table_name NAME;\n    _schema_name NAME;\n    _src_relation NAME;\n    _playground_table_fqn NAME;\n    _chunk_name NAME;\n    _chunk_check BOOL;\n    _playground_schema_check BOOL;\n    _next_id INTEGER;\n    _dimension TEXT;\n    _interval TEXT;\n    _segmentby_cols TEXT;\n    _orderby_cols TEXT;\nBEGIN\n    SELECT EXISTS(SELECT 1 FROM information_schema.schemata\n    WHERE schema_name = 'tsdb_playground') INTO _playground_schema_check;\n\n    IF NOT _playground_schema_check THEN\n        RAISE EXCEPTION '\"tsdb_playground\" schema must be created before running this';\n    END IF;\n\n    -- get schema and table name\n    SELECT n.nspname, c.relname INTO _schema_name, _table_name\n    FROM pg_class c\n    INNER JOIN pg_namespace n ON (n.oid = c.relnamespace)\n    INNER JOIN timescaledb_information.hypertables i ON (i.hypertable_name = c.relname )\n    WHERE c.oid = src_hypertable;\n\n    IF _table_name IS NULL THEN\n        RAISE EXCEPTION '% is not a hypertable', src_hypertable;\n    END IF;\n\n    SELECT EXISTS(SELECT 1 FROM timescaledb_information.chunks WHERE hypertable_name = _table_name AND hypertable_schema = _schema_name) INTO _chunk_check;\n\n    IF NOT _chunk_check THEN\n        RAISE EXCEPTION '% has no chunks for playground testing', src_hypertable;\n    END IF;\n\n    EXECUTE pg_catalog.format($$ CREATE SEQUENCE IF NOT EXISTS tsdb_playground.%I $$, _table_name||'_seq');\n    SELECT pg_catalog.nextval('tsdb_playground.' || pg_catalog.quote_ident(_table_name || '_seq')) INTO _next_id;\n\n    SELECT pg_catalog.format('%I.%I', _schema_name, _table_name) INTO _src_relation;\n\n    SELECT pg_catalog.format('tsdb_playground.%I', _table_name || '_' || _next_id::text) INTO _playground_table_fqn;\n\n    EXECUTE pg_catalog.format(\n        $$ CREATE TABLE %s (like %s including comments including constraints including defaults including indexes) $$\n        , _playground_table_fqn, _src_relation\n        );\n\n    -- get dimension column from src ht for partitioning playground ht\n    SELECT column_name, time_interval INTO _dimension, _interval FROM timescaledb_information.dimensions WHERE hypertable_name = _table_name AND hypertable_schema = _schema_name LIMIT 1;\n\n    PERFORM public.create_hypertable(_playground_table_fqn::REGCLASS, _dimension::NAME, chunk_time_interval := _interval::interval);\n\n    -- Ideally, it should pick up the latest complete chunk (second last chunk) from this hypertable.\n    -- If num_chunks > 1 then it will get true, converted into 1, taking the second row, otherwise it'll get false converted to 0 and get no offset.\n    SELECT\n        format('%I.%I',chunk_schema,chunk_name)\n    INTO STRICT\n        _chunk_name\n    FROM\n        timescaledb_information.chunks\n    WHERE\n        hypertable_schema = _schema_name AND\n        hypertable_name = _table_name\n    ORDER BY\n        chunk_creation_time DESC OFFSET (\n            SELECT\n                (num_chunks > 1)::integer\n            FROM timescaledb_information.hypertables\n            WHERE\n                hypertable_name = _table_name)\n    LIMIT 1;\n\tEXECUTE pg_catalog.format($$ INSERT INTO %s SELECT * FROM %s $$, _playground_table_fqn, _chunk_name);\n\n    IF compressed THEN\n        --retrieve compression settings from source hypertable\n        SELECT segmentby INTO _segmentby_cols\n        FROM timescaledb_information.hypertable_compression_settings \n        WHERE hypertable = _src_relation::REGCLASS;\n\n\t\tSELECT orderby INTO _orderby_cols\n\t\tFROM timescaledb_information.hypertable_compression_settings \n        WHERE hypertable = _src_relation::REGCLASS;\n\n        IF (_segmentby_cols IS NOT NULL) AND (_orderby_cols IS NOT NULL) THEN\n            EXECUTE pg_catalog.format(\n                $$ ALTER TABLE %s SET(timescaledb.compress, timescaledb.compress_segmentby = %I, timescaledb.compress_orderby = %I) $$\n                , _playground_table_fqn, _segmentby_cols, _orderby_cols\n                );\n        ELSE\n            EXECUTE pg_catalog.format(\n                $$ ALTER TABLE %s SET(timescaledb.compress) $$\n                , _playground_table_fqn\n                );\n        END IF;\n        -- get playground chunk and compress\n    PERFORM public.compress_chunk(public.show_chunks(_playground_table_fqn::REGCLASS));\n    END IF;\n\n\tRETURN _playground_table_fqn;\nEND\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283851808,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "476585913913b1bd0ff8518d48cd190c",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679184",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "774699ae",
+    "nameHash" : "8af5acde",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

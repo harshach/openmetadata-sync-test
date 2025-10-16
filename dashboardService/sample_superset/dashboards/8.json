@@ -1,0 +1,89 @@
+{
+  "id" : "1df24046-ce3b-45ca-b59d-98a1006d8686",
+  "name" : "8",
+  "displayName" : "Orders dashboard",
+  "fullyQualifiedName" : "sample_superset.8",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731649,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/1/",
+  "charts" : [ {
+    "id" : "0b5c795a-5b8c-4c3c-9a0d-672f5d525bc8",
+    "type" : "chart",
+    "name" : "170",
+    "fullyQualifiedName" : "sample_superset.170",
+    "description" : "",
+    "displayName" : "Box plot",
+    "deleted" : false
+  }, {
+    "id" : "353813a5-023f-4cf4-a48c-77dd21093a39",
+    "type" : "chart",
+    "name" : "183",
+    "fullyQualifiedName" : "sample_superset.183",
+    "description" : "",
+    "displayName" : "Average and Sum Trends",
+    "deleted" : false
+  }, {
+    "id" : "a74b46af-13e6-4b9a-86c5-a28041dac6ab",
+    "type" : "chart",
+    "name" : "197",
+    "fullyQualifiedName" : "sample_superset.197",
+    "description" : "",
+    "displayName" : "Arcs",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681411",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f6d15413",
+    "nameHash" : "38",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

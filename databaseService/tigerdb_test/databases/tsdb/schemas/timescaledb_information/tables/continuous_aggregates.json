@@ -1,0 +1,199 @@
+{
+  "id" : "5f18039d-15d7-4b92-a094-858d6700e3ef",
+  "name" : "continuous_aggregates",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates",
+  "version" : 0.1,
+  "updatedAt" : 1759283857537,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.view_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.view_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_owner",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.view_owner",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "materialized_only",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.materialized_only",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "compression_enabled",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.compression_enabled",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "materialization_hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.materialization_hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "materialization_hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.materialization_hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "view_definition",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.view_definition",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "finalized",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates.finalized",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.continuous_aggregates as  SELECT ht.schema_name AS hypertable_schema,\n    ht.table_name AS hypertable_name,\n    cagg.user_view_schema AS view_schema,\n    cagg.user_view_name AS view_name,\n    viewinfo.viewowner AS view_owner,\n    cagg.materialized_only,\n        CASE\n            WHEN mat_ht.compressed_hypertable_id IS NOT NULL THEN true\n            ELSE false\n        END AS compression_enabled,\n    mat_ht.schema_name AS materialization_hypertable_schema,\n    mat_ht.table_name AS materialization_hypertable_name,\n    directview.viewdefinition AS view_definition,\n    cagg.finalized\n   FROM _timescaledb_catalog.continuous_agg cagg,\n    _timescaledb_catalog.hypertable ht,\n    LATERAL ( SELECT c.oid,\n            pg_get_userbyid(c.relowner) AS viewowner\n           FROM pg_class c\n             LEFT JOIN pg_namespace n ON n.oid = c.relnamespace\n          WHERE c.relkind = 'v'::\"char\" AND c.relname = cagg.user_view_name AND n.nspname = cagg.user_view_schema) viewinfo,\n    LATERAL ( SELECT pg_get_viewdef(c.oid) AS viewdefinition\n           FROM pg_class c\n             LEFT JOIN pg_namespace n ON n.oid = c.relnamespace\n          WHERE c.relkind = 'v'::\"char\" AND c.relname = cagg.direct_view_name AND n.nspname = cagg.direct_view_schema) directview,\n    LATERAL ( SELECT hypertable.schema_name,\n            hypertable.table_name,\n            hypertable.compressed_hypertable_id\n           FROM _timescaledb_catalog.hypertable\n          WHERE cagg.mat_hypertable_id = hypertable.id) mat_ht\n  WHERE cagg.raw_hypertable_id = ht.id;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "82325b1e9585b750b2862e2a730024d7",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675084",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "89ebedb6",
+    "nameHash" : "bdab0dc4",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

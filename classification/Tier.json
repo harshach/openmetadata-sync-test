@@ -1,0 +1,33 @@
+{
+  "id" : "30dcd15f-2ace-47e4-980c-1e8163e428c4",
+  "name" : "Tier",
+  "fullyQualifiedName" : "Tier",
+  "description" : "Tags related to tiering of the data. Tiers capture the business importance of data. When a data asset is tagged with `Tier` tag, all the upstream data assets used for producing it will also be labeled with the same tag. This will help upstream data asset owners to understand the critical purposes their data is being used.",
+  "version" : 0.1,
+  "termCount" : 5,
+  "updatedAt" : 1758913681365,
+  "updatedBy" : "admin",
+  "usageCount" : 1,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : true,
+  "domains" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682060",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6a195c72",
+    "nameHash" : "27c602",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

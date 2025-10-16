@@ -1,0 +1,66 @@
+{
+  "id" : "99c91708-982f-4c7e-a315-0ffda7483f9a",
+  "name" : "cagg_migrate_execute_create_new_cagg",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.cagg_migrate_execute_create_new_cagg",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _view_name              TEXT;\n    _view_def               TEXT;\n    _compression_enabled    BOOLEAN;\nBEGIN\n    _view_name := format('%I.%I', _cagg_data.user_view_schema, _plan_step.config->>'cagg_name_new');\n\n    SELECT c.compression_enabled, left(c.view_definition, -1)\n    INTO _compression_enabled, _view_def\n    FROM timescaledb_information.continuous_aggregates c\n    WHERE c.view_schema = _cagg_data.user_view_schema\n    AND c.view_name = _cagg_data.user_view_name;\n\n    _view_def := format(\n        'CREATE MATERIALIZED VIEW %s WITH (timescaledb.continuous, timescaledb.materialized_only=%L) AS %s WITH NO DATA;',\n        _view_name,\n        _cagg_data.materialized_only,\n        _view_def);\n\n    EXECUTE _view_def;\n\n    IF _compression_enabled IS TRUE THEN\n        EXECUTE format('ALTER MATERIALIZED VIEW %s SET (timescaledb.compress=true)', _view_name);\n    END IF;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283711174,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "8c103578256202b92994e3f1008e37d8",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680488",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3bca711e",
+    "nameHash" : "f60b3b01",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id" : "c935b098-2e7c-4f51-81cb-51e4a375a73b",
+  "name" : "DatabricksPipeline",
+  "fullyQualifiedName" : "DatabricksPipeline",
+  "serviceType" : "DatabricksPipeline",
+  "version" : 0.1,
+  "updatedAt" : 1759990705872,
+  "updatedBy" : "admin",
+  "tags" : [ ],
+  "connection" : {
+    "config" : {
+      "type" : "DatabricksPipeline",
+      "token" : "fernet:gAAAAABo8E9zn8zGO2HPVLZoIcTRhzs_my1MV28RRKfI79YxoBQ7nzvcUeaVGeyMmJD9zzyNjVnpIyrgTUpVgmTVeiJeJfxziY4Rwh_Xk3j780dUVe-mp9hEa6xRe1l_ZKDjeZIhZ0fL",
+      "hostPort" : "dbc-2be9944d-a501.cloud.databricks.com:443",
+      "httpPath" : "sql/protocolv1/o/2617175886582966/1007-234832-zjv6ivlu",
+      "connectionTimeout" : 120.0,
+      "connectionArguments" : {
+        "http_path" : "sql/protocolv1/o/2617175886582966/1007-234832-zjv6ivlu"
+      },
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "followers" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681472",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "91261381",
+    "nameHash" : "1604375e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

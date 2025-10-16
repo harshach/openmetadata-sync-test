@@ -1,0 +1,218 @@
+{
+  "id" : "081d7705-b1fe-4514-82ec-258cb2a00fda",
+  "name" : "rds_history",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history",
+  "version" : 0.1,
+  "updatedAt" : 1759925346666,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "action_timestamp",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.action_timestamp",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "called_by_user",
+    "dataType" : "VARCHAR",
+    "dataLength" : 352,
+    "dataTypeDisplay" : "varchar(352)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.called_by_user",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "action",
+    "dataType" : "VARCHAR",
+    "dataLength" : 40,
+    "dataTypeDisplay" : "varchar(40)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.action",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "mysql_version",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "varchar(50)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.mysql_version",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_host",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_host",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_port",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_port",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_user",
+    "dataType" : "VARCHAR",
+    "dataLength" : 96,
+    "dataTypeDisplay" : "varchar(96)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_user",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_log_file",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "varchar(50)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_log_file",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_log_pos",
+    "dataType" : "MEDIUMTEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "mediumtext",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_log_pos",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_ssl",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_ssl",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_delay",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_delay",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "auto_position",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.auto_position",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "master_gtid",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.rds_history.master_gtid",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "16d0b06300cf11ec1168084d1911dc20",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671967",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "87038669",
+    "nameHash" : "191532d6",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

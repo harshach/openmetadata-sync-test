@@ -1,0 +1,5 @@
+{
+  "contents" : [ "postgres-source-customers.json", "postgres-source-orders.json" ],
+  "count" : 2,
+  "directory" : "topics"
+}

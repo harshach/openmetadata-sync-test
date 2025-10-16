@@ -1,0 +1,5 @@
+{
+  "contents" : [ "listTables.json", "deleteUser.json", "createUser.json", "deleteTable.json", "listUsers.json", "createTable.json" ],
+  "count" : 6,
+  "directory" : "apiEndpoints"
+}

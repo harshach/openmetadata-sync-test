@@ -1,0 +1,66 @@
+{
+  "id" : "76dbd084-68be-4975-8a3e-f196ad46af3d",
+  "name" : "customer_testimonials.mp4",
+  "fullyQualifiedName" : "sample_google_drive.Marketing.\"customer_testimonials.mp4\"",
+  "displayName" : "Customer Testimonials",
+  "description" : "Video compilation of customer success stories",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "directory" : {
+    "id" : "9f0a4faa-44e6-4699-8b1e-35873cc5e813",
+    "type" : "directory",
+    "name" : "Marketing",
+    "fullyQualifiedName" : "sample_google_drive.Marketing",
+    "description" : "Marketing materials and campaigns",
+    "displayName" : "Marketing Department",
+    "deleted" : false
+  },
+  "fileType" : "Video",
+  "mimeType" : "video/mp4",
+  "fileExtension" : "mp4",
+  "path" : "/Marketing/customer_testimonials.mp4",
+  "size" : 209715200,
+  "checksum" : "6512bd43d9caa6e02c990b0a82652dca",
+  "webViewLink" : "https://drive.google.com/file/d/1TST456789012/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1TST456789012",
+  "isShared" : true,
+  "fileVersion" : "2",
+  "sourceUrl" : "https://drive.google.com/file/d/1TST456789012/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720748,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "958d1efa",
+    "nameHash" : "e2cdff8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id" : "1d88ab7a-5c5b-4684-bb14-bc8055622d4e",
+  "name" : "fact_order",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order",
+  "description" : "The orders table contains information about each order in your store. Although this table is good for generating order lists and joining with the dim_customer, use the sales table instead for computing financial or other metrics.",
+  "version" : 0.2,
+  "updatedAt" : 1758913747540,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "order_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Unique numeric identifier for the order across Shopify stores. In your Shopify admin, this ID is used internally. Most merchants are familiar with the other ID that appears on orders in the Shopify admin. This ID can be found in the Name column.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.order_id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "api_client_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the API client that called the Shopify API. This column is a foreign key reference to the api_client_id column in the dim_api_client table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.api_client_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "billing_address_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.billing_address_id",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "customer_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the customer. This column is a foreign key reference to the customer_id column in the dim_customer table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.customer_id",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "location_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.location_id",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shipping_address_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.shipping_address_id",
+    "tags" : [ ],
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the store. This column is a foreign key reference to the shop_id column in the dim.shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 7,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "user_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the staff member who created the order. This column is a foreign key reference to the ID in the dim_staff table. This column applies to Shopify POS orders and to orders that were converted from draft orders.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.user_id",
+    "tags" : [ ],
+    "ordinalPosition" : 8,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The identifier of the order that the merchant and customer sees. This is the ID that appears on the order in the Shopify admin. For example, #1001. By default, this identifier is unique to one store. If you have multiple stores, then use the order_id column to guarantee uniqueness across multiple stores.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.name",
+    "tags" : [ ],
+    "ordinalPosition" : 9,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "total_price",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The total price of the order, including shipping and taxes. This column includes gift card sales, but does not include returns. This value may not be accurate for API-imported orders. Do not use this column for financial calculations. Instead, use the total_price column in the sales table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.total_price",
+    "tags" : [ ],
+    "ordinalPosition" : 10,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "discount_code",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "The discount code that was applied to the order.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.discount_code",
+    "tags" : [ ],
+    "ordinalPosition" : 11,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "processed_at",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "The date (ISO 8601) and time (UTC) when the order was created. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.processed_at",
+    "tags" : [ ],
+    "ordinalPosition" : 12,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "canceled_at",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "If the order was canceled, then this column contains the date (ISO 8601) and time (UTC) when the order was canceled. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.canceled_at",
+    "tags" : [ ],
+    "ordinalPosition" : 13,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "deleted_at",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "If the order was deleted, then this column contains the date (ISO 8601) and time (UTC) when the order was deleted. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.deleted_at",
+    "tags" : [ ],
+    "ordinalPosition" : 14,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "test",
+    "dataType" : "BOOLEAN",
+    "dataTypeDisplay" : "boolean",
+    "description" : "True when the order is a test order, False otherwise.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.fact_order.test",
+    "tags" : [ ],
+    "ordinalPosition" : 15,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1757678947490,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1757678947490,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1757765347490,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1757678947490,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1757678947490,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1757765347490,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/fact_order",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1757678947490,
+      "accessedByAProcess" : "Alice"
+    },
+    "updated" : {
+      "timestamp" : 1757678947490,
+      "accessedByAProcess" : "Bob"
+    },
+    "accessed" : {
+      "timestamp" : 1757765347490,
+      "accessedByAProcess" : "Charlie"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673024",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "72b6ee7c",
+    "nameHash" : "50063fbb",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

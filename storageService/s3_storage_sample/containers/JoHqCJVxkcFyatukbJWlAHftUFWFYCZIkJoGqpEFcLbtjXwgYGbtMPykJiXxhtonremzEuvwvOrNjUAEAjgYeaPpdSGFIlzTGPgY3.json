@@ -1,0 +1,60 @@
+{
+  "id" : "047502b2-3aac-4ce8-b527-79d1b504b09d",
+  "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3",
+  "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3",
+  "version" : 0.1,
+  "updatedAt" : 1758913735661,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "593c8d93-7cf1-4f7b-8911-42fedf35972c",
+    "type" : "container",
+    "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2",
+    "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2",
+    "displayName" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "dcb88f67-314d-47ad-8f86-eb552b1bd8ad",
+    "type" : "container",
+    "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "displayName" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "deleted" : false
+  } ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681876",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b0901b1d",
+    "nameHash" : "f900dbc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

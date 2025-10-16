@@ -1,0 +1,57 @@
+{
+  "id" : "dc512295-bbce-459e-857c-0de7e3b38070",
+  "name" : "training_materials.pptx",
+  "fullyQualifiedName" : "sample_google_drive.\"training_materials.pptx\"",
+  "displayName" : "New Employee Training",
+  "description" : "Onboarding presentation for new hires",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Presentation",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  "fileExtension" : "pptx",
+  "path" : "/HR/training_materials.pptx",
+  "size" : 6291456,
+  "checksum" : "c9f0f895fb98ab9159f51fd0297e236d",
+  "webViewLink" : "https://docs.google.com/presentation/d/1TRN789012345/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1TRN789012345",
+  "isShared" : true,
+  "fileVersion" : "18",
+  "sourceUrl" : "https://docs.google.com/presentation/d/1TRN789012345/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720651,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681958",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d1d8fa5b",
+    "nameHash" : "e283270b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id" : "436a453b-f61f-4bf8-bc0a-794f71cfc285",
+  "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY5",
+  "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY5",
+  "version" : 0.1,
+  "updatedAt" : 1758913735735,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "dcb88f67-314d-47ad-8f86-eb552b1bd8ad",
+    "type" : "container",
+    "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "displayName" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY4",
+    "deleted" : false
+  },
+  "children" : [ ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681876",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "2d0cfef",
+    "nameHash" : "f900dbe",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

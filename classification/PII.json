@@ -1,0 +1,33 @@
+{
+  "id" : "f14502fe-76a8-443e-8ca9-64909dae2ad1",
+  "name" : "PII",
+  "fullyQualifiedName" : "PII",
+  "description" : "Personally Identifiable Information that, when used alone or with other relevant data, can identify an individual.<br/><br/>_Note to Legal - This tag category is provided as a starting point. Please review and update the tags based on your company policy. Also, add a reference to your PII policy document in this description._",
+  "version" : 0.1,
+  "termCount" : 3,
+  "updatedAt" : 1758913681312,
+  "updatedBy" : "admin",
+  "usageCount" : 4,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : true,
+  "domains" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682060",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d9489e22",
+    "nameHash" : "13570",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

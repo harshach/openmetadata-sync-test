@@ -1,0 +1,67 @@
+{
+  "id" : "9805b17a-8594-4ff9-8878-0140f17f32e7",
+  "name" : "media",
+  "fullyQualifiedName" : "s3_storage_sample.departments.media",
+  "displayName" : "Media department",
+  "description" : "Bucket containing media department information",
+  "version" : 0.1,
+  "updatedAt" : 1758913735228,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "c1883ee1-df0f-4349-9cb3-8be010f2be37",
+    "type" : "container",
+    "name" : "departments",
+    "fullyQualifiedName" : "s3_storage_sample.departments",
+    "description" : "Bucket containing company department information",
+    "displayName" : "Company departments",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "f836200b-9ed2-460e-9588-3626324c7b26",
+    "type" : "container",
+    "name" : "movies",
+    "fullyQualifiedName" : "s3_storage_sample.departments.media.movies",
+    "description" : "Bucket containing movies about the company",
+    "displayName" : "Company official footage",
+    "deleted" : false
+  } ],
+  "prefix" : "/departments/media/",
+  "numberOfObjects" : 123.0,
+  "size" : 243712.0,
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d34f75eb",
+    "nameHash" : "62f6fe4",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

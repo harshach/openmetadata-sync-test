@@ -1,0 +1,5 @@
+{
+  "contents" : [ "sensor_data.json", "metrics.json", "sensor_daily.json", "devices.json", "pg_buffercache.json", "pg_stat_statements.json", "pg_stat_statements_info.json", "sensor_hourly.json" ],
+  "count" : 8,
+  "directory" : "tables"
+}

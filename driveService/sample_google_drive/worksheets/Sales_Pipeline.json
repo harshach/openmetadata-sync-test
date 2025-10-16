@@ -1,0 +1,105 @@
+{
+  "id" : "291f5613-e119-4dd0-ab38-e586f0e728a7",
+  "name" : "Sales_Pipeline",
+  "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline",
+  "displayName" : "Sales Pipeline",
+  "description" : "Active sales opportunities tracking",
+  "spreadsheet" : {
+    "id" : "68fb3b41-8620-4255-be13-86f3ce4ff619",
+    "type" : "spreadsheet",
+    "name" : "sales_forecast_2024",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024",
+    "description" : "Annual sales projections and forecasting models",
+    "displayName" : "Sales Forecast 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "opportunity_id",
+    "displayName" : "Opportunity ID",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.opportunity_id",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "customer_name",
+    "displayName" : "Customer Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.customer_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "deal_size",
+    "displayName" : "Deal Size",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.deal_size",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "probability",
+    "displayName" : "Probability %",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.probability",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "expected_close_date",
+    "displayName" : "Expected Close Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.expected_close_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "sales_rep",
+    "displayName" : "Sales Rep",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Sales_Pipeline.sales_rep",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721928,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "bb77fc57",
+    "nameHash" : "47ca30b5",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

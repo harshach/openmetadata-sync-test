@@ -1,0 +1,138 @@
+{
+  "id" : "732e7a70-8193-4999-ad08-22657212a34c",
+  "name" : "_hyper_1_1_chunk",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk",
+  "version" : 0.1,
+  "updatedAt" : 1759283722539,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "time",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk.time",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "device_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk.device_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "temperature",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk.temperature",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "humidity",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk.humidity",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "location",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal._hyper_1_1_chunk.location",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "c1713274-47ea-4b6d-816e-c198d75d1372",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_internal",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal",
+    "displayName" : "_timescaledb_internal",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "675c6ceccffcb449fd44024714df1262",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675096",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "cef156fc",
+    "nameHash" : "5153a7f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

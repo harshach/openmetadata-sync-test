@@ -1,0 +1,52 @@
+{
+  "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+  "name" : "mysql_rds",
+  "fullyQualifiedName" : "mysql_rds",
+  "serviceType" : "Mysql",
+  "connection" : {
+    "config" : {
+      "type" : "Mysql",
+      "scheme" : "mysql+pymysql",
+      "authType" : {
+        "password" : "fernet:gAAAAABo8E9z7OZCXsbHzMQlV3T-J7VOeHJWXOBEWMjYf1LRqfeiZ_G9SFV8TyUnajmkeGtV1eWH6VnOiwlD_AY5Kp-_1-69eA=="
+      },
+      "hostPort" : "database-2.c9muywk4mmot.us-east-2.rds.amazonaws.com:3306",
+      "username" : "admin",
+      "useSlowLogs" : false,
+      "supportsDataDiff" : true,
+      "supportsProfiler" : true,
+      "schemaFilterPattern" : {
+        "excludes" : [ "^information_schema$", "^performance_schema$" ],
+        "includes" : [ ]
+      },
+      "supportsQueryComment" : true,
+      "supportsDBTExtraction" : true,
+      "supportsUsageExtraction" : true,
+      "supportsLineageExtraction" : true,
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759925323750,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "followers" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670500",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "af2386eb",
+    "nameHash" : "c4f08764",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id" : "b4b57d49-3c48-422d-9598-ca4e764b5e79",
+  "name" : "cagg_migrate_create_plan",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.cagg_migrate_create_plan",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _sql TEXT;\n    _matht RECORD;\n    _time_interval INTERVAL;\n    _integer_interval BIGINT;\n    _watermark TEXT;\n    _policies JSONB;\n    _bucket_column_name TEXT;\n    _bucket_column_type TEXT;\n    _interval_type TEXT;\n    _interval_value TEXT;\n    _nbuckets INTEGER := 10; -- number of buckets per transaction\nBEGIN\n    IF _timescaledb_functions.cagg_migrate_plan_exists(_cagg_data.mat_hypertable_id) IS TRUE THEN\n        RAISE EXCEPTION 'plan already exists for materialized hypertable %', _cagg_data.mat_hypertable_id;\n    END IF;\n\n    -- If exist steps for this migration means that it's resuming the execution\n    IF EXISTS (\n        SELECT 1\n        FROM _timescaledb_catalog.continuous_agg_migrate_plan_step\n        WHERE mat_hypertable_id = _cagg_data.mat_hypertable_id\n    ) THEN\n        RAISE WARNING 'resuming the migration of the continuous aggregate \"%.%\"',\n            _cagg_data.user_view_schema, _cagg_data.user_view_name;\n        RETURN;\n    END IF;\n\n    INSERT INTO\n        _timescaledb_catalog.continuous_agg_migrate_plan (mat_hypertable_id, user_view_definition)\n    VALUES (\n        _cagg_data.mat_hypertable_id,\n        pg_get_viewdef(format('%I.%I', _cagg_data.user_view_schema, _cagg_data.user_view_name)::regclass)\n    );\n\n    SELECT schema_name, table_name\n    INTO _matht\n    FROM _timescaledb_catalog.hypertable\n    WHERE id = _cagg_data.mat_hypertable_id;\n\n    SELECT time_interval, integer_interval, column_name, column_type\n    INTO _time_interval, _integer_interval, _bucket_column_name, _bucket_column_type\n    FROM timescaledb_information.dimensions\n    WHERE hypertable_schema = _matht.schema_name\n    AND hypertable_name = _matht.table_name\n    AND dimension_type = 'Time';\n\n    -- Get the current cagg bucket width\n    SELECT bucket_width\n    INTO _interval_value\n    FROM _timescaledb_functions.cagg_get_bucket_function_info(_cagg_data.mat_hypertable_id);\n\n    IF _integer_interval IS NOT NULL THEN\n        _interval_type  := _bucket_column_type;\n        IF _bucket_column_type = 'bigint' THEN\n            _watermark := COALESCE(_timescaledb_functions.cagg_watermark(_cagg_data.mat_hypertable_id)::bigint, '-9223372036854775808'::bigint)::TEXT;\n        ELSIF _bucket_column_type = 'integer' THEN\n            _watermark := COALESCE(_timescaledb_functions.cagg_watermark(_cagg_data.mat_hypertable_id)::integer, '-2147483648'::integer)::TEXT;\n        ELSE\n            _watermark := COALESCE(_timescaledb_functions.cagg_watermark(_cagg_data.mat_hypertable_id)::smallint, '-32768'::smallint)::TEXT;\n        END IF;\n    ELSE\n        _interval_type  := 'interval';\n\n        -- We expect an ISO date later in parsing (i.e., min value has to be '4714-11-24 00:53:28+00:53:28 BC')\n        SET LOCAL datestyle = 'ISO, MDY';\n        IF _bucket_column_type = 'timestamp with time zone' THEN\n            _watermark := COALESCE(_timescaledb_functions.to_timestamp(_timescaledb_functions.cagg_watermark(_cagg_data.mat_hypertable_id)), '-infinity'::timestamptz)::TEXT;\n        ELSE\n            _watermark := COALESCE(_timescaledb_functions.to_timestamp_without_timezone(_timescaledb_functions.cagg_watermark(_cagg_data.mat_hypertable_id)), '-infinity'::timestamp)::TEXT;\n        END IF;\n    END IF;\n\n    -- get all scheduled policies except the refresh\n    SELECT jsonb_build_object('policies', array_agg(id ORDER BY id))\n    INTO _policies\n    FROM _timescaledb_config.bgw_job\n    WHERE hypertable_id = _cagg_data.mat_hypertable_id\n    AND proc_name IS DISTINCT FROM 'policy_refresh_continuous_aggregate'\n    AND scheduled IS TRUE\n    AND id >= 1000;\n\n    INSERT INTO\n        _timescaledb_catalog.continuous_agg_migrate_plan_step (mat_hypertable_id, type, config)\n    VALUES\n        (_cagg_data.mat_hypertable_id, 'SAVE WATERMARK', jsonb_build_object('watermark', _watermark)),\n        (_cagg_data.mat_hypertable_id, 'CREATE NEW CAGG', jsonb_build_object('cagg_name_new', _cagg_name_new)),\n        (_cagg_data.mat_hypertable_id, 'DISABLE POLICIES', _policies),\n        (_cagg_data.mat_hypertable_id, 'REFRESH NEW CAGG', jsonb_build_object('cagg_name_new', _cagg_name_new, 'window_start', _watermark, 'window_start_type', _bucket_column_type));\n\n    -- Finish the step because don't require any extra step\n    UPDATE _timescaledb_catalog.continuous_agg_migrate_plan_step\n    SET status = 'FINISHED', start_ts = now(), end_ts = clock_timestamp()\n    WHERE type = 'SAVE WATERMARK';\n\n    _sql := format (\n        $$\n        WITH boundaries AS (\n            SELECT min(%1$I), max(%1$I), %1$L AS bucket_column_name, %2$L AS bucket_column_type, %3$L AS cagg_name_new\n            FROM %4$I.%5$I\n            WHERE %1$I < CAST(%6$L AS %2$s)\n        )\n        INSERT INTO\n            _timescaledb_catalog.continuous_agg_migrate_plan_step (mat_hypertable_id, type, config)\n        SELECT\n            %7$L,\n            'COPY DATA',\n            jsonb_build_object (\n                'start_ts', start::text,\n                'end_ts', (start + (CAST(%8$L AS %9$s) * %10$s) )::text,\n                'bucket_column_name', bucket_column_name,\n                'bucket_column_type', bucket_column_type,\n                'cagg_name_new', cagg_name_new\n            )\n        FROM boundaries,\n             LATERAL generate_series(min, max, (CAST(%8$L AS %9$s) * %10$s)) AS start;\n        $$,\n        _bucket_column_name, _bucket_column_type, _cagg_name_new, _matht.schema_name,\n        _matht.table_name, _watermark, _cagg_data.mat_hypertable_id, _interval_value,\n        _interval_type, _nbuckets\n    );\n\n    EXECUTE _sql;\n\n    -- get all scheduled policies\n    SELECT jsonb_build_object('policies', array_agg(id ORDER BY id))\n    INTO _policies\n    FROM _timescaledb_config.bgw_job\n    WHERE hypertable_id = _cagg_data.mat_hypertable_id\n    AND scheduled IS TRUE\n    AND id >= 1000;\n\n    INSERT INTO\n        _timescaledb_catalog.continuous_agg_migrate_plan_step (mat_hypertable_id, type, config)\n    VALUES\n        (_cagg_data.mat_hypertable_id, 'COPY POLICIES', _policies || jsonb_build_object('cagg_name_new', _cagg_name_new)),\n        (_cagg_data.mat_hypertable_id, 'OVERRIDE CAGG', jsonb_build_object('cagg_name_new', _cagg_name_new, 'override', _override, 'drop_old', _drop_old)),\n        (_cagg_data.mat_hypertable_id, 'DROP OLD CAGG', jsonb_build_object('cagg_name_new', _cagg_name_new, 'override', _override, 'drop_old', _drop_old)),\n        (_cagg_data.mat_hypertable_id, 'ENABLE POLICIES', NULL);\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283711102,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "9c907c22e676a251c47362a1dc56d41a",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680895",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "5f16f75c",
+    "nameHash" : "c4ea7f7",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

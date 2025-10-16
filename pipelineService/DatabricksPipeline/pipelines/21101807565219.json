@@ -1,0 +1,84 @@
+{
+  "id" : "b2f56c6e-79b3-4054-9562-8d244b67c3d7",
+  "name" : "21101807565219",
+  "displayName" : "kafka_to_uc_spark_job",
+  "fullyQualifiedName" : "DatabricksPipeline.21101807565219",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759990706695,
+  "updatedBy" : "admin",
+  "tasks" : [ {
+    "name" : "kafka_to_unity_catalog",
+    "fullyQualifiedName" : "DatabricksPipeline.21101807565219.kafka_to_unity_catalog",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/21101807565219/run/392626601898399",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759921628970,
+    "executionStatus" : "Successful",
+    "taskStatus" : [ {
+      "name" : "kafka_to_unity_catalog",
+      "executionStatus" : "Successful",
+      "startTime" : 1759921628970,
+      "endTime" : 1759921695420,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/21101807565219/run/392626601898399",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "c935b098-2e7c-4f51-81cb-51e4a375a73b",
+    "type" : "pipelineService",
+    "name" : "DatabricksPipeline",
+    "fullyQualifiedName" : "DatabricksPipeline",
+    "displayName" : "DatabricksPipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-09"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "3aefba0df2f27823ec447d96ec8cb42f",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681770",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a9ef792",
+    "nameHash" : "8e8086b2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

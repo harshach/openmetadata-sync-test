@@ -1,0 +1,5 @@
+{
+  "contents" : [ "update_product_price.json", "transform_and_load_data.json", "calculate_average.json", "insert_user_data.json", "calculate_interest.json", "update_fact_order_from_raw_order.json", "delete_records.json", "update_dim_address_clean_from_dim_address.json", "update_dim_address_table.json", "get_employee_details.json", "update_orders_table.json", "generate_random_password.json" ],
+  "count" : 12,
+  "directory" : "storedProcedures"
+}

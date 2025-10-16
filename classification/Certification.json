@@ -1,0 +1,33 @@
+{
+  "id" : "26ab81f0-b241-4db1-a32a-4dec609e93d0",
+  "name" : "Certification",
+  "fullyQualifiedName" : "Certification",
+  "description" : "Certifying Data Asset will provide the users with a clear idea of how reliable a Data Asset is.",
+  "version" : 0.1,
+  "termCount" : 3,
+  "updatedAt" : 1758913681173,
+  "updatedBy" : "admin",
+  "usageCount" : 0,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : true,
+  "domains" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682060",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "56f131d8",
+    "nameHash" : "934849a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

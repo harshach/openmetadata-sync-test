@@ -1,0 +1,5 @@
+{
+  "contents" : [ "deletePet.json", "addPet.json", "updatePet.json", "getPetById.json" ],
+  "count" : 4,
+  "directory" : "apiEndpoints"
+}

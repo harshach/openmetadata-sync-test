@@ -1,0 +1,215 @@
+{
+  "id" : "c18e4d59-c29f-427e-bf9b-6ef62063051c",
+  "name" : "dim_location",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location",
+  "description" : "The dimension table contains metrics about your Shopify POS. This table contains one row per Shopify POS location. You can use this table to generate a list of the Shopify POS locations or you can join the table with the sales table to measure sales performance.",
+  "version" : 0.2,
+  "updatedAt" : 1758913747288,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "location_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.location_id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "The ID of the store. This column is a foreign key reference to the shop_id column in the dim_shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the POS location as provided by the merchant. For example, 150 Elgin Street or Downtown Boutique.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.name",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "address",
+    "dataType" : "STRUCT",
+    "dataTypeDisplay" : "struct<street_name:varchar(24),zipcode:int,city:varchar(100),country:struct<country_code:int, name:varchar(100)>>",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address",
+    "tags" : [ ],
+    "children" : [ {
+      "name" : "street_name",
+      "dataType" : "VARCHAR",
+      "dataLength" : 24,
+      "dataTypeDisplay" : "VARCHAR(24)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.street_name",
+      "tags" : [ ],
+      "children" : [ ]
+    }, {
+      "name" : "zipcode",
+      "dataType" : "INT",
+      "dataTypeDisplay" : "int",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.zipcode",
+      "tags" : [ ],
+      "children" : [ ]
+    }, {
+      "name" : "city",
+      "dataType" : "VARCHAR",
+      "dataLength" : 100,
+      "dataTypeDisplay" : "VARCHAR(100)",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.city",
+      "tags" : [ ],
+      "children" : [ ]
+    }, {
+      "name" : "country",
+      "dataType" : "STRUCT",
+      "dataTypeDisplay" : "struct<country_code:int, country_name:varchar(100)>",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.country",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "country_code",
+        "dataType" : "INT",
+        "dataTypeDisplay" : "INT",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.country.country_code",
+        "tags" : [ ],
+        "children" : [ ]
+      }, {
+        "name" : "country_name",
+        "dataType" : "VARCHAR",
+        "dataLength" : 100,
+        "dataTypeDisplay" : "VARCHAR(100)",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.dim_location.address.country.country_name",
+        "tags" : [ ],
+        "children" : [ ]
+      } ]
+    } ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "schemaDefinition" : "CREATE TABLE dim_location(location_id NUMERIC PRIMARY KEY, shop_id NUMERIC)",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1758542947208,\"accessedBy\":{\"id\":\"bc1fbf4d-2bba-4898-9e85-4cb0b223044a\",\"type\":\"user\",\"fullyQualifiedName\":\"anthony_wall4\",\"href\":\"http://localhost:8585/v1/users/4949a3ca-71ba-4d51-94c3-d81ac631e078\"}},\"updated\":{\"timestamp\":1758542947208,\"accessedByAProcess\":\"Alice\"},\"accessed\":{\"timestamp\":1758542947208,\"accessedByAProcess\":\"David\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "lifeCycle",
+      "oldValue" : "{\"created\":{\"timestamp\":1758370146972,\"accessedBy\":{\"id\":\"4949a3ca-71ba-4d51-94c3-d81ac631e078\",\"type\":\"user\",\"fullyQualifiedName\":\"aaron_johnson0\",\"href\":\"http://localhost:8585/v1/users/4949a3ca-71ba-4d51-94c3-d81ac631e078\"}},\"updated\":{\"timestamp\":1758370146972,\"accessedBy\":{\"id\":\"fb892a2f-ed77-47b3-9c55-79f7217a159d\",\"type\":\"user\",\"fullyQualifiedName\":\"amber_green0\",\"href\":\"http://localhost:8585/v1/users/fb892a2f-ed77-47b3-9c55-79f7217a159d\"}},\"accessed\":{\"timestamp\":1758456546972,\"accessedBy\":{\"id\":\"21f9062e-a3f0-4875-a086-c490a435501c\",\"type\":\"user\",\"fullyQualifiedName\":\"alex_pollard9\",\"href\":\"http://localhost:8585/v1/users/21f9062e-a3f0-4875-a086-c490a435501c\"}}}",
+      "newValue" : "{\"created\":{\"timestamp\":1758542947208,\"accessedBy\":{\"id\":\"bc1fbf4d-2bba-4898-9e85-4cb0b223044a\",\"type\":\"user\",\"fullyQualifiedName\":\"anthony_wall4\",\"href\":\"http://localhost:8585/v1/users/4949a3ca-71ba-4d51-94c3-d81ac631e078\"}},\"updated\":{\"timestamp\":1758542947208,\"accessedByAProcess\":\"Alice\"},\"accessed\":{\"timestamp\":1758542947208,\"accessedByAProcess\":\"David\"}}"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.2,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/dim_location",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1758542947208,
+      "accessedBy" : {
+        "id" : "bc1fbf4d-2bba-4898-9e85-4cb0b223044a",
+        "type" : "user",
+        "fullyQualifiedName" : "anthony_wall4",
+        "href" : "http://localhost:8585/v1/users/4949a3ca-71ba-4d51-94c3-d81ac631e078"
+      }
+    },
+    "updated" : {
+      "timestamp" : 1758542947208,
+      "accessedByAProcess" : "Alice"
+    },
+    "accessed" : {
+      "timestamp" : 1758542947208,
+      "accessedByAProcess" : "David"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595677024",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6b22eb01",
+    "nameHash" : "8d2be58c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

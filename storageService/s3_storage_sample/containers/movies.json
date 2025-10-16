@@ -1,0 +1,60 @@
+{
+  "id" : "f836200b-9ed2-460e-9588-3626324c7b26",
+  "name" : "movies",
+  "fullyQualifiedName" : "s3_storage_sample.departments.media.movies",
+  "displayName" : "Company official footage",
+  "description" : "Bucket containing movies about the company",
+  "version" : 0.1,
+  "updatedAt" : 1758913735258,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "9805b17a-8594-4ff9-8878-0140f17f32e7",
+    "type" : "container",
+    "name" : "media",
+    "fullyQualifiedName" : "s3_storage_sample.departments.media",
+    "description" : "Bucket containing media department information",
+    "displayName" : "Media department",
+    "deleted" : false
+  },
+  "children" : [ ],
+  "prefix" : "/departments/media/media2020/",
+  "numberOfObjects" : 500.0,
+  "size" : 1.536E7,
+  "fileFormats" : [ "gz" ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6e4a5c1c",
+    "nameHash" : "c053a743",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

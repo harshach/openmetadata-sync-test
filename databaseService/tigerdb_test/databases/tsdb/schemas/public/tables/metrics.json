@@ -1,0 +1,166 @@
+{
+  "id" : "268ba5f1-8a49-4d10-9cb5-ee7248bb68a5",
+  "name" : "metrics",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics",
+  "version" : 0.2,
+  "updatedAt" : 1759285345047,
+  "updatedBy" : "admin",
+  "tableType" : "Partitioned",
+  "columns" : [ {
+    "name" : "id",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics.id",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "metric_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics.metric_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "value",
+    "dataType" : "DOUBLE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "double precision",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics.value",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "tags",
+    "dataType" : "JSON",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "jsonb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics.tags",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "tablePartition" : {
+    "columns" : [ {
+      "columnName" : "id",
+      "intervalType" : "INTEGER-RANGE",
+      "interval" : "10000"
+    } ]
+  },
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "tableType",
+      "oldValue" : "Regular",
+      "newValue" : "Partitioned"
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "25992d84af56db4a9a62e8e0c24c1e3b",
+      "newValue" : "3cd4ed4323abd6332aef63ea7b816914"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "tableType",
+      "oldValue" : "Regular",
+      "newValue" : "Partitioned"
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "25992d84af56db4a9a62e8e0c24c1e3b",
+      "newValue" : "3cd4ed4323abd6332aef63ea7b816914"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "3cd4ed4323abd6332aef63ea7b816914",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673030",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "aef7213c",
+    "nameHash" : "38f8c0c3",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "5700b2ee-8748-480f-93f6-ebf8f3a3063d",
+  "name" : "Social_Media",
+  "fullyQualifiedName" : "sample_google_drive.Marketing.Campaigns_2024.Social_Media",
+  "displayName" : "Social Media Assets",
+  "description" : "Images and videos for social media",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "parent" : {
+    "id" : "da7b29f5-0cf5-4c44-a47d-a55193396988",
+    "type" : "directory",
+    "name" : "Campaigns_2024",
+    "fullyQualifiedName" : "sample_google_drive.Marketing.Campaigns_2024",
+    "description" : "All marketing campaigns for 2024",
+    "displayName" : "2024 Marketing Campaigns",
+    "deleted" : false
+  },
+  "path" : "/Marketing/Campaigns_2024/Social_Media",
+  "isShared" : true,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720144,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681933",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c2a81910",
+    "nameHash" : "aa364892",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

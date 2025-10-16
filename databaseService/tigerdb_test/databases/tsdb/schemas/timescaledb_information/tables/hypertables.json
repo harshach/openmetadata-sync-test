@@ -1,0 +1,180 @@
+{
+  "id" : "cb4e7f66-d9e9-406c-a0d9-355d849bbc25",
+  "name" : "hypertables",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables",
+  "version" : 0.1,
+  "updatedAt" : 1759283855542,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "owner",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.owner",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "num_dimensions",
+    "dataType" : "SMALLINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "smallint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.num_dimensions",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "num_chunks",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.num_chunks",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "compression_enabled",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.compression_enabled",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "tablespaces",
+    "dataType" : "ARRAY",
+    "arrayDataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name[]",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.tablespaces",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "primary_dimension",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.primary_dimension",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "primary_dimension_type",
+    "dataType" : "NULL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regtype",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables.primary_dimension_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.hypertables as  WITH hypertable_info AS (\n         SELECT di.hypertable_id,\n            ht_1.schema_name,\n            ht_1.table_name,\n            ht_1.num_dimensions,\n            ht_1.compression_state,\n            di.column_name,\n            di.column_type,\n            di.interval_length,\n            ht_1.compression_state = 1 AS compression_enabled,\n            row_number() OVER (PARTITION BY di.hypertable_id ORDER BY di.id) AS dimension_num\n           FROM _timescaledb_catalog.hypertable ht_1\n             JOIN _timescaledb_catalog.dimension di ON ht_1.id = di.hypertable_id\n        )\n SELECT ht.schema_name AS hypertable_schema,\n    ht.table_name AS hypertable_name,\n    t.tableowner AS owner,\n    ht.num_dimensions,\n    ( SELECT count(1) AS count\n           FROM _timescaledb_catalog.chunk ch\n          WHERE ch.hypertable_id = ht.hypertable_id AND ch.dropped IS FALSE AND ch.osm_chunk IS FALSE) AS num_chunks,\n    ht.compression_enabled,\n    srchtbs.tablespace_list AS tablespaces,\n    ht.column_name AS primary_dimension,\n    ht.column_type AS primary_dimension_type\n   FROM hypertable_info ht\n     JOIN pg_tables t ON ht.table_name = t.tablename AND ht.schema_name = t.schemaname\n     LEFT JOIN _timescaledb_catalog.continuous_agg ca ON ca.mat_hypertable_id = ht.hypertable_id\n     LEFT JOIN ( SELECT tablespace.hypertable_id,\n            array_agg(tablespace.tablespace_name ORDER BY tablespace.id) AS tablespace_list\n           FROM _timescaledb_catalog.tablespace\n          GROUP BY tablespace.hypertable_id) srchtbs ON ht.hypertable_id = srchtbs.hypertable_id\n  WHERE ht.compression_state <> 2 AND ca.mat_hypertable_id IS NULL AND ht.interval_length IS NOT NULL AND ht.dimension_num = 1;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "62f529314a12be53848f6e3f7c88be32",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678168",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e0b5e2da",
+    "nameHash" : "2763fbd1",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

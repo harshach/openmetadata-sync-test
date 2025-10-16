@@ -1,0 +1,99 @@
+{
+  "id" : "bfd5599f-fa15-4540-92de-057139fcdaac",
+  "name" : "dim_address_etl",
+  "displayName" : "dim_address etl",
+  "fullyQualifiedName" : "sample_airflow.dim_address_etl",
+  "description" : "dim_address ETL pipeline",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913732752,
+  "updatedBy" : "admin",
+  "sourceUrl" : "http://localhost:8080/tree?dag_id=dim_address_etl",
+  "tasks" : [ {
+    "name" : "dim_address_task",
+    "displayName" : "dim_address Task",
+    "fullyQualifiedName" : "sample_airflow.dim_address_etl.dim_address_task",
+    "description" : "Airflow operator to perform ETL and generate dim_address table",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=dim_address_task",
+    "downstreamTasks" : [ "assert_table_exists" ],
+    "taskType" : "PrestoOperator",
+    "tags" : [ ]
+  }, {
+    "name" : "assert_table_exists",
+    "displayName" : "Assert Table Exists",
+    "fullyQualifiedName" : "sample_airflow.dim_address_etl.assert_table_exists",
+    "description" : "Assert if a table exists",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ ],
+    "taskType" : "HiveOperator",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1758913734816,
+    "executionStatus" : "Pending",
+    "taskStatus" : [ {
+      "name" : "dim_address_task",
+      "executionStatus" : "Pending",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    }, {
+      "name" : "assert_table_exists",
+      "executionStatus" : "Pending",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3b66df21-f000-4338-a997-d67414670039",
+    "type" : "pipelineService",
+    "name" : "sample_airflow",
+    "fullyQualifiedName" : "sample_airflow",
+    "displayName" : "sample_airflow",
+    "deleted" : false
+  },
+  "serviceType" : "Airflow",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "scheduleInterval" : "5 * * * *",
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681772",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "628f920f",
+    "nameHash" : "d450919b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

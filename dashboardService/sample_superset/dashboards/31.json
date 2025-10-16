@@ -1,0 +1,89 @@
+{
+  "id" : "2b954815-b7fd-417b-bd64-bf32c280e833",
+  "name" : "31",
+  "displayName" : "Sales Dashboard",
+  "fullyQualifiedName" : "sample_superset.31",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731887,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/6/",
+  "charts" : [ {
+    "id" : "08d5131d-3695-4276-8d2d-d4233467b9ab",
+    "type" : "chart",
+    "name" : "117",
+    "fullyQualifiedName" : "sample_superset.117",
+    "description" : "",
+    "displayName" : "Age distribution of respondents",
+    "deleted" : false
+  }, {
+    "id" : "62cd77ec-a398-46c6-9f97-083cb1032b9d",
+    "type" : "chart",
+    "name" : "92",
+    "fullyQualifiedName" : "sample_superset.92",
+    "description" : "",
+    "displayName" : "✈️ Relocation ability",
+    "deleted" : false
+  }, {
+    "id" : "ba70a9d0-9a6b-4aeb-b26c-07ebb24aea24",
+    "type" : "chart",
+    "name" : "166",
+    "fullyQualifiedName" : "sample_superset.166",
+    "description" : "",
+    "displayName" : "% Rural",
+    "deleted" : false
+  } ],
+  "dataModels" : [ ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681411",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "4b454a8",
+    "nameHash" : "65e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

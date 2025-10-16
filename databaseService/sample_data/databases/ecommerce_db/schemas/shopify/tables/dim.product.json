@@ -1,0 +1,188 @@
+{
+  "id" : "2cb051b6-dca9-4213-99e6-7bf228c9c634",
+  "name" : "dim.product",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\"",
+  "description" : "This dimension table contains information about each of the products in your store. This table contains one row per product. This table reflects the current state of products in your Shopify admin.",
+  "version" : 0.2,
+  "updatedAt" : 1758913748071,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "product_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "Unique identifier for the product. This column is the primary key for this table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".product_id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "shop_id",
+    "dataType" : "NUMERIC",
+    "dataTypeDisplay" : "numeric",
+    "description" : "ID of the store. This column is a foreign key reference to the shop_id column in the dim_shop table.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".shop_id",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "title",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the product.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".title",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "vendor",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar",
+    "description" : "Name of the manufacturer, wholesaler, or other vendor of the product.",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".vendor",
+    "tags" : [ ],
+    "ordinalPosition" : 4,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "created_at",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "Date (ISO 8601) and time (UTC) when the product was added to the store. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".created_at",
+    "tags" : [ ],
+    "ordinalPosition" : 5,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "deleted_at",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "Date (ISO 8601) and time (UTC) when the product was deleted. The format is YYYY-MM-DD HH:mm:ss (for example, 2016-02-05 17:04:01).",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.\"dim.product\".deleted_at",
+    "tags" : [ ],
+    "ordinalPosition" : 6,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "schemaDefinition" : "CREATE TABLE dim.produc(product_id NUMERIC PRIMARY KEY, shop_id NUMERIC)",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "changeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1754568548043,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1754568548043,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1754654948043,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ {
+      "name" : "lifeCycle",
+      "newValue" : "{\"created\":{\"timestamp\":1754568548043,\"accessedByAProcess\":\"Alice\"},\"updated\":{\"timestamp\":1754568548043,\"accessedByAProcess\":\"Bob\"},\"accessed\":{\"timestamp\":1754654948043,\"accessedByAProcess\":\"Charlie\"}}"
+    } ],
+    "fieldsUpdated" : [ ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.1,
+    "changeSummary" : { }
+  },
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/dim.product",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "lifeCycle" : {
+    "created" : {
+      "timestamp" : 1754568548043,
+      "accessedByAProcess" : "Alice"
+    },
+    "updated" : {
+      "timestamp" : 1754568548043,
+      "accessedByAProcess" : "Bob"
+    },
+    "accessed" : {
+      "timestamp" : 1754654948043,
+      "accessedByAProcess" : "Charlie"
+    }
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673036",
+    "lastSyncedVersion" : 0.2,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "704082c8",
+    "nameHash" : "149c5989",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "3fcbebec-9c0f-4b8e-a2c4-28fd62745e5f",
+  "name" : "data_backup_2024.zip",
+  "fullyQualifiedName" : "sample_google_drive.\"data_backup_2024.zip\"",
+  "displayName" : "Data Backup 2024",
+  "description" : "Compressed backup of critical business data",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Archive",
+  "mimeType" : "application/zip",
+  "fileExtension" : "zip",
+  "path" : "/IT/data_backup_2024.zip",
+  "size" : 524288000,
+  "checksum" : "1679091c5a880faf6fb5e6087eb1b2dc",
+  "webViewLink" : "https://drive.google.com/file/d/1ZIP123456789/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1ZIP123456789",
+  "isShared" : false,
+  "fileVersion" : "1",
+  "sourceUrl" : "https://drive.google.com/file/d/1ZIP123456789/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720587,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681956",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d14e4d66",
+    "nameHash" : "aecb7c7b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

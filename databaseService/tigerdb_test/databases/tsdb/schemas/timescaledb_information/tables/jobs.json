@@ -1,0 +1,269 @@
+{
+  "id" : "c43e3f06-e95c-4b51-a26c-89b7804211f0",
+  "name" : "jobs",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs",
+  "version" : 0.1,
+  "updatedAt" : 1759283856885,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "job_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.job_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "application_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.application_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "schedule_interval",
+    "dataType" : "INTERVAL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "interval",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.schedule_interval",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "max_runtime",
+    "dataType" : "INTERVAL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "interval",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.max_runtime",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "max_retries",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.max_retries",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "retry_period",
+    "dataType" : "INTERVAL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "interval",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.retry_period",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "proc_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.proc_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "proc_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.proc_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "owner",
+    "dataType" : "NULL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regrole",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.owner",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "scheduled",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.scheduled",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "fixed_schedule",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.fixed_schedule",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "config",
+    "dataType" : "JSON",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "jsonb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.config",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "next_start",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.next_start",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "initial_start",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.initial_start",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "check_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.check_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "check_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs.check_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.jobs as  SELECT j.id AS job_id,\n    j.application_name,\n    j.schedule_interval,\n    j.max_runtime,\n    j.max_retries,\n    j.retry_period,\n    j.proc_schema,\n    j.proc_name,\n    j.owner,\n    j.scheduled,\n    j.fixed_schedule,\n    j.config,\n    js.next_start,\n    j.initial_start,\n    COALESCE(ca.user_view_schema, ht.schema_name) AS hypertable_schema,\n    COALESCE(ca.user_view_name, ht.table_name) AS hypertable_name,\n    j.check_schema,\n    j.check_name\n   FROM _timescaledb_config.bgw_job j\n     LEFT JOIN _timescaledb_catalog.hypertable ht ON ht.id = j.hypertable_id\n     LEFT JOIN _timescaledb_internal.bgw_job_stat js ON js.job_id = j.id\n     LEFT JOIN _timescaledb_catalog.continuous_agg ca ON ca.mat_hypertable_id = j.hypertable_id;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "f48e3d534d45cf3de526123aca0322b8",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595677026",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1eb24468",
+    "nameHash" : "31dc56",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id" : "e644b5f2-1f90-4b7b-846f-c8e596533c63",
+  "name" : "job_history",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history",
+  "version" : 0.1,
+  "updatedAt" : 1759283860866,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "id",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "job_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.job_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "succeeded",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.succeeded",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "proc_schema",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.proc_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "proc_name",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.proc_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "pid",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.pid",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "start_time",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.start_time",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "finish_time",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.finish_time",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "config",
+    "dataType" : "JSON",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "jsonb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.config",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "sqlerrcode",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.sqlerrcode",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "err_message",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history.err_message",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.job_history as  SELECT h.id,\n    h.job_id,\n    h.succeeded,\n    COALESCE((h.data -> 'job'::text) ->> 'proc_schema'::text, j.proc_schema::text) AS proc_schema,\n    COALESCE((h.data -> 'job'::text) ->> 'proc_name'::text, j.proc_name::text) AS proc_name,\n    h.pid,\n    h.execution_start AS start_time,\n    h.execution_finish AS finish_time,\n    (h.data -> 'job'::text) -> 'config'::text AS config,\n    (h.data -> 'error_data'::text) ->> 'sqlerrcode'::text AS sqlerrcode,\n        CASE\n            WHEN h.succeeded IS NULL AND h.execution_finish IS NULL AND h.pid IS NULL THEN 'job crash detected, see server logs'::text\n            WHEN h.succeeded IS FALSE AND ((h.data -> 'error_data'::text) ->> 'message'::text) IS NOT NULL THEN\n            CASE\n                WHEN ((h.data -> 'error_data'::text) ->> 'detail'::text) IS NOT NULL THEN\n                CASE\n                    WHEN ((h.data -> 'error_data'::text) ->> 'hint'::text) IS NOT NULL THEN concat((h.data -> 'error_data'::text) ->> 'message'::text, '. ', (h.data -> 'error_data'::text) ->> 'detail'::text, '. ', (h.data -> 'error_data'::text) ->> 'hint'::text)\n                    ELSE concat((h.data -> 'error_data'::text) ->> 'message'::text, ' ', (h.data -> 'error_data'::text) ->> 'detail'::text)\n                END\n                ELSE\n                CASE\n                    WHEN ((h.data -> 'error_data'::text) ->> 'hint'::text) IS NOT NULL THEN concat((h.data -> 'error_data'::text) ->> 'message'::text, '. ', (h.data -> 'error_data'::text) ->> 'hint'::text)\n                    ELSE (h.data -> 'error_data'::text) ->> 'message'::text\n                END\n            END\n            ELSE NULL::text\n        END AS err_message\n   FROM _timescaledb_internal.bgw_job_stat_history h\n     LEFT JOIN _timescaledb_config.bgw_job j ON j.id = h.job_id\n  WHERE pg_has_role(CURRENT_USER, ( SELECT pg_get_userbyid(pg_database.datdba) AS pg_get_userbyid\n           FROM pg_database\n          WHERE pg_database.datname = current_database()), 'MEMBER'::text) IS TRUE OR pg_has_role(CURRENT_USER, j.owner::oid, 'MEMBER'::text) IS TRUE;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "8a945bd106ff4d571f1d3a8a7fbc51ce",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678963",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "848b9aa",
+    "nameHash" : "188c1a12",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

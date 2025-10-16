@@ -1,0 +1,98 @@
+{
+  "id" : "f11f04aa-4465-4151-86b8-288fd647948a",
+  "name" : "address_book",
+  "fullyQualifiedName" : "sample_kafka.address_book",
+  "description" : "All Protobuf record related events gets captured in this topic",
+  "version" : 0.1,
+  "updatedAt" : 1758913730696,
+  "updatedBy" : "admin",
+  "service" : {
+    "id" : "5f8cebb2-5034-46ee-ae68-bdf05ed5b3c4",
+    "type" : "messagingService",
+    "name" : "sample_kafka",
+    "fullyQualifiedName" : "sample_kafka",
+    "displayName" : "sample_kafka",
+    "deleted" : false
+  },
+  "serviceType" : "Kafka",
+  "messageSchema" : {
+    "schemaText" : "syntax = \"proto2\";\n\npackage tutorial;\n\nmessage Person {\n  optional string name = 1;\n  optional int32 id = 2;\n  optional string email = 3;\n\n  enum PhoneType {\n    MOBILE = 0;\n    HOME = 1;\n    WORK = 2;\n  }\n\n  message PhoneNumber {\n    optional string number = 1;\n    optional PhoneType type = 2 [default = HOME];\n  }\n\n  repeated PhoneNumber phones = 4;\n}\n\nmessage AddressBook {\n  repeated Person people = 1;\n}",
+    "schemaType" : "Protobuf",
+    "schemaFields" : [ {
+      "name" : "AddressBook",
+      "dataType" : "RECORD",
+      "fullyQualifiedName" : "sample_kafka.address_book.AddressBook",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "people",
+        "dataType" : "RECORD",
+        "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people",
+        "tags" : [ ],
+        "children" : [ {
+          "name" : "name",
+          "dataType" : "STRING",
+          "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.name",
+          "tags" : [ ]
+        }, {
+          "name" : "id",
+          "dataType" : "INT",
+          "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.id",
+          "tags" : [ ]
+        }, {
+          "name" : "email",
+          "dataType" : "STRING",
+          "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.email",
+          "tags" : [ ]
+        }, {
+          "name" : "phones",
+          "dataType" : "RECORD",
+          "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.phones",
+          "tags" : [ ],
+          "children" : [ {
+            "name" : "number",
+            "dataType" : "STRING",
+            "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.phones.number",
+            "tags" : [ ]
+          }, {
+            "name" : "type",
+            "dataType" : "ENUM",
+            "fullyQualifiedName" : "sample_kafka.address_book.AddressBook.people.phones.type",
+            "tags" : [ ]
+          } ]
+        } ]
+      } ]
+    } ]
+  },
+  "partitions" : 128,
+  "cleanupPolicies" : [ "compact", "delete" ],
+  "replicationFactor" : 4,
+  "maximumMessageSize" : 249,
+  "retentionSize" : 1.931232624E9,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681837",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "abad9df9",
+    "nameHash" : "fb8b054",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

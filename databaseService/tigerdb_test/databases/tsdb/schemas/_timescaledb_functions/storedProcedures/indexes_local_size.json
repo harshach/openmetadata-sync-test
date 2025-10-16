@@ -1,0 +1,66 @@
+{
+  "id" : "c4917137-f31d-46e5-afcc-71e92e7df97e",
+  "name" : "indexes_local_size",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.indexes_local_size",
+  "storedProcedureCode" : {
+    "code" : "\n    WITH chunk_index_size (num_bytes) AS (\n        SELECT\n\t\t    COALESCE(sum(pg_relation_size(c.oid)), 0)::bigint\n        FROM\n            pg_class c,\n            pg_namespace n,\n            _timescaledb_catalog.chunk ch,\n            _timescaledb_catalog.chunk_index ci,\n\t\t\t_timescaledb_catalog.hypertable h\n         WHERE ch.schema_name = n.nspname\n             AND c.relnamespace = n.oid\n             AND c.relname = ci.index_name\n             AND ch.id = ci.chunk_id\n             AND h.id = ci.hypertable_id\n             AND h.schema_name = schema_name_in\n             AND ci.hypertable_index_name = index_name_in\n    ) SELECT\n\t      h.id,\n\t\t  -- Add size of index on all chunks + index size on root table\n\t\t  (SELECT num_bytes FROM chunk_index_size) + pg_relation_size(format('%I.%I', schema_name_in, index_name_in)::regclass)::bigint\n\t  FROM\n\t      pg_class c, pg_index i, _timescaledb_catalog.hypertable h\n\t  WHERE\n\t     i.indexrelid = format('%I.%I', schema_name_in, index_name_in)::regclass\n\t\t AND c.oid = i.indrelid\n\t\t AND h.schema_name = schema_name_in\n\t\t AND h.table_name = c.relname;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283716686,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "4e2f297f09a75677c36941b4fb73de4c",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680900",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d153d544",
+    "nameHash" : "d66710f4",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

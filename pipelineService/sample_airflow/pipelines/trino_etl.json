@@ -1,0 +1,82 @@
+{
+  "id" : "ced0ab63-a396-4548-950c-55050877896f",
+  "name" : "trino_etl",
+  "displayName" : "Trino ETL",
+  "fullyQualifiedName" : "sample_airflow.trino_etl",
+  "description" : "Trino ETL pipeline",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913732873,
+  "updatedBy" : "admin",
+  "sourceUrl" : "http://localhost:8080/tree?dag_id=trino_etl",
+  "tasks" : [ {
+    "name" : "trino_task",
+    "displayName" : "Trino Task",
+    "fullyQualifiedName" : "sample_airflow.trino_etl.trino_task",
+    "description" : "Airflow operator to perform ETL on trino tables",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ "assert_table_exists" ],
+    "taskType" : "TrinoOperator",
+    "tags" : [ ]
+  }, {
+    "name" : "assert_table_exists",
+    "displayName" : "Assert Table Exists",
+    "fullyQualifiedName" : "sample_airflow.trino_etl.assert_table_exists",
+    "description" : "Assert if a table exists",
+    "sourceUrl" : "http://localhost:8080/taskinstance/list/?flt1_dag_id_equals=assert_table_exists",
+    "downstreamTasks" : [ ],
+    "taskType" : "HiveOperator",
+    "tags" : [ ]
+  } ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "3b66df21-f000-4338-a997-d67414670039",
+    "type" : "pipelineService",
+    "name" : "sample_airflow",
+    "fullyQualifiedName" : "sample_airflow",
+    "displayName" : "sample_airflow",
+    "deleted" : false
+  },
+  "serviceType" : "Airflow",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "scheduleInterval" : "@once",
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681774",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "235974b9",
+    "nameHash" : "e5b4938a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id" : "49da14f6-0b8a-4f4d-8eac-0c50110518b5",
+  "name" : "Social_Media_Metrics",
+  "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics",
+  "displayName" : "Social Media Metrics",
+  "description" : "Detailed social media campaign performance",
+  "spreadsheet" : {
+    "id" : "d413d33b-0020-4f1b-91ae-b407441ee711",
+    "type" : "spreadsheet",
+    "name" : "campaign_performance_tracker",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker",
+    "description" : "Real-time tracking of marketing campaign metrics and ROI",
+    "displayName" : "Campaign Performance Tracker",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "platform",
+    "displayName" : "Platform",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Social media platform",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics.platform",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "post_id",
+    "displayName" : "Post ID",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Unique post identifier",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics.post_id",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "post_date",
+    "displayName" : "Post Date",
+    "dataType" : "TIMESTAMP",
+    "dataTypeDisplay" : "timestamp",
+    "description" : "Date and time of post",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics.post_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "reach",
+    "displayName" : "Reach",
+    "dataType" : "BIGINT",
+    "dataTypeDisplay" : "bigint",
+    "description" : "Number of unique users reached",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics.reach",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "engagement_rate",
+    "displayName" : "Engagement Rate",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "description" : "Engagement rate percentage",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Social_Media_Metrics.engagement_rate",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721719,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3ed2ead8",
+    "nameHash" : "b3695f6",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

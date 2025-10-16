@@ -1,0 +1,66 @@
+{
+  "id" : "9187faec-2ed2-4c89-9c47-d1b51aeb9612",
+  "name" : "chunk_constraint_add_table_constraint",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.chunk_constraint_add_table_constraint",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    chunk_row _timescaledb_catalog.chunk;\n    hypertable_row _timescaledb_catalog.hypertable;\n    constraint_oid OID;\n    constraint_type CHAR;\n    check_sql TEXT;\n    def TEXT;\n    indx_tablespace NAME;\n    tablespace_def TEXT;\nBEGIN\n    SELECT * INTO STRICT chunk_row FROM _timescaledb_catalog.chunk c WHERE c.id = chunk_constraint_row.chunk_id;\n    SELECT * INTO STRICT hypertable_row FROM _timescaledb_catalog.hypertable h WHERE h.id = chunk_row.hypertable_id;\n\n    IF chunk_constraint_row.dimension_slice_id IS NOT NULL THEN\n\t    RAISE 'cannot create dimension constraint %', chunk_constraint_row;\n    ELSIF chunk_constraint_row.hypertable_constraint_name IS NOT NULL THEN\n\n        SELECT oid, contype INTO STRICT constraint_oid, constraint_type FROM pg_constraint\n        WHERE conname=chunk_constraint_row.hypertable_constraint_name AND\n              conrelid = format('%I.%I', hypertable_row.schema_name, hypertable_row.table_name)::regclass::oid;\n\n        IF constraint_type IN ('p','u') THEN\n          -- since primary keys and unique constraints are backed by an index\n          -- they might have an index tablespace assigned\n          -- the tablspace is not part of the constraint definition so\n          -- we have to append it explicitly to preserve it\n          SELECT T.spcname INTO indx_tablespace\n          FROM pg_constraint C, pg_class I, pg_tablespace T\n          WHERE C.oid = constraint_oid AND C.contype IN ('p', 'u') AND I.oid = C.conindid AND I.reltablespace = T.oid;\n\n          def := pg_get_constraintdef(constraint_oid);\n\n        ELSIF constraint_type = 't' THEN\n          -- constraint triggers are copied separately with normal triggers\n          def := NULL;\n        ELSE\n          def := pg_get_constraintdef(constraint_oid);\n        END IF;\n\n    ELSE\n        RAISE 'unknown constraint type';\n    END IF;\n\n    IF def IS NOT NULL THEN\n        -- to allow for custom types with operators outside of pg_catalog\n        -- we set search_path to public\n        SET LOCAL search_path TO public, pg_temp;\n        EXECUTE pg_catalog.format(\n            $$ ALTER TABLE %I.%I ADD CONSTRAINT %I %s $$,\n            chunk_row.schema_name, chunk_row.table_name, chunk_constraint_row.constraint_name, def\n        );\n\n        -- if constraint (primary or unique) needs a tablespace then add it\n        -- via a separate ALTER INDEX SET TABLESPACE command. We cannot append it\n        -- to the \"def\" string above since it leads to a SYNTAX error when\n        -- \"DEFERRABLE\" or \"INITIALLY DEFERRED\" are used in the constraint\n        IF indx_tablespace IS NOT NULL THEN\n            EXECUTE pg_catalog.format(\n                $$ ALTER INDEX %I.%I SET TABLESPACE %I $$,\n                chunk_row.schema_name, chunk_constraint_row.constraint_name, indx_tablespace\n            );\n        END IF;\n\n    END IF;\nEND\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283715020,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "0478e35b6dd8134c071bb77d155bc851",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680485",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "115bd50c",
+    "nameHash" : "b587a61c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "contents" : [ "elasticsearch_sample.json" ],
+  "count" : 1,
+  "directory" : "searchService"
+}

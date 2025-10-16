@@ -1,0 +1,66 @@
+{
+  "id" : "83085663-6b45-4be8-84c7-ec0358064701",
+  "name" : "get_segmentby_defaults",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.get_segmentby_defaults",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _table_name NAME;\n    _schema_name NAME;\n    _hypertable_row _timescaledb_catalog.hypertable;\n    _segmentby NAME;\n    _cnt int;\nBEGIN\n    SELECT n.nspname, c.relname INTO STRICT _schema_name, _table_name\n    FROM pg_class c\n    INNER JOIN pg_namespace n ON (n.oid = c.relnamespace)\n    WHERE c.oid = relation;\n\n    SELECT * INTO STRICT _hypertable_row FROM _timescaledb_catalog.hypertable h WHERE h.table_name = _table_name AND h.schema_name = _schema_name;\n\n    --STEP 1 if column stats exist use unique indexes.\n    --Pick the column that comes first in any such indexes\n    --Select the column such that tuples are segmented evenly across distinct values.\n    --Note: this will only pick a column that is NOT unique in a multi-column unique index.\n    with index_attr as (\n      SELECT\n        a.attnum, min(a.pos) as pos\n      FROM (\n        SELECT indkey, indnkeyatts\n        FROM pg_catalog.pg_index\n        WHERE indisunique AND indrelid = relation\n      ) i\n      INNER JOIN LATERAL (\n        SELECT * FROM unnest(i.indkey) WITH ORDINALITY\n      ) a(attnum, pos) ON TRUE\n      WHERE a.pos <= i.indnkeyatts\n      GROUP BY a.attnum\n    ),\n    stats_with_stddev as (\n      SELECT\n        a.attname,\n        i.pos,\n        ROUND(stddev_pop(freqs)::numeric, 5) as freq_stddev\n      FROM index_attr i\n      INNER JOIN pg_attribute a ON a.attnum = i.attnum AND a.attrelid = relation\n      INNER JOIN pg_stats s ON s.attname = a.attname\n                            AND s.schemaname = _schema_name\n                            AND s.tablename = _table_name\n                            AND s.inherited = true\n      LEFT JOIN LATERAL unnest(s.most_common_freqs) as freqs ON TRUE\n      WHERE a.attname NOT IN (\n        SELECT column_name\n        FROM _timescaledb_catalog.dimension d\n        WHERE d.hypertable_id = _hypertable_row.id\n      )\n      AND s.n_distinct > 1\n      GROUP BY a.attname, i.pos\n    )\n    SELECT attname\n    INTO _segmentby\n    FROM stats_with_stddev\n    ORDER BY pos ASC, freq_stddev ASC NULLS LAST\n    LIMIT 1;\n\n    IF FOUND THEN\n        return json_build_object('columns', json_build_array(_segmentby), 'confidence', 10);\n    END IF;\n\n\n    --STEP 2 if column stats exist and no unique indexes use non-unique indexes.\n    --Pick the column that comes first in any such indexes\n    --Select the column such that tuples are segmented evenly across distinct values.\n    with index_attr as (\n        SELECT\n        a.attnum, min(a.pos) as pos\n        FROM\n            (select indkey, indnkeyatts from pg_catalog.pg_index where NOT indisunique and indrelid = relation) i\n        INNER JOIN LATERAL\n            (select * from unnest(i.indkey) with ordinality) a(attnum, pos) ON (TRUE)\n        WHERE a.pos <= i.indnkeyatts\n        GROUP BY 1\n    ),\n    stats_with_stddev as (\n      SELECT\n        a.attname,\n        i.pos,\n        ROUND(stddev_pop(freqs)::numeric, 5) as freq_stddev\n      FROM index_attr i\n      INNER JOIN pg_attribute a ON a.attnum = i.attnum AND a.attrelid = relation\n      INNER JOIN pg_stats s ON s.attname = a.attname\n                            AND s.schemaname = _schema_name\n                            AND s.tablename = _table_name\n                            AND s.inherited = true\n      LEFT JOIN LATERAL unnest(s.most_common_freqs) as freqs ON TRUE\n      WHERE a.attname NOT IN (\n        SELECT column_name\n        FROM _timescaledb_catalog.dimension d\n        WHERE d.hypertable_id = _hypertable_row.id\n      )\n      AND s.n_distinct > 1\n      GROUP BY a.attname, i.pos\n    )\n    SELECT attname\n    INTO _segmentby\n    FROM stats_with_stddev\n    ORDER BY pos ASC, freq_stddev ASC NULLS LAST\n    LIMIT 1;\n\n    IF FOUND THEN\n        return json_build_object('columns', json_build_array(_segmentby), 'confidence', 8);\n    END IF;\n\n    --STEP 3 if column stats exist but there are no indexes\n    --Select the column such that tuples are segmented evenly across distinct values.\n    with stats_with_stddev as (\n      SELECT\n        a.attname,\n        ROUND(stddev_pop(freqs)::numeric, 5) as freq_stddev\n      FROM pg_attribute a\n      INNER JOIN pg_stats s ON s.attname = a.attname\n                            AND s.schemaname = _schema_name\n                            AND s.tablename = _table_name\n                            AND s.inherited = true\n      LEFT JOIN LATERAL unnest(s.most_common_freqs) as freqs ON TRUE\n      WHERE a.attrelid = relation\n        AND a.attname NOT IN (\n          SELECT column_name\n          FROM _timescaledb_catalog.dimension d\n          WHERE d.hypertable_id = _hypertable_row.id\n        )\n      AND s.n_distinct > 1\n      GROUP BY a.attname\n    )\n    SELECT attname\n    INTO _segmentby\n    FROM stats_with_stddev\n    ORDER BY freq_stddev ASC NULLS LAST\n    LIMIT 1;\n\n    IF FOUND THEN\n        return json_build_object('columns', json_build_array(_segmentby), 'confidence', 7);\n    END IF;\n\n    --STEP 4 if column stats do not exist use non-unique indexes. Pick the column that comes first in any such indexes. Ties are broken arbitrarily.\n    with index_attr as (\n        SELECT\n        a.attnum, min(a.pos) as pos\n        FROM\n            (select indkey, indnkeyatts from pg_catalog.pg_index where NOT indisunique and indrelid = relation) i\n        INNER JOIN LATERAL\n            (select * from unnest(i.indkey) with ordinality) a(attnum, pos) ON (TRUE)\n        WHERE a.pos <= i.indnkeyatts\n        GROUP BY 1\n    )\n    SELECT\n      a.attname INTO _segmentby\n    FROM\n      index_attr i\n    INNER JOIN\n      pg_attribute a on (a.attnum = i.attnum AND a.attrelid = relation)\n    LEFT JOIN\n      pg_catalog.pg_attrdef ad ON (ad.adrelid = relation AND ad.adnum = a.attnum)\n    LEFT JOIN pg_stats s ON s.attname = a.attname\n                          AND s.schemaname = _schema_name\n                          AND s.tablename = _table_name\n                          AND s.inherited = true\n    WHERE\n      a.attname NOT IN (SELECT column_name FROM _timescaledb_catalog.dimension d WHERE d.hypertable_id = _hypertable_row.id)\n      AND s.n_distinct is null\n      AND a.attidentity = '' AND (ad.adbin IS NULL OR pg_get_expr(adbin, adrelid) not like 'nextval%')\n    ORDER BY i.pos\n    LIMIT 1;\n\n    IF FOUND THEN\n        return json_build_object(\n            'columns', json_build_array(_segmentby),\n            'confidence', 5,\n            'message',  'Please make sure '|| _segmentby||' is not a unique column and appropriate for a segment by');\n    END IF;\n\n    --STEP 5 if column stats do not exist and no non-unique indexes, use unique indexes. Pick the column that comes first in any such indexes. Ties are broken arbitrarily.\n    with index_attr as (\n        SELECT\n        a.attnum, min(a.pos) as pos\n        FROM\n            (select indkey, indnkeyatts from pg_catalog.pg_index where indisunique and indrelid = relation) i\n        INNER JOIN LATERAL\n            (select * from unnest(i.indkey) with ordinality) a(attnum, pos) ON (TRUE)\n        WHERE a.pos <= i.indnkeyatts\n        GROUP BY 1\n    )\n    SELECT\n      a.attname INTO _segmentby\n    FROM\n      index_attr i\n    INNER JOIN\n      pg_attribute a on (a.attnum = i.attnum AND a.attrelid = relation)\n    LEFT JOIN\n      pg_catalog.pg_attrdef ad ON (ad.adrelid = relation AND ad.adnum = a.attnum)\n    LEFT JOIN pg_stats s ON s.attname = a.attname\n                          AND s.schemaname = _schema_name\n                          AND s.tablename = _table_name\n                          AND s.inherited = true\n    WHERE\n      a.attname NOT IN (SELECT column_name FROM _timescaledb_catalog.dimension d WHERE d.hypertable_id = _hypertable_row.id)\n      AND s.n_distinct is null\n      AND a.attidentity = '' AND (ad.adbin IS NULL OR pg_get_expr(adbin, adrelid) not like 'nextval%')\n    ORDER BY i.pos\n    LIMIT 1;\n\n    IF FOUND THEN\n            return json_build_object(\n            'columns', json_build_array(_segmentby),\n            'confidence', 5,\n            'message',  'Please make sure '|| _segmentby||' is not a unique column and appropriate for a segment by');\n    END IF;\n\n\n    --are there any indexed columns that are not dimemsions and are not serial/identity?\n    with index_attr as (\n        SELECT\n        a.attnum, min(a.pos) as pos\n        FROM\n            (select indkey, indnkeyatts from pg_catalog.pg_index where indisunique and indrelid = relation) i\n        INNER JOIN LATERAL\n            (select * from unnest(i.indkey) with ordinality) a(attnum, pos) ON (TRUE)\n        WHERE a.pos <= i.indnkeyatts\n        GROUP BY 1\n    )\n    SELECT\n      count(*) INTO STRICT _cnt\n    FROM\n      index_attr i\n    INNER JOIN\n      pg_attribute a on (a.attnum = i.attnum AND a.attrelid = relation)\n    LEFT JOIN\n      pg_catalog.pg_attrdef ad ON (ad.adrelid = relation AND ad.adnum = a.attnum)\n    WHERE\n      a.attname NOT IN (SELECT column_name FROM _timescaledb_catalog.dimension d WHERE d.hypertable_id = _hypertable_row.id)\n      AND a.attidentity = '' AND (ad.adbin IS NULL OR pg_get_expr(adbin, adrelid) not like 'nextval%');\n\n    IF _cnt > 0 THEN\n        --there are many potential candidates. We do not have enough information to choose one.\n        return json_build_object(\n            'columns', json_build_array(),\n            'confidence', 0,\n            'message',  'Several columns are potential segment by candidates and we do not have enough information to choose one. Please use the segment_by option to explicitly specify the segment_by column');\n    ELSE\n        --there are no potential candidates. There is a good chance no segment by is the correct choice.\n        return json_build_object(\n            'columns', json_build_array(),\n            'confidence', 5,\n            'message',  'You do not have any indexes on columns that can be used for segment_by and thus we are not using segment_by for converting to columnstore. Please make sure you are not missing any indexes');\n    END IF;\nEND\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283719508,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "4911a42512e922c203eaf80035549476",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680282",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "42e4fe5",
+    "nameHash" : "3bbb57b0",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

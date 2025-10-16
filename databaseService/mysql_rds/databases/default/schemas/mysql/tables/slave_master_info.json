@@ -1,0 +1,450 @@
+{
+  "id" : "6dd44b9d-ee55-4a0e-ad54-67096053e4e2",
+  "name" : "slave_master_info",
+  "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info",
+  "description" : "Master Information",
+  "version" : 0.1,
+  "updatedAt" : 1759925348208,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "Number_of_lines",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "description" : "Number of lines in the file.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Number_of_lines",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Master_log_name",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The name of the master binary log currently being read from the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Master_log_name",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Master_log_pos",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "The master log position of the last read event.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Master_log_pos",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Host",
+    "dataType" : "CHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "char(255)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Host",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "User_name",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The user name used to connect to the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.User_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "User_password",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The password used to connect to the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.User_password",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Port",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "description" : "The network port used to connect to the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Port",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Connect_retry",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "description" : "The period (in seconds) that the slave will wait before trying to reconnect to the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Connect_retry",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Enabled_ssl",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Indicates whether the server supports SSL connections.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Enabled_ssl",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_ca",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The file used for the Certificate Authority (CA) certificate.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_ca",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_capath",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The path to the Certificate Authority (CA) certificates.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_capath",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_cert",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The name of the SSL certificate file.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_cert",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_cipher",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The name of the cipher in use for the SSL connection.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_cipher",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_key",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The name of the SSL key file.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_key",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_verify_server_cert",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Whether to verify the server certificate.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_verify_server_cert",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Heartbeat",
+    "dataType" : "FLOAT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "float",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Heartbeat",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Bind",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "Displays which interface is employed when connecting to the MySQL server",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Bind",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ignored_server_ids",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The number of server IDs to be ignored, followed by the actual server IDs",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ignored_server_ids",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Uuid",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The master server uuid.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Uuid",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Retry_count",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "Number of reconnect attempts, to the master, before giving up.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Retry_count",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_crl",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The file used for the Certificate Revocation List (CRL)",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_crl",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Ssl_crlpath",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The path used for Certificate Revocation List (CRL) files",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Ssl_crlpath",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Enabled_auto_position",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Indicates whether GTIDs will be used to retrieve events from the master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Enabled_auto_position",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Channel_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "description" : "The channel on which the replica is connected to a source. Used in Multisource Replication",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Channel_name",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Tls_version",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "Tls version",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Tls_version",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Public_key_path",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The file containing public key of master server.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Public_key_path",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Get_public_key",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Preference to get public key from master.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Get_public_key",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Network_namespace",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "Network namespace used for communication with the master server.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Network_namespace",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Master_compression_algorithm",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "description" : "Compression algorithm supported for data transfer between source and replica.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Master_compression_algorithm",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Master_zstd_compression_level",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "description" : "Compression level associated with zstd compression algorithm.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Master_zstd_compression_level",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Tls_ciphersuites",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "Ciphersuites used for TLS 1.3 communication with the master server.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Tls_ciphersuites",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Source_connection_auto_failover",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Indicates whether the channel connection failover is enabled.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Source_connection_auto_failover",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "Gtid_only",
+    "dataType" : "TINYINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "tinyint",
+    "description" : "Indicates if this channel only uses GTIDs and does not persist positions.",
+    "fullyQualifiedName" : "mysql_rds.default.mysql.slave_master_info.Gtid_only",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "d25c6ba7-e2cf-4e45-b659-a7e09f25fa9b",
+    "type" : "databaseSchema",
+    "name" : "mysql",
+    "fullyQualifiedName" : "mysql_rds.default.mysql",
+    "displayName" : "mysql",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "2742390a489594ebcd52c7f5b01a2a3a",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675092",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e5f2f9dc",
+    "nameHash" : "cb989603",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

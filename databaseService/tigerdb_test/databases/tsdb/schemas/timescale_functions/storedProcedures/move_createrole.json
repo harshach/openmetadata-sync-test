@@ -1,0 +1,68 @@
+{
+  "id" : "cf488827-4f09-4480-9fa9-73f29be41def",
+  "name" : "move_createrole",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescale_functions.move_createrole",
+  "description" : "This function allows moving createrole privileges between existing createrole, and another user",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n  role_member RECORD;\nBEGIN\n  -- sanity checks\n  IF pg_catalog.current_setting('server_version_num')::integer < 160000 THEN\n    RAISE EXCEPTION 'this function should be called only on pg version 16 and higher, your version is %s', pg_catalog.version();\n  END IF;\n\n  IF pg_catalog.to_regrole(old_role::text) IS NULL\n  THEN\n    RAISE EXCEPTION 'old role % does not exist', old_role;\n  END IF;\n  IF pg_catalog.to_regrole(new_role::text) IS NULL\n  THEN\n    RAISE EXCEPTION 'new role % does not exist', new_role;\n  END IF;\n\n  IF (SELECT rolcreaterole FROM pg_catalog.pg_roles where rolname = old_role::text) IS FALSE\n  THEN\n    RAISE EXCEPTION 'role % does is not CREATEROLE', old_role;\n  END IF;\n  IF (SELECT rolcreaterole FROM pg_catalog.pg_roles where rolname = new_role::text) IS TRUE\n  THEN\n    RAISE EXCEPTION 'role % is already CREATEROLE', new_role;\n  END IF;\n  -- for each member role of the old role, move the members to the new role\n  -- so that new role will be able to administer roles created by the old role\n  FOR role_member IN\n    SELECT\n      roleid::regrole,\n      admin_option,\n      inherit_option,\n      set_option\n  FROM\n    pg_catalog.pg_auth_members\n  WHERE\n    member = old_role AND\n    roleid::regrole != old_role AND\n    roleid::regrole != new_role\n  LOOP\n      EXECUTE format(\n          'GRANT %I TO %I WITH %s, %s, %s',\n          role_member.roleid,\n          new_role,\n          CASE WHEN role_member.admin_option THEN 'ADMIN OPTION' ELSE 'ADMIN FALSE' END,\n          CASE WHEN role_member.inherit_option THEN 'INHERIT TRUE' ELSE 'INHERIT FALSE' END,\n          CASE WHEN role_member.set_option THEN 'SET TRUE' ELSE 'SET FALSE' END\n              );\n      EXECUTE format('REVOKE %I FROM %I', role_member.roleid, old_role\n              );\n    END LOOP;\n    -- without revoking new role from the old one, the roles created by the new role\n    -- will still contain (indirectly) the old one, and the old one (tsdbadmin) would\n    -- be non-grantable to them.\n    EXECUTE format('REVOKE %I FROM %I', new_role, old_role);\n\n    EXECUTE format('ALTER ROLE %I CREATEROLE', new_role);\n    EXECUTE format('ALTER ROLE %I NOCREATEROLE', old_role);\n    -- make sure new role can transfer its CREATEROLE, but old role not.\n    EXECUTE format('GRANT EXECUTE ON FUNCTION timescale_functions.move_createrole TO %I', new_role);\n    EXECUTE format('REVOKE EXECUTE ON FUNCTION timescale_functions.move_createrole FROM %I', old_role);\n    EXECUTE format('REVOKE EXECUTE ON FUNCTION timescale_functions.grant_tsdbadmin_to_role FROM %I', old_role);\n    EXECUTE format('GRANT EXECUTE ON FUNCTION timescale_functions.grant_tsdbadmin_to_role TO %I', new_role);\n    EXECUTE format('REVOKE EXECUTE ON FUNCTION timescale_functions.revoke_tsdbadmin_from_role FROM %I', old_role);\n    EXECUTE format('GRANT EXECUTE ON FUNCTION timescale_functions.revoke_tsdbadmin_from_role TO %I', new_role);\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283852646,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ab3bc55f-7cc3-43e3-ba90-f824c736ad70",
+    "type" : "databaseSchema",
+    "name" : "timescale_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescale_functions",
+    "description" : "This schema contains helper functions for Timescale Cloud",
+    "displayName" : "timescale_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "dfdf5877f287c61586e7780c2a1c5be3",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681100",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a3717454",
+    "nameHash" : "bd9a80a0",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

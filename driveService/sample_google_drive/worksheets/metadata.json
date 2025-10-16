@@ -1,0 +1,5 @@
+{
+  "contents" : [ "Operational_KPIs.json", "Regional_Performance.json", "Operations_Budget.json", "Sales_Pipeline.json", "Social_Media_Metrics.json", "Capital_Expenditures.json", "Campaign_Overview.json", "Marketing_Budget.json", "Revenue_Projections.json", "IT_Department.json", "Summary.json", "Salaries.json", "Feature_Roadmap.json", "Active_Employees.json", "Customer_Segments.json", "Revenue_KPIs.json", "Sprint_Planning.json", "Department_Summary.json", "HR_Budget.json" ],
+  "count" : 19,
+  "directory" : "worksheets"
+}

@@ -1,0 +1,199 @@
+{
+  "id" : "406e4ce1-37f4-4766-87b7-732eba73a43d",
+  "name" : "PLUGINS",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS",
+  "version" : 0.1,
+  "updatedAt" : 1759925335650,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "PLUGIN_NAME",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_NAME",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_VERSION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 20,
+    "dataTypeDisplay" : "varchar(20)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_VERSION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_STATUS",
+    "dataType" : "VARCHAR",
+    "dataLength" : 10,
+    "dataTypeDisplay" : "varchar(10)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_STATUS",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 80,
+    "dataTypeDisplay" : "varchar(80)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_TYPE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_TYPE_VERSION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 20,
+    "dataTypeDisplay" : "varchar(20)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_TYPE_VERSION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_LIBRARY",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_LIBRARY",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_LIBRARY_VERSION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 20,
+    "dataTypeDisplay" : "varchar(20)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_LIBRARY_VERSION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_AUTHOR",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_AUTHOR",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_DESCRIPTION",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "longtext",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_DESCRIPTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PLUGIN_LICENSE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 80,
+    "dataTypeDisplay" : "varchar(80)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.PLUGIN_LICENSE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LOAD_OPTION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS.LOAD_OPTION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE TEMPORARY TABLE `PLUGINS` (\n  `PLUGIN_NAME` varchar(64) NOT NULL DEFAULT '',\n  `PLUGIN_VERSION` varchar(20) NOT NULL DEFAULT '',\n  `PLUGIN_STATUS` varchar(10) NOT NULL DEFAULT '',\n  `PLUGIN_TYPE` varchar(80) NOT NULL DEFAULT '',\n  `PLUGIN_TYPE_VERSION` varchar(20) NOT NULL DEFAULT '',\n  `PLUGIN_LIBRARY` varchar(64) DEFAULT NULL,\n  `PLUGIN_LIBRARY_VERSION` varchar(20) DEFAULT NULL,\n  `PLUGIN_AUTHOR` varchar(64) DEFAULT NULL,\n  `PLUGIN_DESCRIPTION` longtext,\n  `PLUGIN_LICENSE` varchar(80) DEFAULT NULL,\n  `LOAD_OPTION` varchar(64) NOT NULL DEFAULT ''\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "ae599dbc3a19904d299d6b92c3663dc5",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673048",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "ca9e50cf",
+    "nameHash" : "e720380",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

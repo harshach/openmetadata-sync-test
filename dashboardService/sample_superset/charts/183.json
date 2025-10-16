@@ -1,0 +1,73 @@
+{
+  "id" : "353813a5-023f-4cf4-a48c-77dd21093a39",
+  "name" : "183",
+  "displayName" : "Average and Sum Trends",
+  "fullyQualifiedName" : "sample_superset.183",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730891,
+  "updatedBy" : "admin",
+  "chartType" : "Line",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20183%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "1df24046-ce3b-45ca-b59d-98a1006d8686",
+    "type" : "dashboard",
+    "name" : "8",
+    "fullyQualifiedName" : "sample_superset.8",
+    "description" : "",
+    "displayName" : "Orders dashboard",
+    "deleted" : false
+  }, {
+    "id" : "21e50756-ed27-47f3-95a2-c152ef186e8c",
+    "type" : "dashboard",
+    "name" : "51",
+    "fullyQualifiedName" : "sample_superset.51",
+    "description" : "",
+    "displayName" : "Video Game Sales",
+    "deleted" : false
+  }, {
+    "id" : "a498bfc3-175c-4e28-afe3-96b79c6d6189",
+    "type" : "dashboard",
+    "name" : "11",
+    "fullyQualifiedName" : "sample_superset.11",
+    "description" : "",
+    "displayName" : "FCC New Coder Survey 2018",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681466",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "91440ff6",
+    "nameHash" : "beec",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

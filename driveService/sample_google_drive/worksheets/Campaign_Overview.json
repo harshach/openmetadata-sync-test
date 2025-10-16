@@ -1,0 +1,138 @@
+{
+  "id" : "543e7724-b671-4f30-9a15-8884618cd039",
+  "name" : "Campaign_Overview",
+  "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview",
+  "displayName" : "Campaign Overview",
+  "description" : "Overview of all marketing campaigns",
+  "spreadsheet" : {
+    "id" : "d413d33b-0020-4f1b-91ae-b407441ee711",
+    "type" : "spreadsheet",
+    "name" : "campaign_performance_tracker",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker",
+    "description" : "Real-time tracking of marketing campaign metrics and ROI",
+    "displayName" : "Campaign Performance Tracker",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "campaign_id",
+    "displayName" : "Campaign ID",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Unique campaign identifier",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.campaign_id",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "campaign_name",
+    "displayName" : "Campaign Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Name of the marketing campaign",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.campaign_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "start_date",
+    "displayName" : "Start Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "description" : "Campaign start date",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.start_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "end_date",
+    "displayName" : "End Date",
+    "dataType" : "DATE",
+    "dataTypeDisplay" : "date",
+    "description" : "Campaign end date",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.end_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "budget",
+    "displayName" : "Budget",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "description" : "Total campaign budget",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.budget",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "impressions",
+    "displayName" : "Impressions",
+    "dataType" : "BIGINT",
+    "dataTypeDisplay" : "bigint",
+    "description" : "Total impressions",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.impressions",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "clicks",
+    "displayName" : "Clicks",
+    "dataType" : "BIGINT",
+    "dataTypeDisplay" : "bigint",
+    "description" : "Total clicks",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.clicks",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "conversions",
+    "displayName" : "Conversions",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "description" : "Total conversions",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.conversions",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "roi",
+    "displayName" : "ROI",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "description" : "Return on investment percentage",
+    "fullyQualifiedName" : "sample_google_drive.campaign_performance_tracker.Campaign_Overview.roi",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721687,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "85cdb43a",
+    "nameHash" : "381bf3c8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "contents" : [ "openmetadata-table-6.json", "openmetadata-table-7.json", "openmetadata-table-2.json", "openmetadata-table-0.json", "openmetadata-table-4.json", "openmetadata-table-8.json", "openmetadata-table-5.json", "openmetadata-table-3.json", "openmetadata-table-1.json", "openmetadata-table-9.json" ],
+  "count" : 10,
+  "directory" : "tables"
+}

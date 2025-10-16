@@ -1,0 +1,67 @@
+{
+  "id" : "898777f2-a35e-4a68-b0c2-454e4528cca0",
+  "name" : "hypertable_index_size",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.hypertable_index_size",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n        ht_index_name       NAME;\n        ht_schema_name      NAME;\n        ht_name      NAME;\n        ht_id INTEGER;\n        index_bytes BIGINT;\nBEGIN\n   SELECT c.relname, cl.relname, nsp.nspname\n   INTO ht_index_name, ht_name, ht_schema_name\n   FROM pg_class c, pg_index cind, pg_class cl,\n        pg_namespace nsp, _timescaledb_catalog.hypertable ht\n   WHERE c.oid = cind.indexrelid AND cind.indrelid = cl.oid\n         AND cl.relnamespace = nsp.oid AND c.oid = index_name\n\t\t AND ht.schema_name = nsp.nspname ANd ht.table_name = cl.relname;\n\n   IF ht_index_name IS NULL THEN\n       RETURN NULL;\n   END IF;\n\n   -- get the local size or size of access node indexes\n   SELECT il.total_bytes\n   INTO index_bytes\n   FROM _timescaledb_functions.indexes_local_size(ht_schema_name, ht_index_name) il;\n\n   IF index_bytes IS NULL THEN\n       index_bytes = 0;\n   END IF;\n\n   RETURN index_bytes;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283801398,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "325e096a836877c931ae47600acd21d7",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680284",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "be82974d",
+    "nameHash" : "dc4656cb",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

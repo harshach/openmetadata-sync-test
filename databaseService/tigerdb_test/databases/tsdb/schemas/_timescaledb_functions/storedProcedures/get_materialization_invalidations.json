@@ -1,0 +1,104 @@
+{
+  "id" : "d75d7cb7-c660-4d0e-b87a-9b31109a75da",
+  "name" : "get_materialization_invalidations",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.get_materialization_invalidations",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, restriction);\nBEGIN\n    -- Compute the multirange for the invalidations inside the\n    -- restriction passed down to the function and return the ranges.\n    RETURN QUERY\n    WITH\n      ranges AS (\n          SELECT materialization_id,\n                 range_agg(_timescaledb_functions.make_multirange_from_internal_time(\n\t\t\tnull::tstzrange,\n\t\t\tlowest_modified_value,\n                        greatest_modified_value)) AS invals\n            FROM _timescaledb_functions.get_raw_materialization_ranges('timestamptz'::regtype)\n          GROUP BY materialization_id\n      )\n    SELECT range_agg(invals * multirange(aligned))\n      FROM ranges\n     WHERE invals && aligned\n       AND materialization_id = info.materialization_id;\nEND\n"
+  },
+  "version" : 0.4,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759285574266,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, restriction);\nBEGIN\n    -- Compute the multirange for the invalidations inside the\n    -- restriction passed down to the function and return the ranges.\n    RETURN QUERY\n    WITH\n      ranges AS (\n          SELECT materialization_id,\n                 range_agg(_timescaledb_functions.make_multirange_from_internal_time(\n\t\t\tnull::tsrange,\n\t\t\tlowest_modified_value,\n                        greatest_modified_value)) AS invals\n            FROM _timescaledb_functions.get_raw_materialization_ranges('timestamp'::regtype)\n          GROUP BY materialization_id\n      )\n    SELECT range_agg(invals * multirange(aligned))\n      FROM ranges\n     WHERE invals && aligned\n       AND materialization_id = info.materialization_id;\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, restriction);\nBEGIN\n    -- Compute the multirange for the invalidations inside the\n    -- restriction passed down to the function and return the ranges.\n    RETURN QUERY\n    WITH\n      ranges AS (\n          SELECT materialization_id,\n                 range_agg(_timescaledb_functions.make_multirange_from_internal_time(\n\t\t\tnull::tstzrange,\n\t\t\tlowest_modified_value,\n                        greatest_modified_value)) AS invals\n            FROM _timescaledb_functions.get_raw_materialization_ranges('timestamptz'::regtype)\n          GROUP BY materialization_id\n      )\n    SELECT range_agg(invals * multirange(aligned))\n      FROM ranges\n     WHERE invals && aligned\n       AND materialization_id = info.materialization_id;\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "4a4b64a1df99cb03d7f602620be023a7",
+      "newValue" : "c2c69756959cb0858c01777684f66ca5"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, restriction);\nBEGIN\n    -- Compute the multirange for the invalidations inside the\n    -- restriction passed down to the function and return the ranges.\n    RETURN QUERY\n    WITH\n      ranges AS (\n          SELECT materialization_id,\n                 range_agg(_timescaledb_functions.make_multirange_from_internal_time(\n\t\t\tnull::tsrange,\n\t\t\tlowest_modified_value,\n                        greatest_modified_value)) AS invals\n            FROM _timescaledb_functions.get_raw_materialization_ranges('timestamp'::regtype)\n          GROUP BY materialization_id\n      )\n    SELECT range_agg(invals * multirange(aligned))\n      FROM ranges\n     WHERE invals && aligned\n       AND materialization_id = info.materialization_id;\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n    info RECORD := _timescaledb_functions.get_materialization_info(continuous_aggregate);\n    aligned TSTZRANGE := _timescaledb_functions.align_to_bucket(info.bucket_width, restriction);\nBEGIN\n    -- Compute the multirange for the invalidations inside the\n    -- restriction passed down to the function and return the ranges.\n    RETURN QUERY\n    WITH\n      ranges AS (\n          SELECT materialization_id,\n                 range_agg(_timescaledb_functions.make_multirange_from_internal_time(\n\t\t\tnull::tstzrange,\n\t\t\tlowest_modified_value,\n                        greatest_modified_value)) AS invals\n            FROM _timescaledb_functions.get_raw_materialization_ranges('timestamptz'::regtype)\n          GROUP BY materialization_id\n      )\n    SELECT range_agg(invals * multirange(aligned))\n      FROM ranges\n     WHERE invals && aligned\n       AND materialization_id = info.materialization_id;\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "4a4b64a1df99cb03d7f602620be023a7",
+      "newValue" : "c2c69756959cb0858c01777684f66ca5"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "c2c69756959cb0858c01777684f66ca5",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681103",
+    "lastSyncedVersion" : 0.4,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "49dc1aa3",
+    "nameHash" : "680d064a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

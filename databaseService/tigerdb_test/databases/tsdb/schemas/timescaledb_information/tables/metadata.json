@@ -1,0 +1,5 @@
+{
+  "contents" : [ "chunk_compression_settings.json", "job_errors.json", "chunk_columnstore_settings.json", "continuous_aggregates.json", "chunks.json", "job_stats.json", "hypertable_compression_settings.json", "hypertable_columnstore_settings.json", "jobs.json", "hypertables.json", "dimensions.json", "compression_settings.json", "job_history.json" ],
+  "count" : 13,
+  "directory" : "tables"
+}

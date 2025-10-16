@@ -1,0 +1,242 @@
+{
+  "id" : "941a1b0c-c95b-4043-bfcc-a6d1e522c58f",
+  "name" : "binary_log_transaction_compression_stats",
+  "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats",
+  "version" : 0.1,
+  "updatedAt" : 1759925350616,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "LOG_TYPE",
+    "dataType" : "ENUM",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "enum(6)",
+    "description" : "The log type to which the transactions were written.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.LOG_TYPE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMPRESSION_TYPE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 64,
+    "dataTypeDisplay" : "varchar(64)",
+    "description" : "The transaction compression algorithm used.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.COMPRESSION_TYPE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "TRANSACTION_COUNTER",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "Number of transactions written to the log",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.TRANSACTION_COUNTER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMPRESSED_BYTES_COUNTER",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "The total number of bytes compressed.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.COMPRESSED_BYTES_COUNTER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "UNCOMPRESSED_BYTES_COUNTER",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "The total number of bytes uncompressed.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.UNCOMPRESSED_BYTES_COUNTER",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "COMPRESSION_PERCENTAGE",
+    "dataType" : "SMALLINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "smallint",
+    "description" : "The compression ratio as a percentage.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.COMPRESSION_PERCENTAGE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FIRST_TRANSACTION_ID",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The first transaction written.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.FIRST_TRANSACTION_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FIRST_TRANSACTION_COMPRESSED_BYTES",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "First transaction written compressed bytes.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.FIRST_TRANSACTION_COMPRESSED_BYTES",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FIRST_TRANSACTION_UNCOMPRESSED_BYTES",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "First transaction written uncompressed bytes.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.FIRST_TRANSACTION_UNCOMPRESSED_BYTES",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "FIRST_TRANSACTION_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "description" : "When the first transaction was written.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.FIRST_TRANSACTION_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_TRANSACTION_ID",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "description" : "The last transaction written.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.LAST_TRANSACTION_ID",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_TRANSACTION_COMPRESSED_BYTES",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "Last transaction written compressed bytes.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.LAST_TRANSACTION_COMPRESSED_BYTES",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_TRANSACTION_UNCOMPRESSED_BYTES",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "description" : "Last transaction written uncompressed bytes.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.LAST_TRANSACTION_UNCOMPRESSED_BYTES",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "LAST_TRANSACTION_TIMESTAMP",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "description" : "When the last transaction was written.",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema.binary_log_transaction_compression_stats.LAST_TRANSACTION_TIMESTAMP",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "be72198b-dffd-41b4-b9e3-387b5f67c128",
+    "type" : "databaseSchema",
+    "name" : "performance_schema",
+    "fullyQualifiedName" : "mysql_rds.default.performance_schema",
+    "displayName" : "performance_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "2da9c92acfb25b693019cbfa0d6c6127",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595676098",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "847e8ab2",
+    "nameHash" : "48b34ec",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

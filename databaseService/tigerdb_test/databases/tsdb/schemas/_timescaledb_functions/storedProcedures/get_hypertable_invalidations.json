@@ -1,0 +1,104 @@
+{
+  "id" : "7b89bf07-495d-4f64-b357-88a31a73cb89",
+  "name" : "get_hypertable_invalidations",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.get_hypertable_invalidations",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n   l_hypertable_id INTEGER := _timescaledb_functions.get_hypertable_id(hypertable, 'timestamp'::regtype);\nBEGIN\n   RETURN QUERY (\n      WITH\n         -- Collect ranges from the invalidation log and convert them\n         -- to correct type.\n         timestamps AS MATERIALIZED (\n            SELECT _timescaledb_functions.to_timestamp_without_timezone(lowest_modified_value) AS start,\n                   _timescaledb_functions.to_timestamp_without_timezone(greatest_modified_value) AS finish\n              FROM _timescaledb_catalog.continuous_aggs_hypertable_invalidation_log\n             WHERE hypertable_id = l_hypertable_id\n         ),\n         -- Compute bucket-aligned ranges from the ranges above. Since\n         -- a range can end at the end of a bucket and this range\n         -- should not include the next bucket, we need to subtract\n         -- one microsecond before computing the bucket and then add\n         -- the width again.\n         ranges AS MATERIALIZED (\n           SELECT width,\n                  tsrange(public.time_bucket(width, start),\n                          public.time_bucket(width, finish - '1 microsecond'::interval) + width) AS bucket\n             FROM timestamps CROSS JOIN UNNEST(bucket_widths) w(width)\n         )\n      SELECT width, pg_current_snapshot()::text, range_agg(bucket)\n        FROM ranges GROUP BY width\n   );\nEND\n"
+  },
+  "version" : 0.4,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759285574208,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "changeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n   l_hypertable_id INTEGER := _timescaledb_functions.get_hypertable_id(hypertable, 'timestamptz'::regtype);\nBEGIN\n   RETURN QUERY (\n      WITH\n         -- Collect ranges from the invalidation log and convert them\n         -- to correct type.\n         timestamps AS MATERIALIZED (\n            SELECT _timescaledb_functions.to_timestamp(lowest_modified_value) AS start,\n                   _timescaledb_functions.to_timestamp(greatest_modified_value) AS finish\n              FROM _timescaledb_catalog.continuous_aggs_hypertable_invalidation_log\n             WHERE hypertable_id = l_hypertable_id\n         ),\n         -- Since a range can end at the end of a bucket and this\n         -- range should not include the next bucket, we need to\n         -- subtract one microsecond before computing the bucket and\n         -- then add the width again.\n         ranges AS MATERIALIZED (\n           SELECT width,\n                  tstzrange(public.time_bucket(width, start),\n                            public.time_bucket(width, finish - '1 microsecond'::interval) + width) AS bucket\n             FROM timestamps CROSS JOIN UNNEST(bucket_widths) w(width)\n         )\n      SELECT width, pg_current_snapshot()::text, range_agg(bucket) ranges\n        FROM ranges GROUP BY width\n   );\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n   l_hypertable_id INTEGER := _timescaledb_functions.get_hypertable_id(hypertable, 'timestamp'::regtype);\nBEGIN\n   RETURN QUERY (\n      WITH\n         -- Collect ranges from the invalidation log and convert them\n         -- to correct type.\n         timestamps AS MATERIALIZED (\n            SELECT _timescaledb_functions.to_timestamp_without_timezone(lowest_modified_value) AS start,\n                   _timescaledb_functions.to_timestamp_without_timezone(greatest_modified_value) AS finish\n              FROM _timescaledb_catalog.continuous_aggs_hypertable_invalidation_log\n             WHERE hypertable_id = l_hypertable_id\n         ),\n         -- Compute bucket-aligned ranges from the ranges above. Since\n         -- a range can end at the end of a bucket and this range\n         -- should not include the next bucket, we need to subtract\n         -- one microsecond before computing the bucket and then add\n         -- the width again.\n         ranges AS MATERIALIZED (\n           SELECT width,\n                  tsrange(public.time_bucket(width, start),\n                          public.time_bucket(width, finish - '1 microsecond'::interval) + width) AS bucket\n             FROM timestamps CROSS JOIN UNNEST(bucket_widths) w(width)\n         )\n      SELECT width, pg_current_snapshot()::text, range_agg(bucket)\n        FROM ranges GROUP BY width\n   );\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "d449c113fae7d2ebc696e0a0355ab41a",
+      "newValue" : "15dcbeddfaeb7214290912aea5f92567"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "incrementalChangeDescription" : {
+    "fieldsAdded" : [ ],
+    "fieldsUpdated" : [ {
+      "name" : "storedProcedureCode",
+      "oldValue" : {
+        "code" : "\nDECLARE\n   l_hypertable_id INTEGER := _timescaledb_functions.get_hypertable_id(hypertable, 'timestamptz'::regtype);\nBEGIN\n   RETURN QUERY (\n      WITH\n         -- Collect ranges from the invalidation log and convert them\n         -- to correct type.\n         timestamps AS MATERIALIZED (\n            SELECT _timescaledb_functions.to_timestamp(lowest_modified_value) AS start,\n                   _timescaledb_functions.to_timestamp(greatest_modified_value) AS finish\n              FROM _timescaledb_catalog.continuous_aggs_hypertable_invalidation_log\n             WHERE hypertable_id = l_hypertable_id\n         ),\n         -- Since a range can end at the end of a bucket and this\n         -- range should not include the next bucket, we need to\n         -- subtract one microsecond before computing the bucket and\n         -- then add the width again.\n         ranges AS MATERIALIZED (\n           SELECT width,\n                  tstzrange(public.time_bucket(width, start),\n                            public.time_bucket(width, finish - '1 microsecond'::interval) + width) AS bucket\n             FROM timestamps CROSS JOIN UNNEST(bucket_widths) w(width)\n         )\n      SELECT width, pg_current_snapshot()::text, range_agg(bucket) ranges\n        FROM ranges GROUP BY width\n   );\nEND\n"
+      },
+      "newValue" : {
+        "code" : "\nDECLARE\n   l_hypertable_id INTEGER := _timescaledb_functions.get_hypertable_id(hypertable, 'timestamp'::regtype);\nBEGIN\n   RETURN QUERY (\n      WITH\n         -- Collect ranges from the invalidation log and convert them\n         -- to correct type.\n         timestamps AS MATERIALIZED (\n            SELECT _timescaledb_functions.to_timestamp_without_timezone(lowest_modified_value) AS start,\n                   _timescaledb_functions.to_timestamp_without_timezone(greatest_modified_value) AS finish\n              FROM _timescaledb_catalog.continuous_aggs_hypertable_invalidation_log\n             WHERE hypertable_id = l_hypertable_id\n         ),\n         -- Compute bucket-aligned ranges from the ranges above. Since\n         -- a range can end at the end of a bucket and this range\n         -- should not include the next bucket, we need to subtract\n         -- one microsecond before computing the bucket and then add\n         -- the width again.\n         ranges AS MATERIALIZED (\n           SELECT width,\n                  tsrange(public.time_bucket(width, start),\n                          public.time_bucket(width, finish - '1 microsecond'::interval) + width) AS bucket\n             FROM timestamps CROSS JOIN UNNEST(bucket_widths) w(width)\n         )\n      SELECT width, pg_current_snapshot()::text, range_agg(bucket)\n        FROM ranges GROUP BY width\n   );\nEND\n"
+      }
+    }, {
+      "name" : "sourceHash",
+      "oldValue" : "d449c113fae7d2ebc696e0a0355ab41a",
+      "newValue" : "15dcbeddfaeb7214290912aea5f92567"
+    } ],
+    "fieldsDeleted" : [ ],
+    "previousVersion" : 0.3,
+    "changeSummary" : { }
+  },
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "15dcbeddfaeb7214290912aea5f92567",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680279",
+    "lastSyncedVersion" : 0.4,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8dc9ef30",
+    "nameHash" : "9dfa1101",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

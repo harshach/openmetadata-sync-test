@@ -1,0 +1,57 @@
+{
+  "id" : "151564aa-bc1c-4a74-a9a3-2e3a7f997280",
+  "name" : "architecture_diagram.vsdx",
+  "fullyQualifiedName" : "sample_google_drive.\"architecture_diagram.vsdx\"",
+  "displayName" : "System Architecture Diagram",
+  "description" : "Technical architecture overview in Visio format",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Document",
+  "mimeType" : "application/vnd.ms-visio.drawing",
+  "fileExtension" : "vsdx",
+  "path" : "/IT/architecture_diagram.vsdx",
+  "size" : 3670016,
+  "checksum" : "1ff1de774005f8da13f42943881c655f",
+  "webViewLink" : "https://drive.google.com/file/d/1ARC890123456/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1ARC890123456",
+  "isShared" : false,
+  "fileVersion" : "11",
+  "sourceUrl" : "https://drive.google.com/file/d/1ARC890123456/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720895,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681956",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "fa49ce0e",
+    "nameHash" : "8b7eb3b8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

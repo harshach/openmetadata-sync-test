@@ -1,0 +1,33 @@
+{
+  "id" : "167752d4-c82b-43bb-a24e-e59995d656f0",
+  "name" : "KnowledgeCenter",
+  "fullyQualifiedName" : "KnowledgeCenter",
+  "description" : "Category describing the knowledge center articles or quickLinks. E.g., How-To-Guide, Quick-Link etc.",
+  "version" : 0.1,
+  "termCount" : 3,
+  "updatedAt" : 1759295527608,
+  "updatedBy" : "admin",
+  "usageCount" : 0,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : false,
+  "domains" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682059",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b6681ff5",
+    "nameHash" : "9daf0253",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

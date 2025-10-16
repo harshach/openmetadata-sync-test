@@ -1,0 +1,97 @@
+{
+  "id" : "72342869-d3f1-4e11-b9bc-b790ea7d6d0a",
+  "name" : "Marketing_Budget",
+  "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget",
+  "displayName" : "Marketing Department Budget",
+  "description" : "Marketing initiatives and campaign budgets",
+  "spreadsheet" : {
+    "id" : "afbbba96-701a-4096-900a-f05d2d0888ed",
+    "type" : "spreadsheet",
+    "name" : "annual_budget_2024",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024",
+    "description" : "Company-wide annual budget spreadsheet with department breakdowns",
+    "displayName" : "Annual Budget 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "campaign_name",
+    "displayName" : "Campaign Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget.campaign_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "channel",
+    "displayName" : "Marketing Channel",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget.channel",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "budget_allocated",
+    "displayName" : "Budget Allocated",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget.budget_allocated",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "spent_to_date",
+    "displayName" : "Spent to Date",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget.spent_to_date",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "roi_percentage",
+    "displayName" : "ROI %",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Marketing_Budget.roi_percentage",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721789,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "20b4c5d6",
+    "nameHash" : "77117bbe",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

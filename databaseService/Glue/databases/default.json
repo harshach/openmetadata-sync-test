@@ -1,0 +1,71 @@
+{
+  "id" : "f6852b10-c39f-429f-82e1-34707af2ad3b",
+  "name" : "default",
+  "fullyQualifiedName" : "Glue.default",
+  "description" : "This **mock** database contains tables related to the Glue service",
+  "dataProducts" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913727712,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "e63fea56-5caa-49d1-bbea-bcc0dcb1a057",
+    "type" : "databaseService",
+    "name" : "Glue",
+    "fullyQualifiedName" : "Glue",
+    "displayName" : "Glue",
+    "deleted" : false
+  },
+  "serviceType" : "Glue",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "databaseSchemas" : [ {
+    "id" : "e6deb520-a7c2-4d19-872b-da965298a2f3",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "Glue.default.information_schema",
+    "description" : "This **mock** database contains tables related to the Glue service",
+    "displayName" : "information_schema",
+    "deleted" : false
+  } ],
+  "default" : false,
+  "deleted" : false,
+  "sourceUrl" : "https://www.glue.com/default",
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670564",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "591a7905",
+    "nameHash" : "5c13d641",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

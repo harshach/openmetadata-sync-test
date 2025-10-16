@@ -1,0 +1,94 @@
+{
+  "id" : "a22e0a16-ab3e-47f0-8b60-7d4014981fd3",
+  "name" : "createUser",
+  "displayName" : "Create a user",
+  "fullyQualifiedName" : "ometa_api_service.users.createUser",
+  "description" : "Create a new user",
+  "version" : 0.1,
+  "updatedAt" : 1758913748785,
+  "updatedBy" : "admin",
+  "endpointURL" : "https://docs.open-metadata.org/api/v1/users",
+  "requestMethod" : "POST",
+  "requestSchema" : {
+    "schemaType" : "JSON",
+    "schemaFields" : [ {
+      "name" : "email",
+      "dataType" : "STRING",
+      "description" : "email of new user",
+      "fullyQualifiedName" : "ometa_api_service.users.createUser.requestSchema.email",
+      "tags" : [ ]
+    }, {
+      "name" : "name",
+      "dataType" : "STRING",
+      "description" : "name of new user",
+      "fullyQualifiedName" : "ometa_api_service.users.createUser.requestSchema.name",
+      "tags" : [ ]
+    } ]
+  },
+  "responseSchema" : {
+    "schemaType" : "JSON",
+    "schemaFields" : [ {
+      "name" : "id",
+      "dataType" : "STRING",
+      "description" : "ID of user",
+      "fullyQualifiedName" : "ometa_api_service.users.createUser.responseSchema.id",
+      "tags" : [ ]
+    }, {
+      "name" : "name",
+      "dataType" : "STRING",
+      "description" : "name of user",
+      "fullyQualifiedName" : "ometa_api_service.users.createUser.responseSchema.name",
+      "tags" : [ ]
+    }, {
+      "name" : "email",
+      "dataType" : "STRING",
+      "description" : "email id of user",
+      "fullyQualifiedName" : "ometa_api_service.users.createUser.responseSchema.email",
+      "tags" : [ ]
+    } ]
+  },
+  "apiCollection" : {
+    "id" : "99191061-098a-4bf3-8fba-225fae072dc7",
+    "type" : "apiCollection",
+    "name" : "users",
+    "fullyQualifiedName" : "ometa_api_service.users",
+    "displayName" : "users",
+    "deleted" : false
+  },
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "1d1b56e2-f079-4d1f-bcea-25496fd6d8ea",
+    "type" : "apiService",
+    "name" : "ometa_api_service",
+    "fullyQualifiedName" : "ometa_api_service",
+    "displayName" : "ometa_api_service",
+    "deleted" : false
+  },
+  "serviceType" : "Rest",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681918",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "e2b44f06",
+    "nameHash" : "519d22e7",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

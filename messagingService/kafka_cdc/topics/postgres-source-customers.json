@@ -1,0 +1,127 @@
+{
+  "id" : "5598aa81-5d37-4140-97cc-a806380bbe76",
+  "name" : "postgres-source-customers",
+  "fullyQualifiedName" : "kafka_cdc.postgres-source-customers",
+  "version" : 0.1,
+  "updatedAt" : 1759881337682,
+  "updatedBy" : "ingestion-bot",
+  "service" : {
+    "id" : "b7befedd-45ad-4387-be0f-a9609ef110c1",
+    "type" : "messagingService",
+    "name" : "kafka_cdc",
+    "fullyQualifiedName" : "kafka_cdc",
+    "displayName" : "kafka_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "Kafka",
+  "messageSchema" : {
+    "schemaText" : "{\"type\":\"record\",\"name\":\"customers\",\"fields\":[{\"name\":\"id\",\"type\":\"int\"},{\"name\":\"first_name\",\"type\":[\"null\",\"string\"],\"default\":null},{\"name\":\"last_name\",\"type\":[\"null\",\"string\"],\"default\":null},{\"name\":\"email\",\"type\":[\"null\",\"string\"],\"default\":null},{\"name\":\"created_at\",\"type\":[\"null\",{\"type\":\"long\",\"connect.version\":1,\"connect.name\":\"org.apache.kafka.connect.data.Timestamp\",\"logicalType\":\"timestamp-millis\"}],\"default\":null},{\"name\":\"updated_at\",\"type\":[\"null\",{\"type\":\"long\",\"connect.version\":1,\"connect.name\":\"org.apache.kafka.connect.data.Timestamp\",\"logicalType\":\"timestamp-millis\"}],\"default\":null}],\"connect.name\":\"customers\"}",
+    "schemaType" : "Avro",
+    "schemaFields" : [ {
+      "name" : "customers",
+      "dataType" : "RECORD",
+      "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "id",
+        "dataType" : "INT",
+        "dataTypeDisplay" : "int",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.id",
+        "tags" : [ ]
+      }, {
+        "name" : "first_name",
+        "dataType" : "UNION",
+        "dataTypeDisplay" : "UNION<null,string>",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.first_name",
+        "tags" : [ ]
+      }, {
+        "name" : "last_name",
+        "dataType" : "UNION",
+        "dataTypeDisplay" : "UNION<null,string>",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.last_name",
+        "tags" : [ ]
+      }, {
+        "name" : "email",
+        "dataType" : "UNION",
+        "dataTypeDisplay" : "UNION<null,string>",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.email",
+        "tags" : [ ]
+      }, {
+        "name" : "created_at",
+        "dataType" : "UNION",
+        "dataTypeDisplay" : "UNION<null,long>",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.created_at",
+        "tags" : [ ]
+      }, {
+        "name" : "updated_at",
+        "dataType" : "UNION",
+        "dataTypeDisplay" : "UNION<null,long>",
+        "fullyQualifiedName" : "kafka_cdc.postgres-source-customers.customers.updated_at",
+        "tags" : [ ]
+      } ]
+    } ]
+  },
+  "partitions" : 1,
+  "cleanupPolicies" : [ "delete" ],
+  "retentionTime" : 6.048E8,
+  "replicationFactor" : 1,
+  "maximumMessageSize" : 1048588,
+  "minimumInSyncReplicas" : 1,
+  "retentionSize" : -1.0,
+  "topicConfig" : {
+    "flush.ms" : "9223372036854775807",
+    "segment.ms" : "604800000",
+    "preallocate" : "false",
+    "retention.ms" : "604800000",
+    "segment.bytes" : "1073741824",
+    "cleanup.policy" : "delete",
+    "flush.messages" : "9223372036854775807",
+    "retention.bytes" : "-1",
+    "compression.type" : "producer",
+    "max.message.bytes" : "1048588",
+    "segment.jitter.ms" : "0",
+    "delete.retention.ms" : "86400000",
+    "min.insync.replicas" : "1",
+    "segment.index.bytes" : "10485760",
+    "file.delete.delay.ms" : "60000",
+    "index.interval.bytes" : "4096",
+    "max.compaction.lag.ms" : "9223372036854775807",
+    "min.compaction.lag.ms" : "0",
+    "message.format.version" : "3.0-IV1",
+    "message.timestamp.type" : "CreateTime",
+    "min.cleanable.dirty.ratio" : "0.5",
+    "message.downconversion.enable" : "true",
+    "unclean.leader.election.enable" : "false",
+    "message.timestamp.difference.max.ms" : "9223372036854775807",
+    "leader.replication.throttled.replicas" : "",
+    "follower.replication.throttled.replicas" : ""
+  },
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "4eb8dca15683c5368abb4e38b54cdd9a",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681834",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "29da4069",
+    "nameHash" : "fe2d14f7",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

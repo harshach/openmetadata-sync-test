@@ -1,0 +1,5 @@
+{
+  "contents" : [ "MySqlCdcSourceConnector_0.json", "MySqlCdcSourceV2Connector_0.json", "PostgresCdcSourceConnector_0.json", "PostgresCdcSourceV2Connector_0.json" ],
+  "count" : 4,
+  "directory" : "pipelines"
+}

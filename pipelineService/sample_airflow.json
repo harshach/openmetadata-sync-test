@@ -1,0 +1,40 @@
+{
+  "id" : "3b66df21-f000-4338-a997-d67414670039",
+  "name" : "sample_airflow",
+  "fullyQualifiedName" : "sample_airflow",
+  "serviceType" : "Airflow",
+  "version" : 0.1,
+  "updatedAt" : 1758913711148,
+  "updatedBy" : "admin",
+  "tags" : [ ],
+  "connection" : {
+    "config" : {
+      "type" : "Airflow",
+      "hostPort" : "http://localhost:8080/",
+      "connection" : {
+        "type" : "Backend"
+      },
+      "numberOfStatus" : 10,
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "owners" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "followers" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681472",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "9cc66058",
+    "nameHash" : "206397e3",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

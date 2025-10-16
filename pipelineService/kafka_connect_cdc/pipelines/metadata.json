@@ -1,0 +1,5 @@
+{
+  "contents" : [ "jdbc-source-orders.json", "jdbc-source-customers.json", "mysql-sink-customers.json", "jdbc-sink-orders.json", "jdbc-sink-customers.json", "mysql-sink-orders.json" ],
+  "count" : 6,
+  "directory" : "pipelines"
+}

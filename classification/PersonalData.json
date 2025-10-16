@@ -1,0 +1,33 @@
+{
+  "id" : "9c4fa3d6-5e46-46c5-8c17-6700bb479a7c",
+  "name" : "PersonalData",
+  "fullyQualifiedName" : "PersonalData",
+  "description" : "Tags related classifying **Personal data** as defined by **GDPR.**<br/><br/>_Note to Legal - This tag category is provided as a starting point. Please review and update the tags based on your company policy. Also, add a reference to your GDPR policy document in this description._",
+  "version" : 0.1,
+  "termCount" : 2,
+  "updatedAt" : 1758913681267,
+  "updatedBy" : "admin",
+  "usageCount" : 3,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : true,
+  "domains" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682060",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c3346d8e",
+    "nameHash" : "fa58be2a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

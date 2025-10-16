@@ -1,0 +1,66 @@
+{
+  "id" : "da7b29f5-0cf5-4c44-a47d-a55193396988",
+  "name" : "Campaigns_2024",
+  "fullyQualifiedName" : "sample_google_drive.Marketing.Campaigns_2024",
+  "displayName" : "2024 Marketing Campaigns",
+  "description" : "All marketing campaigns for 2024",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "parent" : {
+    "id" : "9f0a4faa-44e6-4699-8b1e-35873cc5e813",
+    "type" : "directory",
+    "name" : "Marketing",
+    "fullyQualifiedName" : "sample_google_drive.Marketing",
+    "description" : "Marketing materials and campaigns",
+    "displayName" : "Marketing Department",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "5700b2ee-8748-480f-93f6-ebf8f3a3063d",
+    "type" : "directory",
+    "name" : "Social_Media",
+    "fullyQualifiedName" : "sample_google_drive.Marketing.Campaigns_2024.Social_Media",
+    "description" : "Images and videos for social media",
+    "displayName" : "Social Media Assets",
+    "deleted" : false
+  } ],
+  "path" : "/Marketing/Campaigns_2024",
+  "isShared" : true,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720100,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681934",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "af0c218f",
+    "nameHash" : "975e3e7c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

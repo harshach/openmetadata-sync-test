@@ -1,0 +1,5 @@
+{
+  "contents" : [ "timescaledb_experimental.json", "_timescaledb_config.json", "_timescaledb_cache.json", "_timescaledb_catalog.json", "timescaledb_information.json", "_timescaledb_debug.json", "toolkit_experimental.json", "timescale_functions.json", "_timescaledb_internal.json", "information_schema.json", "_timescaledb_functions.json", "public.json" ],
+  "count" : 12,
+  "directory" : "databaseSchemas"
+}

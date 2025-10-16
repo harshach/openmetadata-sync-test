@@ -1,0 +1,64 @@
+{
+  "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+  "name" : "sample_data",
+  "fullyQualifiedName" : "sample_data",
+  "serviceType" : "BigQuery",
+  "connection" : {
+    "config" : {
+      "type" : "BigQuery",
+      "scheme" : "bigquery",
+      "hostPort" : "localhost:1234",
+      "costPerTB" : 6.25,
+      "credentials" : {
+        "gcpConfig" : {
+          "type" : "service_account",
+          "authUri" : "https://accounts.google.com/o/oauth2/auth",
+          "clientId" : "clientId",
+          "tokenUri" : "https://oauth2.googleapis.com/token",
+          "projectId" : [ "projectID" ],
+          "privateKey" : "fernet:gAAAAABo8E9zgKlx1Cj_dl5qzx459-rdtU58MGsSzQ6NmGjiXyzMSHPo2uUIvPQ1Efb_AUdGe5LIZea3Y7IR9NuEN30xssIAGA==",
+          "clientEmail" : "clientEmail",
+          "privateKeyId" : "privateKeyId",
+          "clientX509CertUrl" : "https://cert.url/",
+          "authProviderX509CertUrl" : "https://www.googleapis.com/oauth2/v1/certs"
+        }
+      },
+      "usageLocation" : "us",
+      "supportsDataDiff" : true,
+      "supportsDatabase" : true,
+      "supportsProfiler" : true,
+      "taxonomyLocation" : "us",
+      "includePolicyTags" : true,
+      "supportsQueryComment" : true,
+      "supportsDBTExtraction" : true,
+      "supportsSystemProfile" : false,
+      "supportsUsageExtraction" : true,
+      "supportsLineageExtraction" : true,
+      "supportsMetadataExtraction" : true,
+      "supportsIncrementalMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913710720,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "followers" : [ ],
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670503",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "df3fe79e",
+    "nameHash" : "91b2d1f",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

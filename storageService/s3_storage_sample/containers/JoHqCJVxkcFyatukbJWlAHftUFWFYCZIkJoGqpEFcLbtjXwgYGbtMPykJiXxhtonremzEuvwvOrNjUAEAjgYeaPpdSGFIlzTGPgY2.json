@@ -1,0 +1,60 @@
+{
+  "id" : "593c8d93-7cf1-4f7b-8911-42fedf35972c",
+  "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2",
+  "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2",
+  "version" : 0.1,
+  "updatedAt" : 1758913735619,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "f85cfcbf-3c1b-435b-b85a-2f41416529b7",
+    "type" : "container",
+    "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1",
+    "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1",
+    "displayName" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1",
+    "deleted" : false
+  },
+  "children" : [ {
+    "id" : "047502b2-3aac-4ce8-b527-79d1b504b09d",
+    "type" : "container",
+    "name" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3",
+    "fullyQualifiedName" : "s3_storage_sample.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY1.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY2.JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3",
+    "displayName" : "JoHqCJVxkcFyatukbJWlAHftUFWFYCZIkJoGqpEFcLbtjXwgYGbtMPykJiXxhtonremzEuvwvOrNjUAEAjgYeaPpdSGFIlzTGPgY3",
+    "deleted" : false
+  } ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681877",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3b5f8b1f",
+    "nameHash" : "f900dbb",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

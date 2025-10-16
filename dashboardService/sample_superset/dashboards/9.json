@@ -1,0 +1,97 @@
+{
+  "id" : "27dd55de-95fe-4f28-bcef-df8d6982f3cb",
+  "name" : "9",
+  "displayName" : "COVID Vaccine Dashboard",
+  "fullyQualifiedName" : "sample_superset.9",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913731691,
+  "updatedBy" : "admin",
+  "dashboardType" : "Dashboard",
+  "sourceUrl" : "http://localhost:808/superset/dashboard/8/",
+  "charts" : [ {
+    "id" : "08d5131d-3695-4276-8d2d-d4233467b9ab",
+    "type" : "chart",
+    "name" : "117",
+    "fullyQualifiedName" : "sample_superset.117",
+    "description" : "",
+    "displayName" : "Age distribution of respondents",
+    "deleted" : false
+  }, {
+    "id" : "a74b46af-13e6-4b9a-86c5-a28041dac6ab",
+    "type" : "chart",
+    "name" : "197",
+    "fullyQualifiedName" : "sample_superset.197",
+    "description" : "",
+    "displayName" : "Arcs",
+    "deleted" : false
+  } ],
+  "dataModels" : [ {
+    "id" : "56c97b63-ae7a-4a33-bf71-d9c3297ee890",
+    "type" : "dashboardDataModel",
+    "name" : "73",
+    "fullyQualifiedName" : "sample_superset.model.73",
+    "description" : "Data of Vaccine Candidates per Country",
+    "displayName" : "Vaccine Candidates per Country",
+    "deleted" : false
+  }, {
+    "id" : "f9ce04b7-2ca3-49e9-b011-f360dd1c2d09",
+    "type" : "dashboardDataModel",
+    "name" : "103",
+    "fullyQualifiedName" : "sample_superset.model.103",
+    "description" : "Data of Vaccine Candidates per Phase",
+    "displayName" : "Vaccine Candidates per Phase",
+    "deleted" : false
+  } ],
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681411",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6175a570",
+    "nameHash" : "39",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

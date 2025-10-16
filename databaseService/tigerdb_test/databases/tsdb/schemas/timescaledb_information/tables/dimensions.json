@@ -1,0 +1,189 @@
+{
+  "id" : "da986a15-31c5-41a8-9f6a-4d36c12bdf43",
+  "name" : "dimensions",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions",
+  "version" : 0.1,
+  "updatedAt" : 1759283858829,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "dimension_number",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.dimension_number",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "column_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.column_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "column_type",
+    "dataType" : "NULL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regtype",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.column_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "dimension_type",
+    "dataType" : "TEXT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "text",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.dimension_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "time_interval",
+    "dataType" : "INTERVAL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "interval",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.time_interval",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "integer_interval",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.integer_interval",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "integer_now_func",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.integer_now_func",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "num_partitions",
+    "dataType" : "SMALLINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "smallint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions.num_partitions",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.dimensions as  SELECT ht.schema_name AS hypertable_schema,\n    ht.table_name AS hypertable_name,\n    rank() OVER (PARTITION BY dim.hypertable_id ORDER BY dim.id) AS dimension_number,\n    dim.column_name,\n    dim.column_type,\n        CASE\n            WHEN dim.interval_length IS NULL THEN 'Space'::text\n            ELSE 'Time'::text\n        END AS dimension_type,\n        CASE\n            WHEN dim.interval_length IS NOT NULL THEN\n            CASE\n                WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN _timescaledb_functions.to_interval(dim.interval_length)\n                ELSE NULL::interval\n            END\n            ELSE NULL::interval\n        END AS time_interval,\n        CASE\n            WHEN dim.interval_length IS NOT NULL THEN\n            CASE\n                WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN NULL::bigint\n                ELSE dim.interval_length\n            END\n            ELSE NULL::bigint\n        END AS integer_interval,\n    dim.integer_now_func,\n    dim.num_slices AS num_partitions\n   FROM _timescaledb_catalog.hypertable ht,\n    _timescaledb_catalog.dimension dim\n  WHERE dim.hypertable_id = ht.id;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "3ea1ef1746e64a7a9f35153b3d241051",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678178",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "3d86f65d",
+    "nameHash" : "18b23fcd",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+  "name" : "public",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+  "description" : "standard public schema",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759283790316,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "0929c3bc-3d87-4e73-be5b-73cd1dc50b6d",
+    "type" : "table",
+    "name" : "sensor_data",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_data",
+    "displayName" : "sensor_data",
+    "deleted" : false
+  }, {
+    "id" : "268ba5f1-8a49-4d10-9cb5-ee7248bb68a5",
+    "type" : "table",
+    "name" : "metrics",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.metrics",
+    "displayName" : "metrics",
+    "deleted" : false
+  }, {
+    "id" : "377e2781-7c31-4468-a238-24a05e488c2b",
+    "type" : "table",
+    "name" : "sensor_daily",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_daily",
+    "displayName" : "sensor_daily",
+    "deleted" : false
+  }, {
+    "id" : "5aa21e65-bc2f-4ee6-8a10-b94bc1fbaa19",
+    "type" : "table",
+    "name" : "devices",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.devices",
+    "displayName" : "devices",
+    "deleted" : false
+  }, {
+    "id" : "99724797-681d-4080-9a1a-29dc10e408a5",
+    "type" : "table",
+    "name" : "pg_buffercache",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.pg_buffercache",
+    "displayName" : "pg_buffercache",
+    "deleted" : false
+  }, {
+    "id" : "b0d71f06-c787-4333-8601-b23b54af774d",
+    "type" : "table",
+    "name" : "pg_stat_statements",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.pg_stat_statements",
+    "displayName" : "pg_stat_statements",
+    "deleted" : false
+  }, {
+    "id" : "d17c2201-73ff-4ee9-be63-3c1e8850aaec",
+    "type" : "table",
+    "name" : "pg_stat_statements_info",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.pg_stat_statements_info",
+    "displayName" : "pg_stat_statements_info",
+    "deleted" : false
+  }, {
+    "id" : "e9469bfd-754a-43ad-9c72-56d2856a8bbe",
+    "type" : "table",
+    "name" : "sensor_hourly",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public.sensor_hourly",
+    "displayName" : "sensor_hourly",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "7d785c619d91b5d46750400fed558917",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670756",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "8e5d945f",
+    "nameHash" : "c5bdb269",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

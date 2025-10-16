@@ -1,0 +1,46 @@
+{
+  "id" : "d751086e-a056-4317-8858-395766fb7353",
+  "name" : "CreditCardNumber",
+  "fullyQualifiedName" : "General.CreditCardNumber",
+  "description" : "Credit card number of the user.",
+  "classification" : {
+    "id" : "9efb8042-ae4b-46ed-ac80-7efc32029b57",
+    "type" : "classification",
+    "name" : "General",
+    "fullyQualifiedName" : "General",
+    "description" : "Category describing generic data types, such as `DateTime`, `Location`, or `BankNumber`",
+    "displayName" : "General",
+    "deleted" : false
+  },
+  "version" : 0.1,
+  "updatedAt" : 1759295527754,
+  "updatedBy" : "admin",
+  "usageCount" : 0,
+  "deprecated" : false,
+  "deleted" : false,
+  "provider" : "system",
+  "disabled" : false,
+  "mutuallyExclusive" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "owners" : [ ],
+  "reviewers" : [ ],
+  "entityStatus" : "Unprocessed",
+  "recognizers" : [ ],
+  "autoClassificationEnabled" : false,
+  "autoClassificationPriority" : 50,
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595682053",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "732f9e39",
+    "nameHash" : "8928de72",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

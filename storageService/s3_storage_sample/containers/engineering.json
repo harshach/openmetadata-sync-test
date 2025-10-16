@@ -1,0 +1,60 @@
+{
+  "id" : "5083e378-7554-49dd-a7e3-d728957952ca",
+  "name" : "engineering",
+  "fullyQualifiedName" : "s3_storage_sample.departments.engineering",
+  "displayName" : "Engineering department",
+  "description" : "Bucket containing engineering department information",
+  "version" : 0.1,
+  "updatedAt" : 1758913735110,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "211eb0d0-bee9-4a03-bbc1-d50408d7d3a6",
+    "type" : "storageService",
+    "name" : "s3_storage_sample",
+    "fullyQualifiedName" : "s3_storage_sample",
+    "displayName" : "s3_storage_sample",
+    "deleted" : false
+  },
+  "parent" : {
+    "id" : "c1883ee1-df0f-4349-9cb3-8be010f2be37",
+    "type" : "container",
+    "name" : "departments",
+    "fullyQualifiedName" : "s3_storage_sample.departments",
+    "description" : "Bucket containing company department information",
+    "displayName" : "Company departments",
+    "deleted" : false
+  },
+  "children" : [ ],
+  "prefix" : "/departments/engineering/",
+  "numberOfObjects" : 5.0,
+  "size" : 14336.0,
+  "fileFormats" : [ "zip" ],
+  "serviceType" : "S3",
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681876",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c355132c",
+    "nameHash" : "65b8cf13",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

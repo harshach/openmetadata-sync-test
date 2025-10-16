@@ -1,0 +1,149 @@
+{
+  "id" : "2cf68b1b-901f-44d6-8589-b50608bb121d",
+  "name" : "customers",
+  "fullyQualifiedName" : "postgres_cdc.source_db.public.customers",
+  "version" : 0.1,
+  "updatedAt" : 1759881308159,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "first_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "character varying(100)",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.first_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "last_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "character varying(100)",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.last_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "email",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "character varying(255)",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.email",
+    "tags" : [ ],
+    "constraint" : "UNIQUE",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "created_at",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp without time zone",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.created_at",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "updated_at",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp without time zone",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public.customers.updated_at",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "e743e5fc-4b91-446e-bf6f-87590926efaf",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9f01e5d1-2836-47b7-84be-4b72b23cd0c4",
+    "type" : "database",
+    "name" : "source_db",
+    "fullyQualifiedName" : "postgres_cdc.source_db",
+    "displayName" : "source_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "679771d8-7a7f-4d96-bae4-0a86c747e0d5",
+    "type" : "databaseService",
+    "name" : "postgres_cdc",
+    "fullyQualifiedName" : "postgres_cdc",
+    "displayName" : "postgres_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "Postgres",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "f76dbe6704b61c75ff18b3eba61624d1",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595673037",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "4cfdf733",
+    "nameHash" : "600e7c55",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

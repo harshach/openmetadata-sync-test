@@ -1,0 +1,70 @@
+{
+  "id" : "9f01e5d1-2836-47b7-84be-4b72b23cd0c4",
+  "name" : "source_db",
+  "fullyQualifiedName" : "postgres_cdc.source_db",
+  "dataProducts" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759881307766,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "service" : {
+    "id" : "679771d8-7a7f-4d96-bae4-0a86c747e0d5",
+    "type" : "databaseService",
+    "name" : "postgres_cdc",
+    "fullyQualifiedName" : "postgres_cdc",
+    "displayName" : "postgres_cdc",
+    "deleted" : false
+  },
+  "serviceType" : "Postgres",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "databaseSchemas" : [ {
+    "id" : "e743e5fc-4b91-446e-bf6f-87590926efaf",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "postgres_cdc.source_db.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  } ],
+  "default" : false,
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "df70dad0c62a5884234d93bdec84760d",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670564",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "96e33788",
+    "nameHash" : "9ac44f22",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

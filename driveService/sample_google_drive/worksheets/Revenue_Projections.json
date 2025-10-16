@@ -1,0 +1,105 @@
+{
+  "id" : "851bea69-5aea-4d6c-a150-35bdf0ee068c",
+  "name" : "Revenue_Projections",
+  "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections",
+  "displayName" : "Revenue Projections",
+  "description" : "Revenue forecasts by product line",
+  "spreadsheet" : {
+    "id" : "68fb3b41-8620-4255-be13-86f3ce4ff619",
+    "type" : "spreadsheet",
+    "name" : "sales_forecast_2024",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024",
+    "description" : "Annual sales projections and forecasting models",
+    "displayName" : "Sales Forecast 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "product_line",
+    "displayName" : "Product Line",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.product_line",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "region",
+    "displayName" : "Region",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.region",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "q1_forecast",
+    "displayName" : "Q1 Forecast",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.q1_forecast",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "q2_forecast",
+    "displayName" : "Q2 Forecast",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.q2_forecast",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "q3_forecast",
+    "displayName" : "Q3 Forecast",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.q3_forecast",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "q4_forecast",
+    "displayName" : "Q4 Forecast",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Revenue_Projections.q4_forecast",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721889,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "566ffd90",
+    "nameHash" : "91ab4821",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

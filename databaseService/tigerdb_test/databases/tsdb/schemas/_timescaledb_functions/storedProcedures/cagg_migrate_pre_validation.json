@@ -1,0 +1,66 @@
+{
+  "id" : "47cdfad4-7987-4102-a50e-98dfbe7534ce",
+  "name" : "cagg_migrate_pre_validation",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.cagg_migrate_pre_validation",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _cagg_data _timescaledb_catalog.continuous_agg;\nBEGIN\n    SELECT *\n    INTO _cagg_data\n    FROM _timescaledb_catalog.continuous_agg\n    WHERE user_view_schema = _cagg_schema\n    AND user_view_name = _cagg_name;\n\n    IF NOT FOUND THEN\n        RAISE EXCEPTION 'continuous aggregate \"%.%\" does not exist', _cagg_schema, _cagg_name;\n    END IF;\n\n    IF _cagg_data.finalized IS TRUE THEN\n        RAISE EXCEPTION 'continuous aggregate \"%.%\" does not require any migration', _cagg_schema, _cagg_name;\n    END IF;\n\n    IF _timescaledb_functions.cagg_migrate_plan_exists(_cagg_data.mat_hypertable_id) IS TRUE THEN\n        RAISE EXCEPTION 'plan already exists for continuous aggregate %.%', _cagg_schema, _cagg_name;\n    END IF;\n\n    IF EXISTS (\n        SELECT finalized\n        FROM _timescaledb_catalog.continuous_agg\n        WHERE user_view_schema = _cagg_schema\n        AND user_view_name = _cagg_name_new\n    ) THEN\n        RAISE EXCEPTION 'continuous aggregate \"%.%\" already exists', _cagg_schema, _cagg_name_new;\n    END IF;\n\n    RETURN _cagg_data;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283719162,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "4b8293674f6f4d1c264d036eb4fbc423",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679642",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "ed18a0cb",
+    "nameHash" : "e1c8744a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id" : "c4b8cec3-630b-44a1-b44f-0629f7f49067",
+  "name" : "Customer_Segments",
+  "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments",
+  "displayName" : "Customer Segments",
+  "description" : "Customer segmentation analysis",
+  "spreadsheet" : {
+    "id" : "91fe3ec8-606b-48a6-bb0e-d4c7c75ef720",
+    "type" : "spreadsheet",
+    "name" : "customer_analytics_dashboard",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard",
+    "description" : "Customer behavior analysis and segmentation data",
+    "displayName" : "Customer Analytics Dashboard",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "segment_name",
+    "displayName" : "Segment Name",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments.segment_name",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "customer_count",
+    "displayName" : "Customer Count",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments.customer_count",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "avg_revenue_per_customer",
+    "displayName" : "Avg Revenue per Customer",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments.avg_revenue_per_customer",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "churn_rate",
+    "displayName" : "Churn Rate %",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments.churn_rate",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "ltv",
+    "displayName" : "Lifetime Value",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.customer_analytics_dashboard.Customer_Segments.ltv",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913722115,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681999",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1d1919b3",
+    "nameHash" : "6ac096e1",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+  "name" : "information_schema",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759925324761,
+  "updatedBy" : "ingestion-bot",
+  "owners" : [ ],
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "014ac905-75f7-4fbc-893c-296c5eae44f5",
+    "type" : "table",
+    "name" : "INNODB_TRX",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TRX",
+    "displayName" : "INNODB_TRX",
+    "deleted" : false
+  }, {
+    "id" : "02400e56-19df-429a-99b0-b5244bdd61e8",
+    "type" : "table",
+    "name" : "TRIGGERS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TRIGGERS",
+    "displayName" : "TRIGGERS",
+    "deleted" : false
+  }, {
+    "id" : "0973c6a6-01a4-464e-b186-6a0a4a7c97a3",
+    "type" : "table",
+    "name" : "INNODB_CMPMEM",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMPMEM",
+    "displayName" : "INNODB_CMPMEM",
+    "deleted" : false
+  }, {
+    "id" : "09db317b-b1eb-4596-b5cc-f8de053425a4",
+    "type" : "table",
+    "name" : "RDS_EVENTS_THREADS_WAITS_CURRENT",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_EVENTS_THREADS_WAITS_CURRENT",
+    "displayName" : "RDS_EVENTS_THREADS_WAITS_CURRENT",
+    "deleted" : false
+  }, {
+    "id" : "0e2b98c5-dab7-4f46-95b9-392d942beb8d",
+    "type" : "table",
+    "name" : "COLLATIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLLATIONS",
+    "displayName" : "COLLATIONS",
+    "deleted" : false
+  }, {
+    "id" : "131e1afc-ee37-4362-aca8-cf9d55c1e2d7",
+    "type" : "table",
+    "name" : "ROUTINES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ROUTINES",
+    "displayName" : "ROUTINES",
+    "deleted" : false
+  }, {
+    "id" : "19b50ecb-32c6-48ea-a412-c0b62bfa1230",
+    "type" : "table",
+    "name" : "INNODB_FT_INDEX_TABLE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_INDEX_TABLE",
+    "displayName" : "INNODB_FT_INDEX_TABLE",
+    "deleted" : false
+  }, {
+    "id" : "1a1291e5-9503-429c-8911-0e306e1c8a9e",
+    "type" : "table",
+    "name" : "PROFILING",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING",
+    "displayName" : "PROFILING",
+    "deleted" : false
+  }, {
+    "id" : "1ba83901-dde8-40d7-82bc-53c495c5a95f",
+    "type" : "table",
+    "name" : "COLLATION_CHARACTER_SET_APPLICABILITY",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLLATION_CHARACTER_SET_APPLICABILITY",
+    "displayName" : "COLLATION_CHARACTER_SET_APPLICABILITY",
+    "deleted" : false
+  }, {
+    "id" : "1d67c1b0-802d-447d-b521-9967f36887b8",
+    "type" : "table",
+    "name" : "INNODB_CMP_RESET",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMP_RESET",
+    "displayName" : "INNODB_CMP_RESET",
+    "deleted" : false
+  }, {
+    "id" : "1d78d038-985e-4c47-839a-75326b06a287",
+    "type" : "table",
+    "name" : "ENGINES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ENGINES",
+    "displayName" : "ENGINES",
+    "deleted" : false
+  }, {
+    "id" : "1d9c10b2-7e7d-486f-9cf2-8648b12a8147",
+    "type" : "table",
+    "name" : "INNODB_FT_DEFAULT_STOPWORD",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_DEFAULT_STOPWORD",
+    "displayName" : "INNODB_FT_DEFAULT_STOPWORD",
+    "deleted" : false
+  }, {
+    "id" : "1e70d6d1-fdec-4be8-97ed-9a86a623f3ab",
+    "type" : "table",
+    "name" : "ADMINISTRABLE_ROLE_AUTHORIZATIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ADMINISTRABLE_ROLE_AUTHORIZATIONS",
+    "displayName" : "ADMINISTRABLE_ROLE_AUTHORIZATIONS",
+    "deleted" : false
+  }, {
+    "id" : "2e0aa777-951d-430e-ad33-2319b4ca6cc3",
+    "type" : "table",
+    "name" : "INNODB_COLUMNS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_COLUMNS",
+    "displayName" : "INNODB_COLUMNS",
+    "deleted" : false
+  }, {
+    "id" : "3152a3ea-4c79-4534-ae49-325f7f1158d7",
+    "type" : "table",
+    "name" : "INNODB_CMP_PER_INDEX",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMP_PER_INDEX",
+    "displayName" : "INNODB_CMP_PER_INDEX",
+    "deleted" : false
+  }, {
+    "id" : "406e4ce1-37f4-4766-87b7-732eba73a43d",
+    "type" : "table",
+    "name" : "PLUGINS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PLUGINS",
+    "displayName" : "PLUGINS",
+    "deleted" : false
+  }, {
+    "id" : "40f01d2c-5d4e-40cd-9a8b-c614a076d190",
+    "type" : "table",
+    "name" : "PROCESSLIST",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROCESSLIST",
+    "displayName" : "PROCESSLIST",
+    "deleted" : false
+  }, {
+    "id" : "43cd95a0-c520-49ad-b636-38210006fa07",
+    "type" : "table",
+    "name" : "USER_ATTRIBUTES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.USER_ATTRIBUTES",
+    "displayName" : "USER_ATTRIBUTES",
+    "deleted" : false
+  }, {
+    "id" : "442f0ff1-25ca-4ed5-bd1c-8914ac1f8319",
+    "type" : "table",
+    "name" : "PARAMETERS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PARAMETERS",
+    "displayName" : "PARAMETERS",
+    "deleted" : false
+  }, {
+    "id" : "44d81697-3b9a-4e4f-8891-5082b3ef29f4",
+    "type" : "table",
+    "name" : "SCHEMATA_EXTENSIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.SCHEMATA_EXTENSIONS",
+    "displayName" : "SCHEMATA_EXTENSIONS",
+    "deleted" : false
+  }, {
+    "id" : "48b9f67c-adc6-4e3c-97a4-8f252a4a45fa",
+    "type" : "table",
+    "name" : "ENABLED_ROLES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ENABLED_ROLES",
+    "displayName" : "ENABLED_ROLES",
+    "deleted" : false
+  }, {
+    "id" : "4a874e79-5983-4cec-9c48-ac1ab2e278ae",
+    "type" : "table",
+    "name" : "SCHEMA_PRIVILEGES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.SCHEMA_PRIVILEGES",
+    "displayName" : "SCHEMA_PRIVILEGES",
+    "deleted" : false
+  }, {
+    "id" : "4bb0e1ea-5168-421a-81f2-211139b31483",
+    "type" : "table",
+    "name" : "INNODB_TEMP_TABLE_INFO",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TEMP_TABLE_INFO",
+    "displayName" : "INNODB_TEMP_TABLE_INFO",
+    "deleted" : false
+  }, {
+    "id" : "4fff5438-dd6f-4872-ae0c-7af2556b9af6",
+    "type" : "table",
+    "name" : "INNODB_CMP_PER_INDEX_RESET",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMP_PER_INDEX_RESET",
+    "displayName" : "INNODB_CMP_PER_INDEX_RESET",
+    "deleted" : false
+  }, {
+    "id" : "52840ee6-edca-47c7-9094-796ceaf69d04",
+    "type" : "table",
+    "name" : "SCHEMATA",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.SCHEMATA",
+    "displayName" : "SCHEMATA",
+    "deleted" : false
+  }, {
+    "id" : "5428fe45-2a4b-40fb-8bf9-2580164dab07",
+    "type" : "table",
+    "name" : "VIEWS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEWS",
+    "displayName" : "VIEWS",
+    "deleted" : false
+  }, {
+    "id" : "5aee34a5-8456-4bd1-af16-15123c22d10e",
+    "type" : "table",
+    "name" : "INNODB_FT_INDEX_CACHE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_INDEX_CACHE",
+    "displayName" : "INNODB_FT_INDEX_CACHE",
+    "deleted" : false
+  }, {
+    "id" : "5c1133cc-3a17-4660-a73c-f69b192704a7",
+    "type" : "table",
+    "name" : "INNODB_FT_CONFIG",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_CONFIG",
+    "displayName" : "INNODB_FT_CONFIG",
+    "deleted" : false
+  }, {
+    "id" : "62e94c08-54df-47f9-822d-7d7fee92054a",
+    "type" : "table",
+    "name" : "INNODB_BUFFER_PAGE_LRU",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_BUFFER_PAGE_LRU",
+    "displayName" : "INNODB_BUFFER_PAGE_LRU",
+    "deleted" : false
+  }, {
+    "id" : "67ed7e3d-5ea2-4867-8c57-e77309a8e684",
+    "type" : "table",
+    "name" : "INNODB_TABLESTATS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESTATS",
+    "displayName" : "INNODB_TABLESTATS",
+    "deleted" : false
+  }, {
+    "id" : "6872fa2c-810e-4ca8-8657-71478d9595ef",
+    "type" : "table",
+    "name" : "TABLES_EXTENSIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLES_EXTENSIONS",
+    "displayName" : "TABLES_EXTENSIONS",
+    "deleted" : false
+  }, {
+    "id" : "69fb5dbd-ea7f-4c0f-bad0-9c975c2a0818",
+    "type" : "table",
+    "name" : "INNODB_TABLESPACES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES",
+    "displayName" : "INNODB_TABLESPACES",
+    "deleted" : false
+  }, {
+    "id" : "6af53ecf-fd4a-45f7-960d-9dd30ae42915",
+    "type" : "table",
+    "name" : "VIEW_ROUTINE_USAGE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEW_ROUTINE_USAGE",
+    "displayName" : "VIEW_ROUTINE_USAGE",
+    "deleted" : false
+  }, {
+    "id" : "6cd7367a-a2b9-42de-a21a-d6910e56ea0d",
+    "type" : "table",
+    "name" : "REFERENTIAL_CONSTRAINTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.REFERENTIAL_CONSTRAINTS",
+    "displayName" : "REFERENTIAL_CONSTRAINTS",
+    "deleted" : false
+  }, {
+    "id" : "6e49f61e-5444-4fd6-abe2-4d13f7dd3696",
+    "type" : "table",
+    "name" : "INNODB_BUFFER_POOL_STATS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_BUFFER_POOL_STATS",
+    "displayName" : "INNODB_BUFFER_POOL_STATS",
+    "deleted" : false
+  }, {
+    "id" : "6f8b9848-e68b-41f8-9cd6-6b7d12b3acf5",
+    "type" : "table",
+    "name" : "TABLE_PRIVILEGES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLE_PRIVILEGES",
+    "displayName" : "TABLE_PRIVILEGES",
+    "deleted" : false
+  }, {
+    "id" : "70c403b3-637d-4dca-a0ac-28a422753448",
+    "type" : "table",
+    "name" : "INNODB_CACHED_INDEXES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CACHED_INDEXES",
+    "displayName" : "INNODB_CACHED_INDEXES",
+    "deleted" : false
+  }, {
+    "id" : "715b422c-3df1-453f-aa42-b296f3995629",
+    "type" : "table",
+    "name" : "PARTITIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PARTITIONS",
+    "displayName" : "PARTITIONS",
+    "deleted" : false
+  }, {
+    "id" : "74aad3c0-c3d5-4298-a775-35b2e5b609b4",
+    "type" : "table",
+    "name" : "TABLESPACES_EXTENSIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES_EXTENSIONS",
+    "displayName" : "TABLESPACES_EXTENSIONS",
+    "deleted" : false
+  }, {
+    "id" : "7884a7c1-a9df-4d3e-8259-171d071006c1",
+    "type" : "table",
+    "name" : "INNODB_METRICS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_METRICS",
+    "displayName" : "INNODB_METRICS",
+    "deleted" : false
+  }, {
+    "id" : "7da63640-aefa-4e34-89dc-5705f019e2ae",
+    "type" : "table",
+    "name" : "INNODB_CMPMEM_RESET",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMPMEM_RESET",
+    "displayName" : "INNODB_CMPMEM_RESET",
+    "deleted" : false
+  }, {
+    "id" : "7dbecceb-3d5a-431a-ad34-cb157face747",
+    "type" : "table",
+    "name" : "APPLICABLE_ROLES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.APPLICABLE_ROLES",
+    "displayName" : "APPLICABLE_ROLES",
+    "deleted" : false
+  }, {
+    "id" : "81bc009a-bef6-419b-9062-defb9fbd556a",
+    "type" : "table",
+    "name" : "KEYWORDS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.KEYWORDS",
+    "displayName" : "KEYWORDS",
+    "deleted" : false
+  }, {
+    "id" : "82d007fa-c335-4cb2-8de0-809f30a8a035",
+    "type" : "table",
+    "name" : "TABLE_CONSTRAINTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLE_CONSTRAINTS",
+    "displayName" : "TABLE_CONSTRAINTS",
+    "deleted" : false
+  }, {
+    "id" : "840f1d7e-459b-4a15-870e-e67d92be5300",
+    "type" : "table",
+    "name" : "INNODB_CMP",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_CMP",
+    "displayName" : "INNODB_CMP",
+    "deleted" : false
+  }, {
+    "id" : "8640e27e-8542-4cad-9944-21c7e3cde568",
+    "type" : "table",
+    "name" : "ST_SPATIAL_REFERENCE_SYSTEMS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ST_SPATIAL_REFERENCE_SYSTEMS",
+    "displayName" : "ST_SPATIAL_REFERENCE_SYSTEMS",
+    "deleted" : false
+  }, {
+    "id" : "89ec11df-e4b1-4da3-a47d-4178d3683834",
+    "type" : "table",
+    "name" : "INNODB_TABLESPACES_BRIEF",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLESPACES_BRIEF",
+    "displayName" : "INNODB_TABLESPACES_BRIEF",
+    "deleted" : false
+  }, {
+    "id" : "96d1f499-674c-4ec5-8713-47004510b0b9",
+    "type" : "table",
+    "name" : "TABLE_CONSTRAINTS_EXTENSIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLE_CONSTRAINTS_EXTENSIONS",
+    "displayName" : "TABLE_CONSTRAINTS_EXTENSIONS",
+    "deleted" : false
+  }, {
+    "id" : "9be8a0bb-b849-43e5-b85c-1b069a4227e9",
+    "type" : "table",
+    "name" : "KEY_COLUMN_USAGE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.KEY_COLUMN_USAGE",
+    "displayName" : "KEY_COLUMN_USAGE",
+    "deleted" : false
+  }, {
+    "id" : "9d34a2fa-296b-4da1-9cff-10e006bc00ae",
+    "type" : "table",
+    "name" : "CHARACTER_SETS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.CHARACTER_SETS",
+    "displayName" : "CHARACTER_SETS",
+    "deleted" : false
+  }, {
+    "id" : "9f8cbdd1-1194-487d-a07a-8827d6718b88",
+    "type" : "table",
+    "name" : "USER_PRIVILEGES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.USER_PRIVILEGES",
+    "displayName" : "USER_PRIVILEGES",
+    "deleted" : false
+  }, {
+    "id" : "a8078fbe-ad96-4ff4-a75f-6b499a5c6e76",
+    "type" : "table",
+    "name" : "COLUMNS_EXTENSIONS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLUMNS_EXTENSIONS",
+    "displayName" : "COLUMNS_EXTENSIONS",
+    "deleted" : false
+  }, {
+    "id" : "a988206e-497b-4d89-b341-d3f8873a239c",
+    "type" : "table",
+    "name" : "OPTIMIZER_TRACE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.OPTIMIZER_TRACE",
+    "displayName" : "OPTIMIZER_TRACE",
+    "deleted" : false
+  }, {
+    "id" : "abb88529-2aed-4140-9068-40cce516da97",
+    "type" : "table",
+    "name" : "RESOURCE_GROUPS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RESOURCE_GROUPS",
+    "displayName" : "RESOURCE_GROUPS",
+    "deleted" : false
+  }, {
+    "id" : "ac54df06-ff40-45ed-a27d-c1d16cbdb97e",
+    "type" : "table",
+    "name" : "CHECK_CONSTRAINTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.CHECK_CONSTRAINTS",
+    "displayName" : "CHECK_CONSTRAINTS",
+    "deleted" : false
+  }, {
+    "id" : "ada10702-63e4-4605-81c1-c00f8d7a9e75",
+    "type" : "table",
+    "name" : "INNODB_FT_DELETED",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_DELETED",
+    "displayName" : "INNODB_FT_DELETED",
+    "deleted" : false
+  }, {
+    "id" : "adbd49e4-037e-4af2-a882-a77ccebbc17a",
+    "type" : "table",
+    "name" : "COLUMNS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLUMNS",
+    "displayName" : "COLUMNS",
+    "deleted" : false
+  }, {
+    "id" : "b1433c36-7cd6-4769-9738-b92856c51a49",
+    "type" : "table",
+    "name" : "TABLES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLES",
+    "displayName" : "TABLES",
+    "deleted" : false
+  }, {
+    "id" : "b1ea312b-e4a6-4650-820a-98523be94842",
+    "type" : "table",
+    "name" : "ROLE_ROUTINE_GRANTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ROLE_ROUTINE_GRANTS",
+    "displayName" : "ROLE_ROUTINE_GRANTS",
+    "deleted" : false
+  }, {
+    "id" : "b29793af-2c2e-446f-bcd7-3e3a04eb3c43",
+    "type" : "table",
+    "name" : "FILES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.FILES",
+    "displayName" : "FILES",
+    "deleted" : false
+  }, {
+    "id" : "b3d38ebe-30aa-4f86-b77e-f9837ade5e86",
+    "type" : "table",
+    "name" : "ST_GEOMETRY_COLUMNS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ST_GEOMETRY_COLUMNS",
+    "displayName" : "ST_GEOMETRY_COLUMNS",
+    "deleted" : false
+  }, {
+    "id" : "b4e6fe27-3c25-4df2-8df0-9b1a2b1cfed4",
+    "type" : "table",
+    "name" : "ROLE_TABLE_GRANTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ROLE_TABLE_GRANTS",
+    "displayName" : "ROLE_TABLE_GRANTS",
+    "deleted" : false
+  }, {
+    "id" : "c0c6be18-6773-4a56-a949-b3d14aa04d29",
+    "type" : "table",
+    "name" : "STATISTICS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.STATISTICS",
+    "displayName" : "STATISTICS",
+    "deleted" : false
+  }, {
+    "id" : "c6601814-4863-4d84-9efd-660e0c76f05f",
+    "type" : "table",
+    "name" : "INNODB_BUFFER_PAGE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_BUFFER_PAGE",
+    "displayName" : "INNODB_BUFFER_PAGE",
+    "deleted" : false
+  }, {
+    "id" : "c66e17c9-97bf-4e5d-8c44-73f70f7d7b5d",
+    "type" : "table",
+    "name" : "INNODB_FOREIGN_COLS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FOREIGN_COLS",
+    "displayName" : "INNODB_FOREIGN_COLS",
+    "deleted" : false
+  }, {
+    "id" : "c9bdf182-c400-4ca4-a235-e967f24d4ce1",
+    "type" : "table",
+    "name" : "INNODB_SESSION_TEMP_TABLESPACES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_SESSION_TEMP_TABLESPACES",
+    "displayName" : "INNODB_SESSION_TEMP_TABLESPACES",
+    "deleted" : false
+  }, {
+    "id" : "cd7e59bd-2700-468b-94ae-425364777014",
+    "type" : "table",
+    "name" : "INNODB_TABLES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_TABLES",
+    "displayName" : "INNODB_TABLES",
+    "deleted" : false
+  }, {
+    "id" : "d1ccc709-7993-4c6c-a504-b19fe1f4242e",
+    "type" : "table",
+    "name" : "COLUMN_PRIVILEGES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLUMN_PRIVILEGES",
+    "displayName" : "COLUMN_PRIVILEGES",
+    "deleted" : false
+  }, {
+    "id" : "d348b84e-e9e2-489a-b332-59a2b2c7e93f",
+    "type" : "table",
+    "name" : "INNODB_INDEXES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_INDEXES",
+    "displayName" : "INNODB_INDEXES",
+    "deleted" : false
+  }, {
+    "id" : "d4805d7b-6715-43c5-a77d-c6d85c17992e",
+    "type" : "table",
+    "name" : "COLUMN_STATISTICS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.COLUMN_STATISTICS",
+    "displayName" : "COLUMN_STATISTICS",
+    "deleted" : false
+  }, {
+    "id" : "d708602e-450e-4d56-a075-856b4d74a41f",
+    "type" : "table",
+    "name" : "INNODB_FT_BEING_DELETED",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FT_BEING_DELETED",
+    "displayName" : "INNODB_FT_BEING_DELETED",
+    "deleted" : false
+  }, {
+    "id" : "d7750613-1482-4e0c-b824-af65b11823ce",
+    "type" : "table",
+    "name" : "VIEW_TABLE_USAGE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.VIEW_TABLE_USAGE",
+    "displayName" : "VIEW_TABLE_USAGE",
+    "deleted" : false
+  }, {
+    "id" : "da035162-7cc1-4678-9caf-58d32f6c4800",
+    "type" : "table",
+    "name" : "INNODB_FIELDS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FIELDS",
+    "displayName" : "INNODB_FIELDS",
+    "deleted" : false
+  }, {
+    "id" : "df2cfa8a-4331-469c-9f7d-1a6e8b67971b",
+    "type" : "table",
+    "name" : "INNODB_FOREIGN",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_FOREIGN",
+    "displayName" : "INNODB_FOREIGN",
+    "deleted" : false
+  }, {
+    "id" : "e65c0cbb-75f9-416b-a8e0-b95f4c64941e",
+    "type" : "table",
+    "name" : "INNODB_DATAFILES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_DATAFILES",
+    "displayName" : "INNODB_DATAFILES",
+    "deleted" : false
+  }, {
+    "id" : "e786b2c3-a7cd-4bdb-a7ef-9e67f4c533d7",
+    "type" : "table",
+    "name" : "ROLE_COLUMN_GRANTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ROLE_COLUMN_GRANTS",
+    "displayName" : "ROLE_COLUMN_GRANTS",
+    "deleted" : false
+  }, {
+    "id" : "e92e662d-b597-4705-8740-1fd233b3ccca",
+    "type" : "table",
+    "name" : "RDS_PROCESSLIST",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.RDS_PROCESSLIST",
+    "displayName" : "RDS_PROCESSLIST",
+    "deleted" : false
+  }, {
+    "id" : "ee3b4c66-13f4-4046-b644-d822959837bf",
+    "type" : "table",
+    "name" : "TABLESPACES",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.TABLESPACES",
+    "displayName" : "TABLESPACES",
+    "deleted" : false
+  }, {
+    "id" : "f23590a0-1434-4c42-b603-29426d87e125",
+    "type" : "table",
+    "name" : "INNODB_VIRTUAL",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.INNODB_VIRTUAL",
+    "displayName" : "INNODB_VIRTUAL",
+    "deleted" : false
+  }, {
+    "id" : "f8583447-d39f-4ff7-99f8-1bb183c1342e",
+    "type" : "table",
+    "name" : "EVENTS",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.EVENTS",
+    "displayName" : "EVENTS",
+    "deleted" : false
+  }, {
+    "id" : "ff414da2-180b-4688-aa6c-652a89129445",
+    "type" : "table",
+    "name" : "ST_UNITS_OF_MEASURE",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.ST_UNITS_OF_MEASURE",
+    "displayName" : "ST_UNITS_OF_MEASURE",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "31c94800c0c715fc5002b74e3d47082d",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670740",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "9f9d5e22",
+    "nameHash" : "2d70d414",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+  "name" : "timescaledb_information",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759283854801,
+  "updatedBy" : "admin",
+  "owners" : [ ],
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "tables" : [ {
+    "id" : "15b47c53-c9ef-4625-9e11-9c05c4a893c6",
+    "type" : "table",
+    "name" : "chunk_compression_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_compression_settings",
+    "displayName" : "chunk_compression_settings",
+    "deleted" : false
+  }, {
+    "id" : "2062508e-7c9f-4b1e-a184-1ca8928ca715",
+    "type" : "table",
+    "name" : "job_errors",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_errors",
+    "displayName" : "job_errors",
+    "deleted" : false
+  }, {
+    "id" : "567e4b93-14e9-4ac9-98db-0f10b519ac85",
+    "type" : "table",
+    "name" : "chunk_columnstore_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunk_columnstore_settings",
+    "displayName" : "chunk_columnstore_settings",
+    "deleted" : false
+  }, {
+    "id" : "5f18039d-15d7-4b92-a094-858d6700e3ef",
+    "type" : "table",
+    "name" : "continuous_aggregates",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.continuous_aggregates",
+    "displayName" : "continuous_aggregates",
+    "deleted" : false
+  }, {
+    "id" : "655f48d3-bbae-46c1-b90e-dc59c69e1225",
+    "type" : "table",
+    "name" : "chunks",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks",
+    "displayName" : "chunks",
+    "deleted" : false
+  }, {
+    "id" : "82d82d00-f1c2-4170-a1ee-59f747729194",
+    "type" : "table",
+    "name" : "job_stats",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_stats",
+    "displayName" : "job_stats",
+    "deleted" : false
+  }, {
+    "id" : "865aa67c-1318-4551-a09d-d8bf618abb87",
+    "type" : "table",
+    "name" : "hypertable_compression_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertable_compression_settings",
+    "displayName" : "hypertable_compression_settings",
+    "deleted" : false
+  }, {
+    "id" : "c3bad42e-5786-439e-bed9-4c8d554a61d3",
+    "type" : "table",
+    "name" : "hypertable_columnstore_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertable_columnstore_settings",
+    "displayName" : "hypertable_columnstore_settings",
+    "deleted" : false
+  }, {
+    "id" : "c43e3f06-e95c-4b51-a26c-89b7804211f0",
+    "type" : "table",
+    "name" : "jobs",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.jobs",
+    "displayName" : "jobs",
+    "deleted" : false
+  }, {
+    "id" : "cb4e7f66-d9e9-406c-a0d9-355d849bbc25",
+    "type" : "table",
+    "name" : "hypertables",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.hypertables",
+    "displayName" : "hypertables",
+    "deleted" : false
+  }, {
+    "id" : "da986a15-31c5-41a8-9f6a-4d36c12bdf43",
+    "type" : "table",
+    "name" : "dimensions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.dimensions",
+    "displayName" : "dimensions",
+    "deleted" : false
+  }, {
+    "id" : "df78e87b-294d-447a-bf17-bc0079b2df89",
+    "type" : "table",
+    "name" : "compression_settings",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings",
+    "displayName" : "compression_settings",
+    "deleted" : false
+  }, {
+    "id" : "e644b5f2-1f90-4b7b-846f-c8e596533c63",
+    "type" : "table",
+    "name" : "job_history",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.job_history",
+    "displayName" : "job_history",
+    "deleted" : false
+  } ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "followers" : [ ],
+  "sourceHash" : "641e838a5a41b47fd664b7dff196ad74",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595670751",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "87f57780",
+    "nameHash" : "f9c72ac8",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

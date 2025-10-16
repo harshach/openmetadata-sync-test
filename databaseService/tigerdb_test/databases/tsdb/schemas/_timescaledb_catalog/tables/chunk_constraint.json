@@ -1,0 +1,141 @@
+{
+  "id" : "19027b96-f9f9-4300-9bb0-0a42978a6027",
+  "name" : "chunk_constraint",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint",
+  "version" : 0.1,
+  "updatedAt" : 1759283697911,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "chunk_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint.chunk_id",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "dimension_slice_id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "integer",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint.dimension_slice_id",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "constraint_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint.constraint_name",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_constraint_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog.chunk_constraint.hypertable_constraint_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ {
+    "constraintType" : "UNIQUE",
+    "columns" : [ "chunk_id", "constraint_name" ]
+  }, {
+    "constraintType" : "FOREIGN_KEY",
+    "columns" : [ "chunk_id" ],
+    "referredColumns" : [ "tigerdb_test.tsdb._timescaledb_catalog.chunk.id" ],
+    "relationshipType" : "MANY_TO_ONE"
+  }, {
+    "constraintType" : "FOREIGN_KEY",
+    "columns" : [ "dimension_slice_id" ],
+    "referredColumns" : [ "tigerdb_test.tsdb._timescaledb_catalog.dimension_slice.id" ],
+    "relationshipType" : "MANY_TO_ONE"
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "7f611b11-6627-4479-bd65-49d6de8b367e",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_catalog",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_catalog",
+    "displayName" : "_timescaledb_catalog",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "54049f0b3942d6c073a6c47255d5cabf",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671985",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b5c4007f",
+    "nameHash" : "dffb72ef",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

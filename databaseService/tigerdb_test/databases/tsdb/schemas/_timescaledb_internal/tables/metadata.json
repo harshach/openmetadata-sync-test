@@ -1,0 +1,5 @@
+{
+  "contents" : [ "_hyper_1_2_chunk.json", "bgw_job_stat.json", "_hyper_3_6_chunk.json", "_hyper_1_4_chunk.json", "_hyper_3_8_chunk.json", "_hyper_3_9_chunk.json", "_hyper_3_7_chunk.json", "_partial_view_4.json", "compress_hyper_2_16_chunk.json", "bgw_job_stat_history.json", "_hyper_1_5_chunk.json", "bgw_policy_chunk_stats.json", "_partial_view_5.json", "hypertable_chunk_local_size.json", "_hyper_1_1_chunk.json", "compress_hyper_2_15_chunk.json", "_direct_view_4.json", "_hyper_3_10_chunk.json", "_hyper_4_12_chunk.json", "_compressed_hypertable_2.json", "_hyper_1_3_chunk.json", "_materialized_hypertable_5.json", "_direct_view_5.json", "compressed_chunk_stats.json", "compress_hyper_2_14_chunk.json", "_hyper_5_13_chunk.json", "_materialized_hypertable_4.json", "_hyper_3_11_chunk.json" ],
+  "count" : 28,
+  "directory" : "tables"
+}

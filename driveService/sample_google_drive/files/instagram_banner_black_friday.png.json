@@ -1,0 +1,57 @@
+{
+  "id" : "c68419fd-aef7-4472-b786-70f179e221cb",
+  "name" : "instagram_banner_black_friday.png",
+  "fullyQualifiedName" : "sample_google_drive.\"instagram_banner_black_friday.png\"",
+  "displayName" : "Instagram Black Friday Banner",
+  "description" : "Black Friday promotional banner for Instagram",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Image",
+  "mimeType" : "image/png",
+  "fileExtension" : "png",
+  "path" : "/Marketing/Campaigns_2024/Social_Media/instagram_banner_black_friday.png",
+  "size" : 524288,
+  "checksum" : "aello5d41402abc4b2a76b9719d911017c592",
+  "webViewLink" : "https://drive.google.com/file/d/4ExiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=4ExiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+  "isShared" : true,
+  "fileVersion" : "3",
+  "sourceUrl" : "https://drive.google.com/file/d/4ExiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720395,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681958",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b8ef0323",
+    "nameHash" : "2daa3080",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

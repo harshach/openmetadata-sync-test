@@ -1,0 +1,275 @@
+{
+  "id" : "1a1291e5-9503-429c-8911-0e306e1c8a9e",
+  "name" : "PROFILING",
+  "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING",
+  "version" : 0.1,
+  "updatedAt" : 1759925335963,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "QUERY_ID",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.QUERY_ID",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SEQ",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.SEQ",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "STATE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 30,
+    "dataTypeDisplay" : "varchar(30)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.STATE",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "DURATION",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 9,
+    "scale" : 6,
+    "dataTypeDisplay" : "decimal(9,6)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.DURATION",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CPU_USER",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 9,
+    "scale" : 6,
+    "dataTypeDisplay" : "decimal(9,6)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.CPU_USER",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CPU_SYSTEM",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 9,
+    "scale" : 6,
+    "dataTypeDisplay" : "decimal(9,6)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.CPU_SYSTEM",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CONTEXT_VOLUNTARY",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.CONTEXT_VOLUNTARY",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "CONTEXT_INVOLUNTARY",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.CONTEXT_INVOLUNTARY",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "BLOCK_OPS_IN",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.BLOCK_OPS_IN",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "BLOCK_OPS_OUT",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.BLOCK_OPS_OUT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MESSAGES_SENT",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.MESSAGES_SENT",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "MESSAGES_RECEIVED",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.MESSAGES_RECEIVED",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PAGE_FAULTS_MAJOR",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.PAGE_FAULTS_MAJOR",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "PAGE_FAULTS_MINOR",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.PAGE_FAULTS_MINOR",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SWAPS",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.SWAPS",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE_FUNCTION",
+    "dataType" : "VARCHAR",
+    "dataLength" : 30,
+    "dataTypeDisplay" : "varchar(30)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.SOURCE_FUNCTION",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE_FILE",
+    "dataType" : "VARCHAR",
+    "dataLength" : 20,
+    "dataTypeDisplay" : "varchar(20)",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.SOURCE_FILE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "SOURCE_LINE",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema.PROFILING.SOURCE_LINE",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "1f1f6b43-8e82-4e0a-82d0-318af853feec",
+    "type" : "databaseSchema",
+    "name" : "information_schema",
+    "fullyQualifiedName" : "mysql_rds.default.information_schema",
+    "displayName" : "information_schema",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "schemaDefinition" : "CREATE TEMPORARY TABLE `PROFILING` (\n  `QUERY_ID` int NOT NULL DEFAULT '0',\n  `SEQ` int NOT NULL DEFAULT '0',\n  `STATE` varchar(30) NOT NULL DEFAULT '',\n  `DURATION` decimal(9,6) NOT NULL DEFAULT '0.000000',\n  `CPU_USER` decimal(9,6) DEFAULT NULL,\n  `CPU_SYSTEM` decimal(9,6) DEFAULT NULL,\n  `CONTEXT_VOLUNTARY` int DEFAULT NULL,\n  `CONTEXT_INVOLUNTARY` int DEFAULT NULL,\n  `BLOCK_OPS_IN` int DEFAULT NULL,\n  `BLOCK_OPS_OUT` int DEFAULT NULL,\n  `MESSAGES_SENT` int DEFAULT NULL,\n  `MESSAGES_RECEIVED` int DEFAULT NULL,\n  `PAGE_FAULTS_MAJOR` int DEFAULT NULL,\n  `PAGE_FAULTS_MINOR` int DEFAULT NULL,\n  `SWAPS` int DEFAULT NULL,\n  `SOURCE_FUNCTION` varchar(30) DEFAULT NULL,\n  `SOURCE_FILE` varchar(20) DEFAULT NULL,\n  `SOURCE_LINE` int DEFAULT NULL\n) ENGINE=MEMORY DEFAULT CHARSET=utf8mb3",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "8b1143f645dada635b9fd34a0a8ea9de",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595671987",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1bc8e9a6",
+    "nameHash" : "6a2af006",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id" : "7764935c-1429-420e-aac6-55e3e0a52cad",
+  "name" : "newsletter_december.html",
+  "fullyQualifiedName" : "sample_google_drive.Marketing.\"newsletter_december.html\"",
+  "displayName" : "December Newsletter",
+  "description" : "Company newsletter HTML template",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "directory" : {
+    "id" : "9f0a4faa-44e6-4699-8b1e-35873cc5e813",
+    "type" : "directory",
+    "name" : "Marketing",
+    "fullyQualifiedName" : "sample_google_drive.Marketing",
+    "description" : "Marketing materials and campaigns",
+    "displayName" : "Marketing Department",
+    "deleted" : false
+  },
+  "fileType" : "Document",
+  "mimeType" : "text/html",
+  "fileExtension" : "html",
+  "path" : "/Marketing/newsletter_december.html",
+  "size" : 262144,
+  "checksum" : "4e732ced3463d06de0ca9a15b6153677",
+  "webViewLink" : "https://drive.google.com/file/d/1NWS012345678/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1NWS012345678",
+  "isShared" : true,
+  "fileVersion" : "2",
+  "sourceUrl" : "https://drive.google.com/file/d/1NWS012345678/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721007,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "6993aca3",
+    "nameHash" : "c15bb2ce",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

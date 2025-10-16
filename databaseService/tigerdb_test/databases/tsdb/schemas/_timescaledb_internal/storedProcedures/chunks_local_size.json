@@ -1,0 +1,66 @@
+{
+  "id" : "e9c5ac35-cb03-409d-9061-567841cebf48",
+  "name" : "chunks_local_size",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal.chunks_local_size",
+  "storedProcedureCode" : {
+    "code" : "\nBEGIN\n  IF current_setting('timescaledb.enable_deprecation_warnings', true)::bool THEN\n    RAISE WARNING 'function _timescaledb_internal.chunks_local_size(name,name) is deprecated and has been moved to _timescaledb_functions schema. this compatibility function will be removed in a future version.';\n  END IF;\n  RETURN QUERY SELECT * FROM _timescaledb_functions.chunks_local_size($1,$2);\nEND"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283740434,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "c1713274-47ea-4b6d-816e-c198d75d1372",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_internal",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_internal",
+    "displayName" : "_timescaledb_internal",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "261f734478f6fa07a26e12b181b54518",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681315",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "27dfe5d5",
+    "nameHash" : "a7ab2a8e",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "id" : "655f48d3-bbae-46c1-b90e-dc59c69e1225",
+  "name" : "chunks",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks",
+  "version" : 0.1,
+  "updatedAt" : 1759283858165,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "chunk_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.chunk_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "chunk_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.chunk_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "primary_dimension",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.primary_dimension",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "primary_dimension_type",
+    "dataType" : "NULL",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "regtype",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.primary_dimension_type",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "range_start",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.range_start",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "range_end",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.range_end",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "range_start_integer",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.range_start_integer",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "range_end_integer",
+    "dataType" : "BIGINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "bigint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.range_end_integer",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "is_compressed",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.is_compressed",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "chunk_tablespace",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.chunk_tablespace",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "chunk_creation_time",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp with time zone",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.chunks.chunk_creation_time",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.chunks as  SELECT hypertable_schema,\n    hypertable_name,\n    schema_name AS chunk_schema,\n    chunk_name,\n    primary_dimension,\n    primary_dimension_type,\n    range_start,\n    range_end,\n    integer_range_start AS range_start_integer,\n    integer_range_end AS range_end_integer,\n    is_compressed,\n    chunk_table_space AS chunk_tablespace,\n    creation_time AS chunk_creation_time\n   FROM ( SELECT ht.schema_name AS hypertable_schema,\n            ht.table_name AS hypertable_name,\n            srcch.schema_name,\n            srcch.table_name AS chunk_name,\n            dim.column_name AS primary_dimension,\n            dim.column_type AS primary_dimension_type,\n            row_number() OVER (PARTITION BY chcons.chunk_id ORDER BY dim.id) AS chunk_dimension_num,\n                CASE\n                    WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN _timescaledb_functions.to_timestamp(dimsl.range_start)\n                    ELSE NULL::timestamp with time zone\n                END AS range_start,\n                CASE\n                    WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN _timescaledb_functions.to_timestamp(dimsl.range_end)\n                    ELSE NULL::timestamp with time zone\n                END AS range_end,\n                CASE\n                    WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN NULL::bigint\n                    ELSE dimsl.range_start\n                END AS integer_range_start,\n                CASE\n                    WHEN dim.column_type::oid = ANY (ARRAY['timestamp without time zone'::regtype, 'timestamp with time zone'::regtype, 'date'::regtype]::oid[]) THEN NULL::bigint\n                    ELSE dimsl.range_end\n                END AS integer_range_end,\n                CASE\n                    WHEN (srcch.status & 1) = 1 THEN true\n                    ELSE false\n                END AS is_compressed,\n            pgtab.spcname AS chunk_table_space,\n            srcch.creation_time\n           FROM _timescaledb_catalog.chunk srcch\n             JOIN _timescaledb_catalog.hypertable ht ON ht.id = srcch.hypertable_id\n             JOIN _timescaledb_catalog.chunk_constraint chcons ON srcch.id = chcons.chunk_id\n             JOIN _timescaledb_catalog.dimension dim ON srcch.hypertable_id = dim.hypertable_id\n             JOIN _timescaledb_catalog.dimension_slice dimsl ON dim.id = dimsl.dimension_id AND chcons.dimension_slice_id = dimsl.id\n             JOIN ( SELECT pg_class.relname,\n                    pg_class.reltablespace,\n                    pg_namespace.nspname AS schema_name\n                   FROM pg_class,\n                    pg_namespace\n                  WHERE pg_class.relnamespace = pg_namespace.oid) cl ON srcch.table_name = cl.relname AND srcch.schema_name = cl.schema_name\n             LEFT JOIN pg_tablespace pgtab ON pgtab.oid = cl.reltablespace\n          WHERE srcch.dropped IS FALSE AND srcch.osm_chunk IS FALSE AND ht.compression_state <> 2) finalq\n  WHERE chunk_dimension_num = 1;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "4605f80e1a004f839cab7734e66550ef",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675088",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "9f46eb94",
+    "nameHash" : "aee02ba6",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

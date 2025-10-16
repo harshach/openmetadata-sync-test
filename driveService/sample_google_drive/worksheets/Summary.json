@@ -1,0 +1,102 @@
+{
+  "id" : "9dc7e7a8-5f96-45d1-9fb0-a82a9e410bce",
+  "name" : "Summary",
+  "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary",
+  "displayName" : "Budget Summary",
+  "description" : "Executive summary of the annual budget",
+  "spreadsheet" : {
+    "id" : "afbbba96-701a-4096-900a-f05d2d0888ed",
+    "type" : "spreadsheet",
+    "name" : "annual_budget_2024",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024",
+    "description" : "Company-wide annual budget spreadsheet with department breakdowns",
+    "displayName" : "Annual Budget 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "department",
+    "displayName" : "Department",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "description" : "Department name",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary.department",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "allocated_budget",
+    "displayName" : "Allocated Budget",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "description" : "Total allocated budget in USD",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary.allocated_budget",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "spent_ytd",
+    "displayName" : "Spent YTD",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "description" : "Amount spent year to date",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary.spent_ytd",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "remaining_budget",
+    "displayName" : "Remaining Budget",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "description" : "Remaining budget for the year",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary.remaining_budget",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "utilization_percentage",
+    "displayName" : "Utilization %",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "description" : "Budget utilization percentage",
+    "fullyQualifiedName" : "sample_google_drive.annual_budget_2024.Summary.utilization_percentage",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721543,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681998",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "f1d50dca",
+    "nameHash" : "f47f3f86",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id" : "fe03766f-07af-4e4c-b1e1-2cda615118df",
+  "name" : "cagg_migrate_execute_copy_policies",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.cagg_migrate_execute_copy_policies",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _mat_hypertable_id INTEGER;\n    _policies INTEGER[];\n    _new_policies INTEGER[];\n    _bgw_job _timescaledb_config.bgw_job;\n    _policy_id INTEGER;\n    _config JSONB;\nBEGIN\n    IF _plan_step.config->>'policies' IS NULL THEN\n        RETURN;\n    END IF;\n\n    SELECT array_agg(value::integer)\n    INTO _policies\n    FROM jsonb_array_elements_text( (_plan_step.config->'policies') );\n\n    SELECT h.id\n    INTO _mat_hypertable_id\n    FROM _timescaledb_catalog.continuous_agg ca\n    JOIN _timescaledb_catalog.hypertable h ON (h.id = ca.mat_hypertable_id)\n    WHERE user_view_schema = _cagg_data.user_view_schema\n    AND user_view_name = _plan_step.config->>'cagg_name_new';\n\n    -- create a temp table with all policies we'll copy\n    CREATE TEMP TABLE bgw_job_temp ON COMMIT DROP AS\n        SELECT *\n        FROM _timescaledb_config.bgw_job\n        WHERE id = ANY(_policies)\n        ORDER BY id;\n\n    -- iterate over the policies and update the necessary fields\n    FOR _bgw_job IN\n        SELECT *\n        FROM _timescaledb_config.bgw_job\n        WHERE id = ANY(_policies)\n        ORDER BY id\n    LOOP\n        _policy_id := nextval('_timescaledb_config.bgw_job_id_seq');\n        _new_policies := _new_policies || _policy_id;\n        _config := jsonb_set(_bgw_job.config, '{mat_hypertable_id}', _mat_hypertable_id::text::jsonb, false);\n        _config := jsonb_set(_config, '{hypertable_id}', _mat_hypertable_id::text::jsonb, false);\n        UPDATE bgw_job_temp\n            SET id = _policy_id,\n                application_name = replace(application_name::text, _bgw_job.id::text, _policy_id::text)::name,\n                config = _config,\n                hypertable_id = _mat_hypertable_id\n        WHERE id = _bgw_job.id;\n    END LOOP;\n\n    -- insert new policies\n    INSERT INTO _timescaledb_config.bgw_job\n    SELECT * FROM bgw_job_temp ORDER BY id;\n\n    -- update the \"ENABLE POLICIES\" step with new policies\n    UPDATE _timescaledb_catalog.continuous_agg_migrate_plan_step\n    SET config = jsonb_build_object('policies', _new_policies || _policies)\n    WHERE type = 'ENABLE POLICIES'\n    AND mat_hypertable_id = _plan_step.mat_hypertable_id;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283711374,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "d9c71e2796251b6d1cac65fd5f2fcd8f",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681378",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1ffb54a0",
+    "nameHash" : "df6cdd3b",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

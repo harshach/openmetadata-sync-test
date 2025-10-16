@@ -1,0 +1,5 @@
+{
+  "contents" : [ "KafkaProd.json", "confluent_kafka.json", "sample_kafka.json", "confluent_cloud_kafka.json", "kafka_cdc.json" ],
+  "count" : 5,
+  "directory" : "messagingService"
+}

@@ -1,0 +1,67 @@
+{
+  "id" : "083bcb12-f8e6-4e75-97e5-a7c4f7a8a3fd",
+  "name" : "cagg_migrate",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.cagg_migrate",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _cagg_schema TEXT;\n    _cagg_name TEXT;\n    _cagg_name_new TEXT;\n    _cagg_data _timescaledb_catalog.continuous_agg;\nBEGIN\n    -- procedures with SET clause cannot execute transaction\n    -- control so we adjust search_path in procedure body\n    SET LOCAL search_path TO pg_catalog, pg_temp;\n\n    SELECT nspname, relname\n    INTO _cagg_schema, _cagg_name\n    FROM pg_catalog.pg_class\n    JOIN pg_catalog.pg_namespace ON pg_namespace.oid OPERATOR(pg_catalog.=) pg_class.relnamespace\n    WHERE pg_class.oid OPERATOR(pg_catalog.=) cagg::pg_catalog.oid;\n\n    -- maximum size of an identifier in Postgres is 63 characters, se we need to left space for '_new'\n    _cagg_name_new := pg_catalog.format('%s_new', pg_catalog.substr(_cagg_name, 1, 59));\n\n    -- pre-validate the migration and get some variables\n    _cagg_data := _timescaledb_functions.cagg_migrate_pre_validation(_cagg_schema, _cagg_name, _cagg_name_new);\n\n    -- create new migration plan\n    CALL _timescaledb_functions.cagg_migrate_create_plan(_cagg_data, _cagg_name_new, override, drop_old);\n    COMMIT;\n\n    -- SET LOCAL is only active until end of transaction.\n    -- While we could use SET at the start of the function we do not\n    -- want to bleed out search_path to caller, so we do SET LOCAL\n    -- again after COMMIT\n    SET LOCAL search_path TO pg_catalog, pg_temp;\n\n    -- execute the migration plan\n    CALL _timescaledb_functions.cagg_migrate_execute_plan(_cagg_data);\n\n    -- Remove chunk metadata when marked as dropped\n    PERFORM _timescaledb_functions.remove_dropped_chunk_metadata(_cagg_data.raw_hypertable_id);\n\n    -- finish the migration plan\n    UPDATE _timescaledb_catalog.continuous_agg_migrate_plan\n    SET end_ts = pg_catalog.clock_timestamp()\n    WHERE mat_hypertable_id OPERATOR(pg_catalog.=) _cagg_data.mat_hypertable_id;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283796999,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "d263344165d3d8c674bb21da9053fa12",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679185",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "afcc3e2e",
+    "nameHash" : "2114582a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

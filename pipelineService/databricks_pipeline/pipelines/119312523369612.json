@@ -1,0 +1,99 @@
+{
+  "id" : "99d541aa-d050-4d01-8437-989d9d79e298",
+  "name" : "119312523369612",
+  "displayName" : "s3_lineage_job",
+  "fullyQualifiedName" : "databricks_pipeline.119312523369612",
+  "dataProducts" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1759993786506,
+  "updatedBy" : "ingestion-bot",
+  "tasks" : [ {
+    "name" : "s3_linage_job",
+    "fullyQualifiedName" : "databricks_pipeline.119312523369612.s3_linage_job",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/119312523369612/run/722361750861321",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  }, {
+    "name" : "s3_linage_job",
+    "fullyQualifiedName" : "databricks_pipeline.119312523369612.s3_linage_job",
+    "sourceUrl" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/119312523369612/run/722361750861321",
+    "downstreamTasks" : [ ],
+    "taskType" : "MULTI_TASK",
+    "tags" : [ ]
+  } ],
+  "pipelineStatus" : {
+    "timestamp" : 1759880302327,
+    "executionStatus" : "Failed",
+    "taskStatus" : [ {
+      "name" : "s3_linage_job",
+      "executionStatus" : "Failed",
+      "startTime" : 1759880302327,
+      "endTime" : 1759880356098,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/119312523369612/run/722361750861321",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    }, {
+      "name" : "s3_linage_job",
+      "executionStatus" : "Failed",
+      "startTime" : 1759880302327,
+      "endTime" : 1759880356098,
+      "logLink" : "https://dbc-2be9944d-a501.cloud.databricks.com/?o=2617175886582966#job/119312523369612/run/722361750861321",
+      "inputs" : [ ],
+      "outputs" : [ ]
+    } ],
+    "inputs" : [ ],
+    "outputs" : [ ]
+  },
+  "followers" : [ ],
+  "tags" : [ ],
+  "owners" : [ ],
+  "service" : {
+    "id" : "7609f351-9fdd-4f76-bdd0-dfa9df0123df",
+    "type" : "pipelineService",
+    "name" : "databricks_pipeline",
+    "fullyQualifiedName" : "databricks_pipeline",
+    "displayName" : "databricks_pipeline",
+    "deleted" : false
+  },
+  "serviceType" : "DatabricksPipeline",
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-09"
+  },
+  "deleted" : false,
+  "domains" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "eefcf17d45a1f7ee0442c82f63caa6ff",
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681702",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "ff0e88d0",
+    "nameHash" : "2840051c",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

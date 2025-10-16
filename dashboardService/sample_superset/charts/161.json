@@ -1,0 +1,57 @@
+{
+  "id" : "0e50a123-c1f8-4b40-95e4-dd82dde302f5",
+  "name" : "161",
+  "displayName" : "Birth in France by department in 2016",
+  "fullyQualifiedName" : "sample_superset.161",
+  "description" : "",
+  "version" : 0.1,
+  "updatedAt" : 1758913730912,
+  "updatedBy" : "admin",
+  "chartType" : "Other",
+  "sourceUrl" : "http://localhost:8088/superset/explore/?form_data=%7B%22slice_id%22%3A%20161%7D",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "bb34d9bd-ef62-4b8e-a8be-699e8c785472",
+    "type" : "dashboardService",
+    "name" : "sample_superset",
+    "fullyQualifiedName" : "sample_superset",
+    "displayName" : "sample_superset",
+    "deleted" : false
+  },
+  "serviceType" : "Superset",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "dashboards" : [ {
+    "id" : "39c008b7-6f55-4bb1-8ff1-31a096350dc7",
+    "type" : "dashboard",
+    "name" : "34",
+    "fullyQualifiedName" : "sample_superset.34",
+    "description" : "",
+    "displayName" : "Unicode Test",
+    "deleted" : false
+  } ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681466",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c0f4ca5b",
+    "nameHash" : "beac",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

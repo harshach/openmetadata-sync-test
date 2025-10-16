@@ -1,0 +1,159 @@
+{
+  "id" : "df78e87b-294d-447a-bf17-bc0079b2df89",
+  "name" : "compression_settings",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings",
+  "version" : 0.1,
+  "updatedAt" : 1759283859486,
+  "updatedBy" : "admin",
+  "tableType" : "View",
+  "columns" : [ {
+    "name" : "hypertable_schema",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.hypertable_schema",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "hypertable_name",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.hypertable_name",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "attname",
+    "dataType" : "STRING",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "name",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.attname",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "segmentby_column_index",
+    "dataType" : "SMALLINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "smallint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.segmentby_column_index",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "orderby_column_index",
+    "dataType" : "SMALLINT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "smallint",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.orderby_column_index",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "orderby_asc",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.orderby_asc",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "orderby_nullsfirst",
+    "dataType" : "BOOLEAN",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "boolean",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information.compression_settings.orderby_nullsfirst",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "8a1e36ed-c11c-46b6-8fed-c31ca8c66d37",
+    "type" : "databaseSchema",
+    "name" : "timescaledb_information",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.timescaledb_information",
+    "displayName" : "timescaledb_information",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "schemaDefinition" : "create view timescaledb_information.compression_settings as  SELECT ht.schema_name AS hypertable_schema,\n    ht.table_name AS hypertable_name,\n    unnest(cs.segmentby)::name COLLATE \"C\" AS attname,\n    generate_series(1, array_length(cs.segmentby, 1))::smallint AS segmentby_column_index,\n    NULL::smallint AS orderby_column_index,\n    NULL::boolean AS orderby_asc,\n    NULL::boolean AS orderby_nullsfirst\n   FROM _timescaledb_catalog.hypertable ht\n     JOIN _timescaledb_catalog.compression_settings cs ON cs.relid::oid = format('%I.%I'::text, ht.schema_name, ht.table_name)::regclass::oid AND cs.segmentby IS NOT NULL\n  WHERE ht.compressed_hypertable_id IS NOT NULL\nUNION ALL\n SELECT ht.schema_name AS hypertable_schema,\n    ht.table_name AS hypertable_name,\n    unnest(cs.orderby)::name COLLATE \"C\" AS attname,\n    NULL::smallint AS segmentby_column_index,\n    generate_series(1, array_length(cs.orderby, 1))::smallint AS orderby_column_index,\n    unnest(array_replace(array_replace(array_replace(cs.orderby_desc, false, NULL::boolean), true, false), NULL::boolean, true)) AS orderby_asc,\n    unnest(cs.orderby_nullsfirst) AS orderby_nullsfirst\n   FROM _timescaledb_catalog.hypertable ht\n     JOIN _timescaledb_catalog.compression_settings cs ON cs.relid::oid = format('%I.%I'::text, ht.schema_name, ht.table_name)::regclass::oid AND cs.orderby IS NOT NULL\n  WHERE ht.compressed_hypertable_id IS NOT NULL\n  ORDER BY 2, 4, 5;",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "06a963be17f34114d2b071dd2406aecb",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595678182",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "1bb2e97b",
+    "nameHash" : "4864c6dc",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

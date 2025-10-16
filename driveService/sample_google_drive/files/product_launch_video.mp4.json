@@ -1,0 +1,57 @@
+{
+  "id" : "41cb55f8-b66b-451b-a200-dd5c0ce82654",
+  "name" : "product_launch_video.mp4",
+  "fullyQualifiedName" : "sample_google_drive.\"product_launch_video.mp4\"",
+  "displayName" : "Product Launch Video",
+  "description" : "Video showcasing new product features",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Video",
+  "mimeType" : "video/mp4",
+  "fileExtension" : "mp4",
+  "path" : "/Marketing/Campaigns_2024/Social_Media/product_launch_video.mp4",
+  "size" : 104857600,
+  "checksum" : "bello5d41402abc4b2a76b9719d911017c592",
+  "webViewLink" : "https://drive.google.com/file/d/5FxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=5FxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+  "isShared" : true,
+  "fileVersion" : "1",
+  "sourceUrl" : "https://drive.google.com/file/d/5FxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720423,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681956",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "994444c2",
+    "nameHash" : "4b147ac2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

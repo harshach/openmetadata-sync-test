@@ -1,0 +1,109 @@
+{
+  "id" : "60d3a4f4-3564-4d2c-94f0-edcc7f8799a1",
+  "name" : "customer_events",
+  "fullyQualifiedName" : "sample_kafka.customer_events",
+  "description" : "Kafka topic to capture the customer events such as location updates or profile updates",
+  "version" : 0.1,
+  "updatedAt" : 1758913730416,
+  "updatedBy" : "admin",
+  "service" : {
+    "id" : "5f8cebb2-5034-46ee-ae68-bdf05ed5b3c4",
+    "type" : "messagingService",
+    "name" : "sample_kafka",
+    "fullyQualifiedName" : "sample_kafka",
+    "displayName" : "sample_kafka",
+    "deleted" : false
+  },
+  "serviceType" : "Kafka",
+  "messageSchema" : {
+    "schemaText" : "{\"namespace\":\"openmetadata.kafka\",\"name\":\"Customer\",\"type\":\"record\",\"fields\":[{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"first_name\",\"type\":\"string\"},{\"name\":\"last_name\",\"type\":\"string\"},{\"name\":\"email\",\"type\":\"string\"},{\"name\":\"address_line_1\",\"type\":\"string\"},{\"name\":\"address_line_2\",\"type\":\"string\"},{\"name\":\"post_code\",\"type\":\"string\"},{\"name\":\"country\",\"type\":\"string\"}]}",
+    "schemaType" : "Avro",
+    "schemaFields" : [ {
+      "name" : "Customer",
+      "dataType" : "RECORD",
+      "fullyQualifiedName" : "sample_kafka.customer_events.Customer",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "id",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.id",
+        "tags" : [ ]
+      }, {
+        "name" : "first_name",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.first_name",
+        "tags" : [ ]
+      }, {
+        "name" : "last_name",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.last_name",
+        "tags" : [ ]
+      }, {
+        "name" : "email",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.email",
+        "tags" : [ ]
+      }, {
+        "name" : "address_line_1",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.address_line_1",
+        "tags" : [ ]
+      }, {
+        "name" : "address_line_2",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.address_line_2",
+        "tags" : [ ]
+      }, {
+        "name" : "post_code",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.post_code",
+        "tags" : [ ]
+      }, {
+        "name" : "country",
+        "dataType" : "STRING",
+        "dataTypeDisplay" : "string",
+        "fullyQualifiedName" : "sample_kafka.customer_events.Customer.country",
+        "tags" : [ ]
+      } ]
+    } ]
+  },
+  "partitions" : 56,
+  "cleanupPolicies" : [ "delete" ],
+  "replicationFactor" : 2,
+  "maximumMessageSize" : 167,
+  "retentionSize" : 4.55858109E8,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681835",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "a3f114bb",
+    "nameHash" : "43be689a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

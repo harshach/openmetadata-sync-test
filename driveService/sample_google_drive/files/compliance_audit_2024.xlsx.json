@@ -1,0 +1,57 @@
+{
+  "id" : "57b54a7c-595a-4a08-868e-b99060d74739",
+  "name" : "compliance_audit_2024.xlsx",
+  "fullyQualifiedName" : "sample_google_drive.\"compliance_audit_2024.xlsx\"",
+  "displayName" : "Compliance Audit 2024",
+  "description" : "Annual compliance audit results and findings",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Spreadsheet",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "fileExtension" : "xlsx",
+  "path" : "/Legal/compliance_audit_2024.xlsx",
+  "size" : 4194304,
+  "checksum" : "d3d9446802a44259755d38e6d163e820",
+  "webViewLink" : "https://docs.google.com/spreadsheets/d/1CMP345678901/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=1CMP345678901",
+  "isShared" : false,
+  "fileVersion" : "7",
+  "sourceUrl" : "https://docs.google.com/spreadsheets/d/1CMP345678901/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720715,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "37b8d299",
+    "nameHash" : "3e1144ff",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

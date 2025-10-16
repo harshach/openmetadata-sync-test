@@ -1,0 +1,118 @@
+{
+  "id" : "acd82bbf-65ac-437b-bfdd-bdfbd6ce8a00",
+  "name" : "listUsers",
+  "displayName" : "List users",
+  "fullyQualifiedName" : "ometa_api_service.users.listUsers",
+  "description" : "Get a list of users",
+  "version" : 0.1,
+  "updatedAt" : 1758913748746,
+  "updatedBy" : "admin",
+  "endpointURL" : "https://docs.open-metadata.org/api/v1/users",
+  "requestMethod" : "GET",
+  "responseSchema" : {
+    "schemaType" : "JSON",
+    "schemaFields" : [ {
+      "name" : "data",
+      "dataType" : "RECORD",
+      "description" : "list of users",
+      "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.data",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "id",
+        "dataType" : "STRING",
+        "description" : "ID of user",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.data.id",
+        "tags" : [ ]
+      }, {
+        "name" : "name",
+        "dataType" : "STRING",
+        "description" : "name of user",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.data.name",
+        "tags" : [ ]
+      }, {
+        "name" : "email",
+        "dataType" : "STRING",
+        "description" : "email id of user",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.data.email",
+        "tags" : [ ]
+      } ]
+    }, {
+      "name" : "errors",
+      "dataType" : "RECORD",
+      "description" : "list of errors",
+      "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.errors",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "entity",
+        "dataType" : "RECORD",
+        "description" : "entity object",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.errors.entity",
+        "tags" : [ ],
+        "children" : [ ]
+      }, {
+        "name" : "message",
+        "dataType" : "STRING",
+        "description" : "error message",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.errors.message",
+        "tags" : [ ]
+      } ]
+    }, {
+      "name" : "paging",
+      "dataType" : "RECORD",
+      "description" : "paging",
+      "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.paging",
+      "tags" : [ ],
+      "children" : [ {
+        "name" : "total",
+        "dataType" : "INT",
+        "description" : "total pages",
+        "fullyQualifiedName" : "ometa_api_service.users.listUsers.responseSchema.paging.total",
+        "tags" : [ ]
+      } ]
+    } ]
+  },
+  "apiCollection" : {
+    "id" : "99191061-098a-4bf3-8fba-225fae072dc7",
+    "type" : "apiCollection",
+    "name" : "users",
+    "fullyQualifiedName" : "ometa_api_service.users",
+    "displayName" : "users",
+    "deleted" : false
+  },
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "service" : {
+    "id" : "1d1b56e2-f079-4d1f-bcea-25496fd6d8ea",
+    "type" : "apiService",
+    "name" : "ometa_api_service",
+    "fullyQualifiedName" : "ometa_api_service",
+    "displayName" : "ometa_api_service",
+    "deleted" : false
+  },
+  "serviceType" : "Rest",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681919",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "26990a9b",
+    "nameHash" : "b67ca00a",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id" : "26b0deba-4823-4712-b8b0-a900b84c7c13",
+  "name" : "validate_job_role",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.validate_job_role",
+  "storedProcedureCode" : {
+    "code" : "\n      DECLARE\n        roleowner    name;\n      BEGIN\n        IF (TG_OP = 'INSERT' OR TG_OP = 'UPDATE') THEN\n          roleowner = NEW.owner;\n        ELSE\n          RAISE EXCEPTION '% is installed for %', TG_NAME, TG_OP\n            USING HINT = 'trigger should only be installed for INSERT or UPDATE';\n        END IF;\n        if roleowner IS NULL THEN\n          RAISE EXCEPTION 'owner field of %.% cannot be NULL', TG_TABLE_SCHEMA, TG_TABLE_NAME;\n        END IF;\n        IF (SELECT rolsuper FROM pg_catalog.pg_roles WHERE rolname = current_role)\n        THEN\n          -- superusers do what they want\n          RETURN NEW;\n        END IF;\n        IF (SELECT current_setting('timescaledb.restoring')::bool = true AND roleowner = 'postgres') THEN\n          -- if the owner was postgres and we are restoring (i.e. this is a\n          -- dump from self-hosted timescale), rewrite owner to current_user.\n          NEW.owner := current_user;\n          return NEW;\n        END IF;\n\n        -- When roleowner has capital letters, it is wrapped in quotes, eg, \"testRole\". This fails pg_has_role() check.\n        -- Using `roleowner::regrole` fixes the issue.\n        IF NOT pg_catalog.pg_has_role(current_role, roleowner::regrole, 'MEMBER') THEN\n          RAISE EXCEPTION 'Cannot % table %.% row ID %', TG_OP, TG_TABLE_SCHEMA, TG_TABLE_NAME, NEW.id USING HINT = 'owner is not a member of the current role',\n          ERRCODE = '42501';\n        END IF;\n        RETURN NEW;\n      END\n      "
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283804598,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "ce57f42644090f09cd1ecbf6b7c2da03",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679421",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "43476bff",
+    "nameHash" : "c6535cc1",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

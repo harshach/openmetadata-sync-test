@@ -1,0 +1,38 @@
+{
+  "id" : "1f101632-260e-44de-83fb-691ecf97b651",
+  "name" : "sample_looker",
+  "fullyQualifiedName" : "sample_looker",
+  "serviceType" : "Looker",
+  "connection" : {
+    "config" : {
+      "type" : "Looker",
+      "clientId" : "admin",
+      "hostPort" : "https://looker.com/",
+      "clientSecret" : "fernet:gAAAAABo8E9z2bOOHXVxj4pwjeN2XAhpirBTqtrhSiByqORFd4_av61iuhe1B5dXPtvGewpWZt99VtvJko5nfmwngfU2LkE-oA==",
+      "supportsMetadataExtraction" : true
+    }
+  },
+  "tags" : [ ],
+  "owners" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913710928,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "dataProducts" : [ ],
+  "domains" : [ ],
+  "followers" : [ ],
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681383",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "c64008aa",
+    "nameHash" : "3d6e5bc1",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

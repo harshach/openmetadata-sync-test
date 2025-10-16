@@ -1,0 +1,67 @@
+{
+  "id" : "a12213f3-eb25-426c-a8d2-e38029b8d0d2",
+  "name" : "chunks_detailed_size",
+  "fullyQualifiedName" : "tigerdb_test.tsdb.public.chunks_detailed_size",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n        table_name       NAME;\n        schema_name      NAME;\nBEGIN\n        SELECT relname, nspname\n        INTO table_name, schema_name\n        FROM pg_class c\n        INNER JOIN pg_namespace n ON (n.OID = c.relnamespace)\n        INNER JOIN _timescaledb_catalog.hypertable ht ON (ht.schema_name = n.nspname AND ht.table_name = c.relname)\n        WHERE c.OID = hypertable;\n\n        IF table_name IS NULL THEN\n            SELECT h.schema_name, h.table_name\n            INTO schema_name, table_name\n            FROM pg_class c\n            INNER JOIN pg_namespace n ON (n.OID = c.relnamespace)\n            INNER JOIN _timescaledb_catalog.continuous_agg a ON (a.user_view_schema = n.nspname AND a.user_view_name = c.relname)\n            INNER JOIN _timescaledb_catalog.hypertable h ON h.id = a.mat_hypertable_id\n            WHERE c.OID = hypertable;\n\n            IF table_name IS NULL THEN\n                RETURN;\n            END IF;\n\t\tEND IF;\n\n    RETURN QUERY SELECT chl.chunk_schema, chl.chunk_name, chl.table_bytes, chl.index_bytes,\n                        chl.toast_bytes, chl.total_bytes, NULL::NAME\n            FROM _timescaledb_functions.chunks_local_size(schema_name, table_name) chl;\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283800962,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "f5fce7d1-c002-4c15-8b99-28138f234d34",
+    "type" : "databaseSchema",
+    "name" : "public",
+    "fullyQualifiedName" : "tigerdb_test.tsdb.public",
+    "description" : "standard public schema",
+    "displayName" : "public",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "fdfcf6b9cfb8dd60cee8a4b5c998bfa7",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680691",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "b91b450c",
+    "nameHash" : "85025557",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id" : "b4d8e6fb-9b12-4271-9eb4-8522b91b7438",
+  "name" : "compressed_chunk_local_stats",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.compressed_chunk_local_stats",
+  "storedProcedureCode" : {
+    "code" : "\n    SELECT\n        ch.chunk_schema,\n        ch.chunk_name,\n        ch.compression_status,\n        ch.uncompressed_heap_size,\n        ch.uncompressed_index_size,\n        ch.uncompressed_toast_size,\n        ch.uncompressed_total_size,\n        ch.compressed_heap_size,\n        ch.compressed_index_size,\n        ch.compressed_toast_size,\n        ch.compressed_total_size\n    FROM\n        _timescaledb_internal.compressed_chunk_stats ch\n    WHERE\n        ch.hypertable_schema = schema_name_in\n        AND ch.hypertable_name = table_name_in;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283716603,
+  "storedProcedureType" : "Function",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "5964666ef5240754a294806234532769",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595680895",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "41c1601d",
+    "nameHash" : "c258e2bb",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

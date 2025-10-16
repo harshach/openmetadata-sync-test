@@ -1,0 +1,89 @@
+{
+  "id" : "241ccbef-777d-49b0-b418-1b4209a76e2b",
+  "name" : "Regional_Performance",
+  "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Regional_Performance",
+  "displayName" : "Regional Performance",
+  "description" : "Sales performance by region",
+  "spreadsheet" : {
+    "id" : "68fb3b41-8620-4255-be13-86f3ce4ff619",
+    "type" : "spreadsheet",
+    "name" : "sales_forecast_2024",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024",
+    "description" : "Annual sales projections and forecasting models",
+    "displayName" : "Sales Forecast 2024",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "columns" : [ {
+    "name" : "region",
+    "displayName" : "Region",
+    "dataType" : "STRING",
+    "dataTypeDisplay" : "string",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Regional_Performance.region",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "ytd_sales",
+    "displayName" : "YTD Sales",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Regional_Performance.ytd_sales",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "ytd_target",
+    "displayName" : "YTD Target",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(12,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Regional_Performance.ytd_target",
+    "tags" : [ ],
+    "children" : [ ]
+  }, {
+    "name" : "achievement_percentage",
+    "displayName" : "Achievement %",
+    "dataType" : "DECIMAL",
+    "dataTypeDisplay" : "decimal(5,2)",
+    "fullyQualifiedName" : "sample_google_drive.sales_forecast_2024.Regional_Performance.achievement_percentage",
+    "tags" : [ ],
+    "children" : [ ]
+  } ],
+  "isHidden" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913721958,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681997",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "49e87ce7",
+    "nameHash" : "75d5a10",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

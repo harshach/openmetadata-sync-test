@@ -1,0 +1,207 @@
+{
+  "id" : "80335871-1221-4222-8ef6-ae0d840b7b57",
+  "name" : "big_data_table_with_nested_columns",
+  "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns",
+  "description" : "A large table with thousands of columns including nested structures for testing pagination and search performance",
+  "version" : 0.1,
+  "updatedAt" : 1758913727316,
+  "updatedBy" : "admin",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "column_0001",
+    "dataType" : "BIGINT",
+    "dataTypeDisplay" : "bigint",
+    "description" : "Auto-generated column 1 for testing pagination and search",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.column_0001",
+    "tags" : [ ],
+    "ordinalPosition" : 1,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "column_0002",
+    "dataType" : "INT",
+    "dataTypeDisplay" : "int",
+    "description" : "Auto-generated column 2 for testing pagination and search",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.column_0002",
+    "tags" : [ ],
+    "ordinalPosition" : 2,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "column_0003",
+    "dataType" : "VARCHAR",
+    "dataLength" : 255,
+    "dataTypeDisplay" : "varchar(255)",
+    "description" : "Auto-generated column 3 for testing pagination and search",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.column_0003",
+    "tags" : [ ],
+    "ordinalPosition" : 3,
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "nested_struct_01",
+    "dataType" : "STRUCT",
+    "dataTypeDisplay" : "struct",
+    "description" : "Nested structure 1 containing customer/order/product data",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.nested_struct_01",
+    "tags" : [ ],
+    "ordinalPosition" : 1001,
+    "children" : [ {
+      "name" : "field_01",
+      "dataType" : "BIGINT",
+      "dataTypeDisplay" : "bigint",
+      "description" : "Nested field 1 in structure 1",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.nested_struct_01.field_01",
+      "tags" : [ ],
+      "ordinalPosition" : 1,
+      "children" : [ ]
+    }, {
+      "name" : "field_02",
+      "dataType" : "DOUBLE",
+      "dataTypeDisplay" : "double",
+      "description" : "Nested field 2 in structure 1",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.nested_struct_01.field_02",
+      "tags" : [ ],
+      "ordinalPosition" : 2,
+      "children" : [ ]
+    }, {
+      "name" : "field_03",
+      "dataType" : "INT",
+      "dataTypeDisplay" : "int",
+      "description" : "Nested field 3 in structure 1",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.nested_struct_01.field_03",
+      "tags" : [ ],
+      "ordinalPosition" : 3,
+      "children" : [ ]
+    } ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "deeply_nested_data",
+    "dataType" : "STRUCT",
+    "dataTypeDisplay" : "struct",
+    "description" : "Deeply nested structure for testing recursive search",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.deeply_nested_data",
+    "tags" : [ ],
+    "ordinalPosition" : 1011,
+    "children" : [ {
+      "name" : "customer_info",
+      "dataType" : "STRUCT",
+      "dataTypeDisplay" : "struct",
+      "description" : "Customer information structure",
+      "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.deeply_nested_data.customer_info",
+      "tags" : [ ],
+      "ordinalPosition" : 1,
+      "children" : [ {
+        "name" : "personal_details",
+        "dataType" : "STRUCT",
+        "dataTypeDisplay" : "struct",
+        "description" : "Personal details nested structure",
+        "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.deeply_nested_data.customer_info.personal_details",
+        "tags" : [ ],
+        "ordinalPosition" : 1,
+        "children" : [ {
+          "name" : "first_name",
+          "dataType" : "VARCHAR",
+          "dataLength" : 50,
+          "dataTypeDisplay" : "varchar(50)",
+          "description" : "Customer first name",
+          "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.deeply_nested_data.customer_info.personal_details.first_name",
+          "tags" : [ ],
+          "ordinalPosition" : 1,
+          "children" : [ ]
+        }, {
+          "name" : "last_name",
+          "dataType" : "VARCHAR",
+          "dataLength" : 50,
+          "dataTypeDisplay" : "varchar(50)",
+          "description" : "Customer last name",
+          "fullyQualifiedName" : "sample_data.ecommerce_db.shopify.big_data_table_with_nested_columns.deeply_nested_data.customer_info.personal_details.last_name",
+          "tags" : [ ],
+          "ordinalPosition" : 2,
+          "children" : [ ]
+        } ]
+      } ]
+    } ],
+    "customMetrics" : [ ]
+  } ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "5772533b-0824-4c05-8afa-6d91281a2d45",
+    "type" : "databaseSchema",
+    "name" : "shopify",
+    "fullyQualifiedName" : "sample_data.ecommerce_db.shopify",
+    "description" : "This **mock** database contains schema related to shopify sales and orders with related dimension tables.",
+    "displayName" : "shopify",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "9011499d-886a-4dc5-90ba-7d9d7734e5be",
+    "type" : "database",
+    "name" : "ecommerce_db",
+    "fullyQualifiedName" : "sample_data.ecommerce_db",
+    "description" : "This **mock** database contains schemas related to shopify sales and orders with related dimension tables.",
+    "displayName" : "ecommerce_db",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "fffbdd56-79e4-4099-947c-b25c356cccac",
+    "type" : "databaseService",
+    "name" : "sample_data",
+    "fullyQualifiedName" : "sample_data",
+    "displayName" : "sample_data",
+    "deleted" : false
+  },
+  "serviceType" : "BigQuery",
+  "schemaDefinition" : "CREATE TABLE big_data_table_with_nested_columns AS SELECT * FROM big_source",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "sourceUrl" : "http://localhost:8080/big_data_table_with_nested_columns",
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675105",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "7d8e641f",
+    "nameHash" : "60844207",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

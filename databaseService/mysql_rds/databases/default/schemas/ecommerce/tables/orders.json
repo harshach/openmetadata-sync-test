@@ -1,0 +1,202 @@
+{
+  "id" : "7600dacb-3343-479c-8870-2f77799e9516",
+  "name" : "orders",
+  "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders",
+  "version" : 0.1,
+  "updatedAt" : 1759925324637,
+  "updatedBy" : "ingestion-bot",
+  "tableType" : "Regular",
+  "columns" : [ {
+    "name" : "id",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.id",
+    "tags" : [ ],
+    "constraint" : "PRIMARY_KEY",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "order_number",
+    "dataType" : "VARCHAR",
+    "dataLength" : 50,
+    "dataTypeDisplay" : "varchar(50)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.order_number",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "customer_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar(100)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.customer_name",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "customer_email",
+    "dataType" : "VARCHAR",
+    "dataLength" : 100,
+    "dataTypeDisplay" : "varchar(100)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.customer_email",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "product_name",
+    "dataType" : "VARCHAR",
+    "dataLength" : 200,
+    "dataTypeDisplay" : "varchar(200)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.product_name",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "quantity",
+    "dataType" : "INT",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "int",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.quantity",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "unit_price",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 10,
+    "scale" : 2,
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.unit_price",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "total_amount",
+    "dataType" : "DECIMAL",
+    "dataLength" : 1,
+    "precision" : 10,
+    "scale" : 2,
+    "dataTypeDisplay" : "decimal(10,2)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.total_amount",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "order_status",
+    "dataType" : "VARCHAR",
+    "dataLength" : 20,
+    "dataTypeDisplay" : "varchar(20)",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.order_status",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "order_date",
+    "dataType" : "DATE",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "date",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.order_date",
+    "tags" : [ ],
+    "constraint" : "NOT_NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  }, {
+    "name" : "created_at",
+    "dataType" : "TIMESTAMP",
+    "dataLength" : 1,
+    "dataTypeDisplay" : "timestamp",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce.orders.created_at",
+    "tags" : [ ],
+    "constraint" : "NULL",
+    "children" : [ ],
+    "customMetrics" : [ ]
+  } ],
+  "tableConstraints" : [ ],
+  "owners" : [ ],
+  "databaseSchema" : {
+    "id" : "93247d12-49d5-45ab-bdad-71bdd6ee4792",
+    "type" : "databaseSchema",
+    "name" : "ecommerce",
+    "fullyQualifiedName" : "mysql_rds.default.ecommerce",
+    "displayName" : "ecommerce",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "0f36ed17-1819-4b71-8730-f99ec4231739",
+    "type" : "database",
+    "name" : "default",
+    "fullyQualifiedName" : "mysql_rds.default",
+    "displayName" : "default",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "3453db71-661b-43e3-b812-4c048f8c755f",
+    "type" : "databaseService",
+    "name" : "mysql_rds",
+    "fullyQualifiedName" : "mysql_rds",
+    "displayName" : "mysql_rds",
+    "deleted" : false
+  },
+  "serviceType" : "Mysql",
+  "tags" : [ ],
+  "usageSummary" : {
+    "dailyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "weeklyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "monthlyStats" : {
+      "count" : 0,
+      "percentileRank" : 0.0
+    },
+    "date" : "2025-10-15"
+  },
+  "followers" : [ ],
+  "joins" : {
+    "startDate" : "2025-09-15",
+    "dayCount" : 30,
+    "columnJoins" : [ ],
+    "directTableJoins" : [ ]
+  },
+  "customMetrics" : [ ],
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "sourceHash" : "ddb90a156198df1d490c6ac5ec1c778c",
+  "processedLineage" : false,
+  "queries" : [ ],
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595675098",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "fbe93b75",
+    "nameHash" : "c3df62e5",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "ingestion-bot",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

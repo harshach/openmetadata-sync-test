@@ -1,0 +1,5 @@
+{
+  "contents" : [ "ometa_api_service.json", "sample_api_service.json" ],
+  "count" : 2,
+  "directory" : "apiService"
+}

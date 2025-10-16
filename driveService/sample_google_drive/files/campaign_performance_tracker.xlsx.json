@@ -1,0 +1,57 @@
+{
+  "id" : "96916e7b-2b65-4ddf-a545-6698c901e2f3",
+  "name" : "campaign_performance_tracker.xlsx",
+  "fullyQualifiedName" : "sample_google_drive.\"campaign_performance_tracker.xlsx\"",
+  "displayName" : "Campaign Performance Tracker",
+  "description" : "Tracks performance metrics for all 2024 campaigns",
+  "service" : {
+    "id" : "48417846-e76d-46de-a9da-cfb9edcb4127",
+    "type" : "driveService",
+    "name" : "sample_google_drive",
+    "fullyQualifiedName" : "sample_google_drive",
+    "displayName" : "sample_google_drive",
+    "deleted" : false
+  },
+  "serviceType" : "GoogleDrive",
+  "fileType" : "Spreadsheet",
+  "mimeType" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "fileExtension" : "xlsx",
+  "path" : "/Marketing/Campaigns_2024/campaign_performance_tracker.xlsx",
+  "size" : 3145728,
+  "checksum" : "hello5d41402abc4b2a76b9719d911017c592",
+  "webViewLink" : "https://docs.google.com/spreadsheets/d/3DxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit",
+  "downloadLink" : "https://drive.google.com/uc?export=download&id=3DxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+  "isShared" : true,
+  "fileVersion" : "127",
+  "sourceUrl" : "https://docs.google.com/spreadsheets/d/3DxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit",
+  "owners" : [ ],
+  "followers" : [ ],
+  "tags" : [ ],
+  "version" : 0.1,
+  "updatedAt" : 1758913720366,
+  "updatedBy" : "admin",
+  "deleted" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595681957",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "d5c3ab1d",
+    "nameHash" : "9315614d",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}

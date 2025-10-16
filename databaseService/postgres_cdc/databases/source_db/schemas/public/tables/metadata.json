@@ -1,0 +1,5 @@
+{
+  "contents" : [ "orders.json", "customers.json" ],
+  "count" : 2,
+  "directory" : "tables"
+}

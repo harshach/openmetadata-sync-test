@@ -1,0 +1,66 @@
+{
+  "id" : "1f71c3f4-ffce-41a6-a38c-7cab80eb96ca",
+  "name" : "cagg_migrate_execute_refresh_new_cagg",
+  "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions.cagg_migrate_execute_refresh_new_cagg",
+  "storedProcedureCode" : {
+    "code" : "\nDECLARE\n    _cagg_name TEXT;\n    _override BOOLEAN;\n    _mat_hypertable_id INTEGER;\nBEGIN\n    SELECT (config->>'override')::BOOLEAN\n    INTO _override\n    FROM _timescaledb_catalog.continuous_agg_migrate_plan_step\n    WHERE mat_hypertable_id = _cagg_data.mat_hypertable_id\n    AND type = 'OVERRIDE CAGG';\n\n    _cagg_name = _plan_step.config->>'cagg_name_new';\n\n    IF _override IS TRUE THEN\n        _cagg_name = _cagg_data.user_view_name;\n    END IF;\n\n    --\n    -- Update new cagg watermark\n    --\n    SELECT h.id\n    INTO _mat_hypertable_id\n    FROM _timescaledb_catalog.continuous_agg ca\n    JOIN _timescaledb_catalog.hypertable h ON (h.id = ca.mat_hypertable_id)\n    WHERE user_view_schema = _cagg_data.user_view_schema\n    AND user_view_name = _plan_step.config->>'cagg_name_new';\n\n    CALL _timescaledb_functions.cagg_migrate_update_watermark(_mat_hypertable_id);\n\n    --\n    -- Since we're still having problems with the `refresh_continuous_aggregate` executed inside procedures\n    -- and the issue isn't easy/trivial to fix we decided to skip this step here WARNING users to do it\n    -- manually after the migration.\n    --\n    -- We didn't remove this step to make backward compatibility with potential existing and not finished\n    -- migrations.\n    --\n    -- Related issue: (https://github.com/timescale/timescaledb/issues/4913)\n    --\n    RAISE WARNING\n        'refresh the continuous aggregate after the migration executing this statement: \"CALL public.refresh_continuous_aggregate(%, CAST(% AS %), NULL);\"',\n        quote_literal(format('%I.%I', _cagg_data.user_view_schema, _cagg_name)),\n        quote_literal(_plan_step.config->>'window_start'),\n        _plan_step.config->>'window_start_type';\nEND;\n"
+  },
+  "version" : 0.1,
+  "dataProducts" : [ ],
+  "updatedAt" : 1759283711497,
+  "storedProcedureType" : "StoredProcedure",
+  "updatedBy" : "admin",
+  "databaseSchema" : {
+    "id" : "ec1240fa-d04e-47ab-8c04-4ea60e1f0c7d",
+    "type" : "databaseSchema",
+    "name" : "_timescaledb_functions",
+    "fullyQualifiedName" : "tigerdb_test.tsdb._timescaledb_functions",
+    "displayName" : "_timescaledb_functions",
+    "deleted" : false
+  },
+  "database" : {
+    "id" : "1ea9f272-6e3e-4aa5-8fdf-382e8bc15b23",
+    "type" : "database",
+    "name" : "tsdb",
+    "fullyQualifiedName" : "tigerdb_test.tsdb",
+    "displayName" : "tsdb",
+    "deleted" : false
+  },
+  "service" : {
+    "id" : "ac9f77cd-c493-4f3e-94c2-b7c2ce88f655",
+    "type" : "databaseService",
+    "name" : "tigerdb_test",
+    "fullyQualifiedName" : "tigerdb_test",
+    "displayName" : "tigerdb_test",
+    "deleted" : false
+  },
+  "serviceType" : "Timescale",
+  "deleted" : false,
+  "owners" : [ ],
+  "followers" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "tags" : [ ],
+  "domains" : [ ],
+  "sourceHash" : "30aaefd4ebeb9cce7532bc13d9ce5db6",
+  "processedLineage" : false,
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : "1760595679419",
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
+    "sourceHash" : "5c558020",
+    "nameHash" : "da77b3e0",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}
