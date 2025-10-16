@@ -62,9 +62,9 @@
   "sourceHash" : "d589ae862e9810052d2ce20892c99155",
   "entityStatus" : "Unprocessed",
   "_syncMetadata" : {
-    "lastSyncedAt" : "1760598262218",
+    "lastSyncedAt" : 1760647261745,
     "lastSyncedVersion" : 0.1,
-    "gitCommitSha" : "169e3294fe17e3eda70c10d1167ca7a77bd55a88",
+    "gitCommitSha" : "c59ed536313ce6f4213c7bc9751d10ff6f46b071",
     "sourceHash" : "3573ed41",
     "nameHash" : "d8c81bbe",
     "changeSource" : "GitSync",

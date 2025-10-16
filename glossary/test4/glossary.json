@@ -1,0 +1,47 @@
+{
+  "id" : "6eb8bf3e-c105-409d-a718-141ec90efe6d",
+  "name" : "test4",
+  "fullyQualifiedName" : "test4",
+  "description" : "<p>test4</p>",
+  "version" : 0.1,
+  "updatedAt" : 1759292774819,
+  "updatedBy" : "admin",
+  "reviewers" : [ ],
+  "owners" : [ {
+    "id" : "ed7f1571-49db-4085-972c-a44ec67aefa0",
+    "type" : "user",
+    "name" : "admin",
+    "fullyQualifiedName" : "admin",
+    "displayName" : "admin",
+    "deleted" : false
+  } ],
+  "usageCount" : 0,
+  "tags" : [ ],
+  "termCount" : 0,
+  "deleted" : false,
+  "provider" : "user",
+  "mutuallyExclusive" : false,
+  "domains" : [ ],
+  "dataProducts" : [ ],
+  "votes" : {
+    "upVotes" : 0,
+    "downVotes" : 0,
+    "upVoters" : [ ],
+    "downVoters" : [ ]
+  },
+  "entityStatus" : "Unprocessed",
+  "_syncMetadata" : {
+    "lastSyncedAt" : 1760647261990,
+    "lastSyncedVersion" : 0.1,
+    "gitCommitSha" : "c59ed536313ce6f4213c7bc9751d10ff6f46b071",
+    "sourceHash" : "2ad52540",
+    "nameHash" : "6924de2",
+    "changeSource" : "GitSync",
+    "lastModifiedBy" : {
+      "openMetadataUser" : "admin",
+      "githubUsername" : "admin",
+      "githubEmail" : "admin@open-metadata.org"
+    },
+    "conflictHistory" : [ ]
+  }
+}
