@@ -139,11 +139,11 @@
       "count" : 0,
       "percentileRank" : 0.0
     },
-    "date" : "2025-10-15"
+    "date" : "2025-10-16"
   },
   "followers" : [ ],
   "joins" : {
-    "startDate" : "2025-09-15",
+    "startDate" : "2025-09-16",
     "dayCount" : 30,
     "columnJoins" : [ ],
     "directTableJoins" : [ ]
@@ -163,10 +163,10 @@
   "queries" : [ ],
   "entityStatus" : "Unprocessed",
   "_syncMetadata" : {
-    "lastSyncedAt" : "1760595678970",
+    "lastSyncedAt" : "1760598256357",
     "lastSyncedVersion" : 0.1,
-    "gitCommitSha" : "d955e095e96bd732e6547a3fbce8ffda4afa656d",
-    "sourceHash" : "c5d79765",
+    "gitCommitSha" : "169e3294fe17e3eda70c10d1167ca7a77bd55a88",
+    "sourceHash" : "dc15c563",
     "nameHash" : "fd1680c0",
     "changeSource" : "GitSync",
     "lastModifiedBy" : {
