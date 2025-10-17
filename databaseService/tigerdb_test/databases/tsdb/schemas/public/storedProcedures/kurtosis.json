@@ -89,9 +89,9 @@
   "processedLineage" : false,
   "entityStatus" : "Unprocessed",
   "_syncMetadata" : {
-    "lastSyncedAt" : 1760647260384,
+    "lastSyncedAt" : 1760688568039,
     "lastSyncedVersion" : 0.2,
-    "gitCommitSha" : "c59ed536313ce6f4213c7bc9751d10ff6f46b071",
+    "gitCommitSha" : "5cd721aed4852fad41904391bbb29edd9c894856",
     "sourceHash" : "3bf0bbb7",
     "nameHash" : "6176253a",
     "changeSource" : "GitSync",

@@ -33,7 +33,7 @@
       "count" : 0,
       "percentileRank" : 0.0
     },
-    "date" : "2025-10-16"
+    "date" : "2025-10-17"
   },
   "deleted" : false,
   "domains" : [ ],
@@ -46,10 +46,10 @@
   "sourceHash" : "3d0b40eb4c189e14e5b71490fed6176d",
   "entityStatus" : "Unprocessed",
   "_syncMetadata" : {
-    "lastSyncedAt" : 1760647261672,
+    "lastSyncedAt" : 1760688570856,
     "lastSyncedVersion" : 0.1,
-    "gitCommitSha" : "c59ed536313ce6f4213c7bc9751d10ff6f46b071",
-    "sourceHash" : "c62e717a",
+    "gitCommitSha" : "5cd721aed4852fad41904391bbb29edd9c894856",
+    "sourceHash" : "d83c2359",
     "nameHash" : "480dce1b",
     "changeSource" : "GitSync",
     "lastModifiedBy" : {
